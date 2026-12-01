@@ -7,6 +7,7 @@ import { makeQueryClient } from "@/app/App";
 import { FindSchemesPage } from "@/pages/FindSchemesPage";
 import { ApiError, api } from "@/services/api";
 import type { AgentRun, AgentStatus, ChatReply, EligibilityChatResponse } from "@/types/api";
+import { dateInputToEffectiveAt } from "@/utils/effective-date";
 
 afterEach(() => vi.restoreAllMocks());
 
