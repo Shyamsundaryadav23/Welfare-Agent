@@ -1,0 +1,8 @@
+scheme_code,url,source_type,verification_status,supporting_passage,retrieved_at
+SYN-SENIOR-ALLOWANCE,synthetic://fixture/syn-senior-allowance,other,approved,SYNTHETIC FIXTURE: fictional rule invented for software testing; not a real scheme or criterion.,
+SYN-STUDENT-STIPEND,synthetic://fixture/syn-student-stipend,other,approved,SYNTHETIC FIXTURE: fictional rule invented for software testing; not a real scheme or criterion.,
+SYN-ADVANCED-STUDY,synthetic://fixture/syn-advanced-study,other,approved,SYNTHETIC FIXTURE: fictional rule invented for software testing; not a real scheme or criterion.,
+SYN-RURAL-HOUSING,synthetic://fixture/syn-rural-housing,other,approved,SYNTHETIC FIXTURE: fictional rule invented for software testing; not a real scheme or criterion.,
+SYN-INCOME-SUPPORT,synthetic://fixture/syn-income-support,other,approved,SYNTHETIC FIXTURE: fictional rule invented for software testing; not a real scheme or criterion.,
+SYN-LIVELIHOOD-GRANT,synthetic://fixture/syn-livelihood-grant,other,approved,SYNTHETIC FIXTURE: fictional rule invented for software testing; not a real scheme or criterion.,
+SYN-UNVERIFIED-SCHEME,synthetic://fixture/syn-unverified-scheme,other,candidate,SYNTHETIC FIXTURE: fictional rule invented for software testing; not a real scheme or criterion.,

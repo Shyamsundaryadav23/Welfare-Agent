@@ -1,0 +1,766 @@
+{
+  "generated_at": "2026-11-05T16:32:29.661147+00:00",
+  "database_writes": false,
+  "conversation_messages_persisted": false,
+  "profile_or_rule_changes": false,
+  "embedding_model": "hashing-v2-384",
+  "llm": {
+    "requested": true,
+    "enabled": true,
+    "reachable": true,
+    "model_present": true,
+    "usable": true,
+    "provider": "ollama",
+    "model": "qwen3:1.7b",
+    "detail": "ready"
+  },
+  "selection": {
+    "total_prompt_bank": 200,
+    "selected_prompts": 4,
+    "one_per_scheme": false,
+    "limit": 0,
+    "scheme_codes": [
+      "MYS-pmjjby"
+    ]
+  },
+  "counts": {
+    "prompts": 4,
+    "runtime_or_resolution_failures": 0,
+    "intents": {
+      "scheme_info": 4
+    },
+    "answer_modes": {
+      "catalogue_synthesis": 3,
+      "catalogue_extract": 1
+    },
+    "statuses": {
+      "answered_unverified": 4
+    },
+    "answers_with_citations": 4,
+    "unreviewed_or_candidate_answers": 4
+  },
+  "methodology": {
+    "purpose": "Live read-only check of selected-scheme resolution, scheme-scoped retrieval, catalogue fallback and answer modes.",
+    "ground_truth": "No automatic factual-accuracy labels are assigned; review displayed answers and cited sources manually.",
+    "limitations": [
+      "This executes the scheme-information flow, not profile-specific eligibility or state-changing temporal flows.",
+      "A successful response or citation count does not prove factual correctness.",
+      "Candidate catalogue text remains unverified research material and cannot support an authoritative eligibility verdict.",
+      "The prompt bank contains four prompts per selected scheme, not an exhaustive set of citizen phrasings."
+    ]
+  },
+  "results": [
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmjjby",
+      "question": "For Pradhan Mantri Jeevan Jyoti Bima Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmjjby",
+      "resolved_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) is eligible for individuals aged 18-50 years with an individual bank/post office account. Benefits include a ₹ 2.00 lakh life cover with a ₹ 436/- annual premium. Required documents include the CONSENT-CUM-DECLARATION FORM and self-attested copies of proof of identity and address. The application process involves downloading and filling the form, submitting it with required documents, and receiving an acknowledgment slip. Sources are unverified, and some details are missing.",
+      "citation_count": 3,
+      "citation_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmjjby"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "The catalogue record does not contain these requested details for Pradhan Mantri Jeevan Jyoti Bima Yojana: Documents."
+      ],
+      "missing_facets_by_scheme": {
+        "Pradhan Mantri Jeevan Jyoti Bima Yojana": [
+          "Documents"
+        ]
+      },
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 29945,
+        "prompt_tokens": 677,
+        "completion_tokens": 147
+      },
+      "error": null,
+      "degraded": null,
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-pmjjby:eligibility_text",
+                "score": 1.0,
+                "content": "The age of the applicant must be between 18 to 50 Years. The applicant must hold an individual bank / post office account.",
+                "scheme_code": "MYS-pmjjby",
+                "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Eligibility information (catalogue record)",
+                "field": "eligibility_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 122
+              },
+              {
+                "chunk_id": "catalogue:MYS-pmjjby:benefits",
+                "score": 1.0,
+                "content": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+                "scheme_code": "MYS-pmjjby",
+                "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+                "field": "benefits",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 265
+              },
+              {
+                "chunk_id": "catalogue:MYS-pmjjby:application_process",
+                "score": 1.0,
+                "content": "Offline Step 01: Download and take print of the “CONSENT-CUM-DECLARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250  Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office. The official will return you the “ACKNOWLEDGEMENT SLIP CUM CERTIFICATE OF INSURANCE”.",
+                "scheme_code": "MYS-pmjjby",
+                "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Application process (catalogue record)",
+                "field": "application_process",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 450
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-pmjjby:eligibility_text",
+                    "score": 1.0,
+                    "content": "The age of the applicant must be between 18 to 50 Years. The applicant must hold an individual bank / post office account.",
+                    "scheme_code": "MYS-pmjjby",
+                    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                    "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Eligibility information (catalogue record)",
+                    "field": "eligibility_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 122
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-pmjjby:benefits",
+                    "score": 1.0,
+                    "content": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+                    "scheme_code": "MYS-pmjjby",
+                    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                    "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+                    "field": "benefits",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 265
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-pmjjby:application_process",
+                    "score": 1.0,
+                    "content": "Offline Step 01: Download and take print of the “CONSENT-CUM-DECLARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250  Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office. The official will return you the “ACKNOWLEDGEMENT SLIP CUM CERTIFICATE OF INSURANCE”.",
+                    "scheme_code": "MYS-pmjjby",
+                    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                    "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Application process (catalogue record)",
+                    "field": "application_process",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 450
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana; field: eligibility_text; source: unverified)\nThe age of the applicant must be between 18 to 50 Years. The applicant must hold an individual bank / post office account.\n\n[2] (scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana; field: benefits; source: unverified)\nPMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.\n\n[3] (scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana; field: application_process; source: unverified)\nOffline Step 01: Download and take print of the “CONSENT-CUM-DECLARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250 Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office. The official will return you the “ACKNOWLEDGEMENT SLIP CUM CERTIFICATE OF INSURANCE”.\n</evidence>\n<user_message>\nFor Pradhan Mantri Jeevan Jyoti Bima Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.\n</user_message>",
+                "model_cited_numbers": [
+                  1,
+                  2,
+                  3
+                ],
+                "model_answerable": true,
+                "validation_error": null
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "chunk_id": "catalogue:MYS-pmjjby:eligibility_text",
+            "score": 1.0,
+            "scheme_code": "MYS-pmjjby",
+            "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+            "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Eligibility information (catalogue record)",
+            "field": "eligibility_text",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 122,
+            "n": 1,
+            "snippet": "The age of the applicant must be between 18 to 50 Years. The applicant must hold an individual bank / post office account."
+          },
+          {
+            "chunk_id": "catalogue:MYS-pmjjby:benefits",
+            "score": 1.0,
+            "scheme_code": "MYS-pmjjby",
+            "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+            "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+            "field": "benefits",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 265,
+            "n": 2,
+            "snippet": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason.…"
+          },
+          {
+            "chunk_id": "catalogue:MYS-pmjjby:application_process",
+            "score": 1.0,
+            "scheme_code": "MYS-pmjjby",
+            "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+            "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Application process (catalogue record)",
+            "field": "application_process",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 450,
+            "n": 3,
+            "snippet": "…LARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250  Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office."
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmjjby",
+      "question": "I am not familiar with Pradhan Mantri Jeevan Jyoti Bima Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_scheme_code": "MYS-pmjjby",
+      "resolved_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "benefits"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Pradhan Mantri Jeevan Jyoti Bima Yojana is a life insurance scheme that provides ₹ 2.00 Lakh coverage for one year to subscribers aged 18-50. It covers death due to any reason and requires a premium of ₹ 436 per annum. This scheme is available to individuals in the specified age group.",
+      "citation_count": 1,
+      "citation_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmjjby"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 10276,
+        "prompt_tokens": 467,
+        "completion_tokens": 96
+      },
+      "error": null,
+      "degraded": null,
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-pmjjby:benefits",
+                "score": 1.0,
+                "content": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+                "scheme_code": "MYS-pmjjby",
+                "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+                "field": "benefits",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 265
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-pmjjby:benefits",
+                    "score": 1.0,
+                    "content": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+                    "scheme_code": "MYS-pmjjby",
+                    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                    "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+                    "field": "benefits",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 265
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana; field: benefits; source: unverified)\nPMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.\n</evidence>\n<user_message>\nI am not familiar with Pradhan Mantri Jeevan Jyoti Bima Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?\n</user_message>",
+                "model_cited_numbers": [
+                  1
+                ],
+                "model_answerable": true,
+                "validation_error": null
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "chunk_id": "catalogue:MYS-pmjjby:benefits",
+            "score": 1.0,
+            "scheme_code": "MYS-pmjjby",
+            "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+            "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+            "field": "benefits",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 265,
+            "n": 1,
+            "snippet": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason.…"
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmjjby",
+      "question": "What documents and application steps are listed for Pradhan Mantri Jeevan Jyoti Bima Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_scheme_code": "MYS-pmjjby",
+      "resolved_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "answer": "The catalogue currently contains the following information for Pradhan Mantri Jeevan Jyoti Bima Yojana. These are published catalogue excerpts, not an approved eligibility decision:\n\n### Pradhan Mantri Jeevan Jyoti Bima Yojana\n**Benefits**\nPMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.\n\n**Application process**\nOffline Step 01: Download and take print of the “CONSENT-CUM-DECLARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250  Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office. The official will return you the “ACKNOWLEDGEMENT SLIP CUM CERTIFICATE OF INSURANCE”.",
+      "citation_count": 2,
+      "citation_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmjjby"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "The catalogue record does not contain these requested details for Pradhan Mantri Jeevan Jyoti Bima Yojana: Documents.",
+        "Retrieved documents do not change any approved rule or eligibility result."
+      ],
+      "missing_facets_by_scheme": {
+        "Pradhan Mantri Jeevan Jyoti Bima Yojana": [
+          "Documents"
+        ]
+      },
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 13693,
+        "prompt_tokens": 614,
+        "completion_tokens": 117
+      },
+      "error": null,
+      "degraded": null,
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-pmjjby:benefits",
+                "score": 1.0,
+                "content": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+                "scheme_code": "MYS-pmjjby",
+                "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+                "field": "benefits",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 265
+              },
+              {
+                "chunk_id": "catalogue:MYS-pmjjby:application_process",
+                "score": 1.0,
+                "content": "Offline Step 01: Download and take print of the “CONSENT-CUM-DECLARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250  Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office. The official will return you the “ACKNOWLEDGEMENT SLIP CUM CERTIFICATE OF INSURANCE”.",
+                "scheme_code": "MYS-pmjjby",
+                "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Application process (catalogue record)",
+                "field": "application_process",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 450
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-pmjjby:benefits",
+                    "score": 1.0,
+                    "content": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+                    "scheme_code": "MYS-pmjjby",
+                    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                    "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+                    "field": "benefits",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 265
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-pmjjby:application_process",
+                    "score": 1.0,
+                    "content": "Offline Step 01: Download and take print of the “CONSENT-CUM-DECLARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250  Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office. The official will return you the “ACKNOWLEDGEMENT SLIP CUM CERTIFICATE OF INSURANCE”.",
+                    "scheme_code": "MYS-pmjjby",
+                    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                    "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Application process (catalogue record)",
+                    "field": "application_process",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 450
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana; field: benefits; source: unverified)\nPMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.\n\n[2] (scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana; field: application_process; source: unverified)\nOffline Step 01: Download and take print of the “CONSENT-CUM-DECLARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250 Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office. The official will return you the “ACKNOWLEDGEMENT SLIP CUM CERTIFICATE OF INSURANCE”.\n</evidence>\n<user_message>\nWhat documents and application steps are listed for Pradhan Mantri Jeevan Jyoti Bima Yojana? Please show the supporting source and say when the catalogue does not contain a detail.\n</user_message>",
+                "model_cited_numbers": [],
+                "model_answerable": null,
+                "validation_error": "ValueError: figures not in cited passages: ['2']"
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "n": 1,
+            "scheme_code": "MYS-pmjjby",
+            "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+            "verification_status": "candidate",
+            "field": "benefits",
+            "snippet": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+            "page_start": null
+          },
+          {
+            "n": 2,
+            "scheme_code": "MYS-pmjjby",
+            "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+            "verification_status": "candidate",
+            "field": "application_process",
+            "snippet": "Offline Step 01: Download and take print of the “CONSENT-CUM-DECLARATION FORM” given in the link below: https://www.jansuraksha.gov.in/Files/PMJJBY/English/ApplicationForm.pdf#zoom=250  Step 02: Duly fill and sign the application form, attach the self-attested copies of the required documents, and submit the case to the authorised official of Bank / Post Office. The official will return you the “ACKNOWLEDGEMENT SLIP …",
+            "page_start": null
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmjjby",
+      "question": "For Pradhan Mantri Jeevan Jyoti Bima Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_scheme_code": "MYS-pmjjby",
+      "resolved_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) requires the applicant to be between 18 and 50 years old and hold an individual bank or post office account. The scheme offers a one-year term life cover of ₹ 2.00 Lakhs with a premium of ₹ 436 per annum. These details are present in the stored scheme record and are not independently reviewed or approved.",
+      "citation_count": 2,
+      "citation_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmjjby"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 10776,
+        "prompt_tokens": 527,
+        "completion_tokens": 115
+      },
+      "error": null,
+      "degraded": null,
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-pmjjby:eligibility_text",
+                "score": 1.0,
+                "content": "The age of the applicant must be between 18 to 50 Years. The applicant must hold an individual bank / post office account.",
+                "scheme_code": "MYS-pmjjby",
+                "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Eligibility information (catalogue record)",
+                "field": "eligibility_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 122
+              },
+              {
+                "chunk_id": "catalogue:MYS-pmjjby:benefits",
+                "score": 1.0,
+                "content": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+                "scheme_code": "MYS-pmjjby",
+                "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+                "field": "benefits",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 265
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-pmjjby:eligibility_text",
+                    "score": 1.0,
+                    "content": "The age of the applicant must be between 18 to 50 Years. The applicant must hold an individual bank / post office account.",
+                    "scheme_code": "MYS-pmjjby",
+                    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                    "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Eligibility information (catalogue record)",
+                    "field": "eligibility_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 122
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-pmjjby:benefits",
+                    "score": 1.0,
+                    "content": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.",
+                    "scheme_code": "MYS-pmjjby",
+                    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                    "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+                    "field": "benefits",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 265
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana; field: eligibility_text; source: unverified)\nThe age of the applicant must be between 18 to 50 Years. The applicant must hold an individual bank / post office account.\n\n[2] (scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana; field: benefits; source: unverified)\nPMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason. Premium payable is ₹ 436/- per annum per subscriber, to be auto debited from the subscriber’s bank/post office account.\n</evidence>\n<user_message>\nFor Pradhan Mantri Jeevan Jyoti Bima Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.\n</user_message>",
+                "model_cited_numbers": [
+                  1,
+                  2
+                ],
+                "model_answerable": true,
+                "validation_error": null
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "chunk_id": "catalogue:MYS-pmjjby:eligibility_text",
+            "score": 1.0,
+            "scheme_code": "MYS-pmjjby",
+            "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+            "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Eligibility information (catalogue record)",
+            "field": "eligibility_text",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 122,
+            "n": 1,
+            "snippet": "The age of the applicant must be between 18 to 50 Years. The applicant must hold an individual bank / post office account."
+          },
+          {
+            "chunk_id": "catalogue:MYS-pmjjby:benefits",
+            "score": 1.0,
+            "scheme_code": "MYS-pmjjby",
+            "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "source_id": "faca45f0-1545-4463-8f60-a53a7d1bc69d",
+            "source_url": "https://www.myscheme.gov.in/schemes/pmjjby",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Pradhan Mantri Jeevan Jyoti Bima Yojana — Benefits (catalogue record)",
+            "field": "benefits",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 265,
+            "n": 2,
+            "snippet": "PMJJBY offers one- year term life cover of ₹ 2.00 Lakh to all the subscribers in the age group of 18-50 years. It covers death due to any reason.…"
+          }
+        ],
+        "capture_note": null
+      }
+    }
+  ]
+}

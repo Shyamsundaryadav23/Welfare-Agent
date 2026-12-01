@@ -1,0 +1,730 @@
+{
+  "generated_at": "2026-11-05T16:41:28.162367+00:00",
+  "read_only": true,
+  "purpose": "Capture complete passage evidence at answer-pipeline, prompt-validation, model-citation and final-reply stages.",
+  "stage_definitions": {
+    "input_passages": "Complete passages supplied to _answer_from_passages.",
+    "prompt_passages": "Complete passage objects supplied to _validated_answer after evidence filtering and token-budget selection.",
+    "model_input_user_message": "Exact user-side prompt string passed to model validation, including the actual evidence block.",
+    "model_cited_numbers": "Passage numbers returned by the validated model response; numbers refer to prompt_passages order.",
+    "final_reply_citations": "Citation objects attached to the final Reply; these may differ by fallback path."
+  },
+  "results": [
+    {
+      "case_id": null,
+      "scheme_code": "MYS-dcps",
+      "question": "For Dependent Children Pension Scheme - Punjab, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-dcps:eligibility_text",
+                "score": 1.0,
+                "content": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab — Eligibility information (catalogue record)",
+                "field": "eligibility_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 329
+              },
+              {
+                "chunk_id": "catalogue:MYS-dcps:benefits",
+                "score": 1.0,
+                "content": "Amount : ₹ 1,500/- per month",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab — Benefits (catalogue record)",
+                "field": "benefits",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 28
+              },
+              {
+                "chunk_id": "catalogue:MYS-dcps:documents_text",
+                "score": 1.0,
+                "content": "Beneficiary Photo ID cum Residence proof of the Parent/ Guardian (Driving License / Passport / Voter Card / Aadhaar Card) First page of Passbook Self Declaration Proof of disability (issued by competent authority) Date of Birth Proof of Person with Disability (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card ) Note: In case Birth Certificate is Copy of FIR of missing husband Copy of Divorce Deed Copy of disability certificate of Father Death Certificate of Father First page of Passbook (Mandatory) Self Declaration and Disability Certificate Group photo of Beneficiary with all dependents (Mandatory) Date of Birth Proof of all Dependent Children (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card) (Mandatory) ID cum…",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab — Documents (catalogue record)",
+                "field": "documents_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 844
+              },
+              {
+                "chunk_id": "catalogue:MYS-dcps:application_process",
+                "score": 1.0,
+                "content": "Step-1: Applicants have to visit the official website . Step-2 : Click on the \"Click to apply services\". Step-3 : Now login on Digital Punjab portal with Email/Phone number and password. If does have any account then register here  Step-4: Fill out the application form. Step-5 : Attach the required documents Step-6 : Submit.",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab — Application process (catalogue record)",
+                "field": "application_process",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 326
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-dcps:eligibility_text",
+                    "score": 1.0,
+                    "content": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab — Eligibility information (catalogue record)",
+                    "field": "eligibility_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 329
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-dcps:benefits",
+                    "score": 1.0,
+                    "content": "Amount : ₹ 1,500/- per month",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab — Benefits (catalogue record)",
+                    "field": "benefits",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 28
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-dcps:documents_text",
+                    "score": 1.0,
+                    "content": "Beneficiary Photo ID cum Residence proof of the Parent/ Guardian (Driving License / Passport / Voter Card / Aadhaar Card) First page of Passbook Self Declaration Proof of disability (issued by competent authority) Date of Birth Proof of Person with Disability (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card ) Note: In case Birth Certificate is Copy of FIR of missing husband Copy of Divorce Deed Copy of disability certificate of Father Death Certificate of Father First page of Passbook (Mandatory) Self Declaration and Disability Certificate Group photo of Beneficiary with all dependents (Mandatory) Date of Birth Proof of all Dependent Children (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card) (Mandatory) ID cum…",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab — Documents (catalogue record)",
+                    "field": "documents_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 844
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-dcps:application_process",
+                    "score": 1.0,
+                    "content": "Step-1: Applicants have to visit the official website . Step-2 : Click on the \"Click to apply services\". Step-3 : Now login on Digital Punjab portal with Email/Phone number and password. If does have any account then register here  Step-4: Fill out the application form. Step-5 : Attach the required documents Step-6 : Submit.",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab — Application process (catalogue record)",
+                    "field": "application_process",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 326
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Dependent Children Pension Scheme - Punjab; field: eligibility_text; source: unverified)\nApplicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.\n\n[2] (scheme: Dependent Children Pension Scheme - Punjab; field: benefits; source: unverified)\nAmount : ₹ 1,500/- per month\n\n[3] (scheme: Dependent Children Pension Scheme - Punjab; field: documents_text; source: unverified)\nBeneficiary Photo ID cum Residence proof of the Parent/ Guardian (Driving License / Passport / Voter Card / Aadhaar Card) First page of Passbook Self Declaration Proof of disability (issued by competent authority) Date of Birth Proof of Person with Disability (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card ) Note: In case Birth Certificate is Copy of FIR of missing husband Copy of Div\n\n[4] (scheme: Dependent Children Pension Scheme - Punjab; field: application_process; source: unverified)\nStep-1: Applicants have to visit the official website . Step-2 : Click on the \"Click to apply services\". Step-3 : Now login on Digital Punjab portal with Email/Phone number and password. If does have any account then register here Step-4: Fill out the application form. Step-5 : Attach the required documents Step-6 : Submit.\n</evidence>\n<user_message>\nFor Dependent Children Pension Scheme - Punjab, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.\n</user_message>",
+                "model_cited_numbers": [],
+                "model_answerable": null,
+                "validation_error": "LLMUnavailable: The language model is disabled"
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "n": 1,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "document_title": "Dependent Children Pension Scheme - Punjab",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "verification_status": "candidate",
+            "field": "eligibility_text",
+            "snippet": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+            "page_start": null
+          },
+          {
+            "n": 2,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "document_title": "Dependent Children Pension Scheme - Punjab",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "verification_status": "candidate",
+            "field": "benefits",
+            "snippet": "Amount : ₹ 1,500/- per month",
+            "page_start": null
+          },
+          {
+            "n": 3,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "document_title": "Dependent Children Pension Scheme - Punjab",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "verification_status": "candidate",
+            "field": "documents_text",
+            "snippet": "Beneficiary Photo ID cum Residence proof of the Parent/ Guardian (Driving License / Passport / Voter Card / Aadhaar Card) First page of Passbook Self Declaration Proof of disability (issued by competent authority) Date of Birth Proof of Person with Disability (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card ) Note: In case Birth Certificate is Copy of FIR …",
+            "page_start": null
+          },
+          {
+            "n": 4,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "document_title": "Dependent Children Pension Scheme - Punjab",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "verification_status": "candidate",
+            "field": "application_process",
+            "snippet": "Step-1: Applicants have to visit the official website . Step-2 : Click on the \"Click to apply services\". Step-3 : Now login on Digital Punjab portal with Email/Phone number and password. If does have any account then register here  Step-4: Fill out the application form. Step-5 : Attach the required documents Step-6 : Submit.",
+            "page_start": null
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-dcps",
+      "question": "I am not familiar with Dependent Children Pension Scheme - Punjab. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-dcps:details",
+                "score": 1.0,
+                "content": "The main objective behind launching Dependent Children Pension Scheme is to provide financial security cover to those childrens whose income is not stable due to non availability of his/ her father/ parents. This Scheme is implemented by Social Security and Women & Child Development Department of Punjab Government. Eligible Beneficiary will get Monthly Pension direct to their bank account.",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab — Scheme details (catalogue record)",
+                "field": "details",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 392
+              },
+              {
+                "chunk_id": "catalogue:MYS-dcps:eligibility_text",
+                "score": 1.0,
+                "content": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab — Eligibility information (catalogue record)",
+                "field": "eligibility_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 329
+              },
+              {
+                "chunk_id": "catalogue:MYS-dcps:benefits",
+                "score": 1.0,
+                "content": "Amount : ₹ 1,500/- per month",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab — Benefits (catalogue record)",
+                "field": "benefits",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 28
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-dcps:details",
+                    "score": 1.0,
+                    "content": "The main objective behind launching Dependent Children Pension Scheme is to provide financial security cover to those childrens whose income is not stable due to non availability of his/ her father/ parents. This Scheme is implemented by Social Security and Women & Child Development Department of Punjab Government. Eligible Beneficiary will get Monthly Pension direct to their bank account.",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab — Scheme details (catalogue record)",
+                    "field": "details",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 392
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-dcps:eligibility_text",
+                    "score": 1.0,
+                    "content": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab — Eligibility information (catalogue record)",
+                    "field": "eligibility_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 329
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-dcps:benefits",
+                    "score": 1.0,
+                    "content": "Amount : ₹ 1,500/- per month",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab — Benefits (catalogue record)",
+                    "field": "benefits",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 28
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Dependent Children Pension Scheme - Punjab; field: details; source: unverified)\nThe main objective behind launching Dependent Children Pension Scheme is to provide financial security cover to those childrens whose income is not stable due to non availability of his/ her father/ parents. This Scheme is implemented by Social Security and Women & Child Development Department of Punjab Government. Eligible Beneficiary will get Monthly Pension direct to their bank account.\n\n[2] (scheme: Dependent Children Pension Scheme - Punjab; field: eligibility_text; source: unverified)\nApplicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.\n\n[3] (scheme: Dependent Children Pension Scheme - Punjab; field: benefits; source: unverified)\nAmount : ₹ 1,500/- per month\n</evidence>\n<user_message>\nI am not familiar with Dependent Children Pension Scheme - Punjab. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?\n</user_message>",
+                "model_cited_numbers": [],
+                "model_answerable": null,
+                "validation_error": "LLMUnavailable: The language model is disabled"
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "n": 1,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "document_title": "Dependent Children Pension Scheme - Punjab",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "verification_status": "candidate",
+            "field": "details",
+            "snippet": "The main objective behind launching Dependent Children Pension Scheme is to provide financial security cover to those childrens whose income is not stable due to non availability of his/ her father/ parents. This Scheme is implemented by Social Security and Women & Child Development Department of Punjab Government. Eligible Beneficiary will get Monthly Pension direct to their bank account.",
+            "page_start": null
+          },
+          {
+            "n": 2,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "document_title": "Dependent Children Pension Scheme - Punjab",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "verification_status": "candidate",
+            "field": "eligibility_text",
+            "snippet": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+            "page_start": null
+          },
+          {
+            "n": 3,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "document_title": "Dependent Children Pension Scheme - Punjab",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "verification_status": "candidate",
+            "field": "benefits",
+            "snippet": "Amount : ₹ 1,500/- per month",
+            "page_start": null
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-dcps",
+      "question": "What documents and application steps are listed for Dependent Children Pension Scheme - Punjab? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "status": "evidence_only",
+      "answer_mode": "evidence_only",
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "a88b2f7d-73fe-4248-be8f-5bfc4c2378b6",
+                "score": 0.32553670913570015,
+                "content": "Children (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card) (Mandatory) ID cum Residence proof of the applicant/beneficiary (Driving License / Passport / Voter Card / Aadhaar Card) (Mandatory) Self-Declaration Death Certificate of both parents",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab (documents_text)",
+                "field": "documents_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 704,
+                "char_end": 1008
+              },
+              {
+                "chunk_id": "d15b4e04-070a-4112-8179-62c7f9ea979f",
+                "score": 0.2667302183494285,
+                "content": "Beneficiary Photo ID cum Residence proof of the Parent/ Guardian (Driving License / Passport / Voter Card / Aadhaar Card) First page of Passbook Self Declaration Proof of disability (issued by competent authority) Date of Birth Proof of Person with Disability (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card ) Note: In case Birth Certificate is Copy of FIR of missing husband Copy of Divorce Deed Copy of disability certificate of Father Death Certificate of Father First page of Passbook (Mandatory) Self Declaration and Disability Certificate Group photo of Beneficiary with all dependents (Mandatory) Date of Birth Proof of all Dependent Children (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab (documents_text)",
+                "field": "documents_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 794
+              },
+              {
+                "chunk_id": "84268713-809f-4f79-8523-b50bfb849877",
+                "score": 0.44004173812161973,
+                "content": "Step-2 : Click on the \"Click to apply services\". If does have any account then register here  Step-4: Fill out the application form. Step-5 : Attach the required documents Step-6 : Submit.",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab (application_process)",
+                "field": "application_process",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 326
+              },
+              {
+                "chunk_id": "de5d1b41-f309-410c-abb8-c6fa7eb19fcd",
+                "score": 0.4511434664943999,
+                "content": "The main objective behind launching Dependent Children Pension Scheme is to provide financial security cover to those childrens whose income is not stable due to non availability of his/ her father/ parents.",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab (details)",
+                "field": "details",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 392
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "a88b2f7d-73fe-4248-be8f-5bfc4c2378b6",
+                    "score": 0.32553670913570015,
+                    "content": "Children (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card) (Mandatory) ID cum Residence proof of the applicant/beneficiary (Driving License / Passport / Voter Card / Aadhaar Card) (Mandatory) Self-Declaration Death Certificate of both parents",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab (documents_text)",
+                    "field": "documents_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 704,
+                    "char_end": 1008
+                  },
+                  {
+                    "chunk_id": "d15b4e04-070a-4112-8179-62c7f9ea979f",
+                    "score": 0.2667302183494285,
+                    "content": "Beneficiary Photo ID cum Residence proof of the Parent/ Guardian (Driving License / Passport / Voter Card / Aadhaar Card) First page of Passbook Self Declaration Proof of disability (issued by competent authority) Date of Birth Proof of Person with Disability (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card ) Note: In case Birth Certificate is Copy of FIR of missing husband Copy of Divorce Deed Copy of disability certificate of Father Death Certificate of Father First page of Passbook (Mandatory) Self Declaration and Disability Certificate Group photo of Beneficiary with all dependents (Mandatory) Date of Birth Proof of all Dependent Children (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab (documents_text)",
+                    "field": "documents_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 794
+                  },
+                  {
+                    "chunk_id": "84268713-809f-4f79-8523-b50bfb849877",
+                    "score": 0.44004173812161973,
+                    "content": "Step-2 : Click on the \"Click to apply services\". If does have any account then register here  Step-4: Fill out the application form. Step-5 : Attach the required documents Step-6 : Submit.",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab (application_process)",
+                    "field": "application_process",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 326
+                  },
+                  {
+                    "chunk_id": "de5d1b41-f309-410c-abb8-c6fa7eb19fcd",
+                    "score": 0.4511434664943999,
+                    "content": "The main objective behind launching Dependent Children Pension Scheme is to provide financial security cover to those childrens whose income is not stable due to non availability of his/ her father/ parents.",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab (details)",
+                    "field": "details",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 392
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Dependent Children Pension Scheme - Punjab; field: documents_text; source: unverified)\nChildren (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card) (Mandatory) ID cum Residence proof of the applicant/beneficiary (Driving License / Passport / Voter Card / Aadhaar Card) (Mandatory) Self-Declaration Death Certificate of both parents\n\n[2] (scheme: Dependent Children Pension Scheme - Punjab; field: documents_text; source: unverified)\nBeneficiary Photo ID cum Residence proof of the Parent/ Guardian (Driving License / Passport / Voter Card / Aadhaar Card) First page of Passbook Self Declaration Proof of disability (issued by competent authority) Date of Birth Proof of Person with Disability (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card ) Note: In case Birth Certificate is Copy of FIR of missing husband Copy of Div\n\n[3] (scheme: Dependent Children Pension Scheme - Punjab; field: application_process; source: unverified)\nStep-2 : Click on the \"Click to apply services\". If does have any account then register here Step-4: Fill out the application form. Step-5 : Attach the required documents Step-6 : Submit.\n\n[4] (scheme: Dependent Children Pension Scheme - Punjab; field: details; source: unverified)\nThe main objective behind launching Dependent Children Pension Scheme is to provide financial security cover to those childrens whose income is not stable due to non availability of his/ her father/ parents.\n</evidence>\n<user_message>\nWhat documents and application steps are listed for Dependent Children Pension Scheme - Punjab? Please show the supporting source and say when the catalogue does not contain a detail.\n</user_message>",
+                "model_cited_numbers": [],
+                "model_answerable": null,
+                "validation_error": "LLMUnavailable: The language model is disabled"
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "chunk_id": "a88b2f7d-73fe-4248-be8f-5bfc4c2378b6",
+            "score": 0.3255,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Dependent Children Pension Scheme - Punjab (documents_text)",
+            "field": "documents_text",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 704,
+            "char_end": 1008,
+            "n": 1,
+            "snippet": "Children (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar Birth & Death / Aadhaar Card) (Mandatory) ID cum Residence proof of the applicant/beneficiary (Driving License / Passport / Voter Card / Aadhaar Card) (Mandatory) Self-Declaration Death Certificate of both par…"
+          },
+          {
+            "chunk_id": "d15b4e04-070a-4112-8179-62c7f9ea979f",
+            "score": 0.2667,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Dependent Children Pension Scheme - Punjab (documents_text)",
+            "field": "documents_text",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 794,
+            "n": 2,
+            "snippet": "…Father Death Certificate of Father First page of Passbook (Mandatory) Self Declaration and Disability Certificate Group photo of Beneficiary with all dependents (Mandatory) Date of Birth Proof of all Dependent Children (Voter Card / Voter List / Matriculation certificate / Certificate from Registrar"
+          },
+          {
+            "chunk_id": "84268713-809f-4f79-8523-b50bfb849877",
+            "score": 0.44,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Dependent Children Pension Scheme - Punjab (application_process)",
+            "field": "application_process",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 326,
+            "n": 3,
+            "snippet": "…If does have any account then register here  Step-4: Fill out the application form. Step-5 : Attach the required documents Step-6 : Submit."
+          },
+          {
+            "chunk_id": "de5d1b41-f309-410c-abb8-c6fa7eb19fcd",
+            "score": 0.4511,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Dependent Children Pension Scheme - Punjab (details)",
+            "field": "details",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 392,
+            "n": 4,
+            "snippet": "The main objective behind launching Dependent Children Pension Scheme is to provide financial security cover to those childrens whose income is not stable due to non availability of his/ her father/ parents."
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-dcps",
+      "question": "For Dependent Children Pension Scheme - Punjab, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-dcps:eligibility_text",
+                "score": 1.0,
+                "content": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+                "scheme_code": "MYS-dcps",
+                "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Dependent Children Pension Scheme - Punjab — Eligibility information (catalogue record)",
+                "field": "eligibility_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 329
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-dcps:eligibility_text",
+                    "score": 1.0,
+                    "content": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+                    "scheme_code": "MYS-dcps",
+                    "scheme_name": "Dependent Children Pension Scheme - Punjab",
+                    "source_id": "143aa589-a83e-4efd-9a16-caed0adc7e7d",
+                    "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Dependent Children Pension Scheme - Punjab — Eligibility information (catalogue record)",
+                    "field": "eligibility_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 329
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Dependent Children Pension Scheme - Punjab; field: eligibility_text; source: unverified)\nApplicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.\n</evidence>\n<user_message>\nFor Dependent Children Pension Scheme - Punjab, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.\n</user_message>",
+                "model_cited_numbers": [],
+                "model_answerable": null,
+                "validation_error": "LLMUnavailable: The language model is disabled"
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "n": 1,
+            "scheme_code": "MYS-dcps",
+            "scheme_name": "Dependent Children Pension Scheme - Punjab",
+            "document_title": "Dependent Children Pension Scheme - Punjab",
+            "source_url": "https://www.myscheme.gov.in/schemes/dcps",
+            "verification_status": "candidate",
+            "field": "eligibility_text",
+            "snippet": "Applicant should be a Permanent Resident of Punjab. Annual Income of Parents/ Guardian should not be more than Rs. 60,000/- per Year. The Age of Child should be below 21 Years. Mother/father or both have passed away or parents regularly absent from home or have become physically /mentally incapacitated to look after the family.",
+            "page_start": null
+          }
+        ],
+        "capture_note": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+scheme_code,rule_version,group_id,parent_group_id,operator,ordinal,label
+SYN-SENIOR-ALLOWANCE,1,g0,,AND,0,
+SYN-STUDENT-STIPEND,1,g0,,AND,0,
+SYN-ADVANCED-STUDY,1,g0,,AND,0,
+SYN-RURAL-HOUSING,1,g0,,AND,0,
+SYN-RURAL-HOUSING,1,g1,g0,NOT,2,not already a recipient
+SYN-INCOME-SUPPORT,1,g0,,AND,0,
+SYN-LIVELIHOOD-GRANT,1,g0,,AND,0,
+SYN-LIVELIHOOD-GRANT,1,g1,g0,OR,1,either pathway
+SYN-LIVELIHOOD-GRANT,1,g2,g0,NOT,2,no agricultural land
+SYN-UNVERIFIED-SCHEME,1,g0,,AND,0,

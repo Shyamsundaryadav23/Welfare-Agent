@@ -1,0 +1,69 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	receive_event(receive_event)
+	interpret_event(interpret_event)
+	validate_proposal(validate_proposal)
+	request_clarification(request_clarification)
+	invalid_event(invalid_event)
+	model_unavailable(model_unavailable)
+	request_confirmation(request_confirmation)
+	load_t1(load_t1)
+	commit_event(commit_event)
+	identify_changes(identify_changes)
+	retrieve_dependencies(retrieve_dependencies)
+	select_schemes(select_schemes)
+	evaluate_states(evaluate_states)
+	detect_transitions(detect_transitions)
+	generate_explanations(generate_explanations)
+	persist_trace(persist_trace)
+	fail(fail)
+	__end__([<p>__end__</p>]):::last
+	__start__ -. &nbsp;execute&nbsp; .-> load_t1;
+	__start__ -. &nbsp;intake&nbsp; .-> receive_event;
+	commit_event -.-> fail;
+	commit_event -.-> identify_changes;
+	detect_transitions -.-> fail;
+	detect_transitions -.-> generate_explanations;
+	evaluate_states -.-> detect_transitions;
+	evaluate_states -.-> fail;
+	generate_explanations -.-> fail;
+	generate_explanations -.-> persist_trace;
+	identify_changes -.-> fail;
+	identify_changes -.-> retrieve_dependencies;
+	interpret_event -.-> fail;
+	interpret_event -.-> model_unavailable;
+	interpret_event -.-> validate_proposal;
+	invalid_event -.-> __end__;
+	invalid_event -.-> fail;
+	load_t1 -.-> commit_event;
+	load_t1 -.-> fail;
+	model_unavailable -.-> __end__;
+	model_unavailable -.-> fail;
+	persist_trace -.-> __end__;
+	persist_trace -.-> fail;
+	receive_event -.-> fail;
+	receive_event -.-> interpret_event;
+	request_clarification -.-> __end__;
+	request_clarification -.-> fail;
+	request_confirmation -.-> __end__;
+	request_confirmation -.-> fail;
+	request_confirmation -.-> load_t1;
+	retrieve_dependencies -.-> fail;
+	retrieve_dependencies -.-> persist_trace;
+	retrieve_dependencies -.-> select_schemes;
+	select_schemes -.-> evaluate_states;
+	select_schemes -.-> fail;
+	select_schemes -.-> persist_trace;
+	validate_proposal -.-> fail;
+	validate_proposal -.-> invalid_event;
+	validate_proposal -.-> request_clarification;
+	validate_proposal -.-> request_confirmation;
+	fail --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

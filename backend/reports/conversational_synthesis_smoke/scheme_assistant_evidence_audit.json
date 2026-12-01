@@ -1,0 +1,620 @@
+{
+  "generated_at": "2026-11-05T19:24:17.834270+00:00",
+  "read_only": true,
+  "purpose": "Capture complete passage evidence at answer-pipeline, prompt-validation, model-citation and final-reply stages.",
+  "stage_definitions": {
+    "input_passages": "Complete passages supplied to _answer_from_passages.",
+    "prompt_passages": "Complete passage objects supplied to _validated_answer after evidence filtering and token-budget selection.",
+    "model_input_user_message": "Exact user-side prompt string passed to model validation, including the actual evidence block.",
+    "model_cited_numbers": "Passage numbers returned by the validated model response; numbers refer to prompt_passages order.",
+    "final_reply_citations": "Citation objects attached to the final Reply; these may differ by fallback path."
+  },
+  "results": [
+    {
+      "case_id": null,
+      "scheme_code": "MYS-ignwps",
+      "question": "For Indira Gandhi National Widow Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "status": "answered_unverified",
+      "answer_mode": "extractive_fallback",
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "5a8e866f-f85f-444c-9b4c-b974d0bcc9c6",
+                "score": 0.6385313441045252,
+                "content": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt.",
+                "scheme_code": "MYS-ignwps",
+                "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Indira Gandhi National Widow Pension Scheme (eligibility_text)",
+                "field": "eligibility_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 284
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "5a8e866f-f85f-444c-9b4c-b974d0bcc9c6",
+                    "score": 0.6385313441045252,
+                    "content": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme (eligibility_text)",
+                    "field": "eligibility_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 284
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-ignwps:benefits",
+                    "score": 1.0,
+                    "content": "A pension of Rs.300/- per month is provided to Widows between 40 years and 79 years. For persons who are 80 years and above the pension is Rs.500/- per month.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme — Benefits (catalogue record)",
+                    "field": "benefits",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 158
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-ignwps:documents_text",
+                    "score": 1.0,
+                    "content": "Death Certificate of husband – With the name of the surviving wife(widow). BPL Card. Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme — Documents (catalogue record)",
+                    "field": "documents_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 350
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-ignwps:application_process",
+                    "score": 1.0,
+                    "content": "One can download UMANG App or visit website https://web.umang.gov.in/web_new/home  The citizen can login using mobile number and OTP. Once logged In, citizen can search for NSAP. Click on “Apply Online” Fill the basic details, choose the mode of payment of pension, upload photo and click on “Submit”.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme — Application process (catalogue record)",
+                    "field": "application_process",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 301
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Indira Gandhi National Widow Pension Scheme; field: eligibility_text; source: unverified)\nThe eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:- The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt.\n\n[2] (scheme: Indira Gandhi National Widow Pension Scheme; field: benefits; source: unverified)\nA pension of Rs.300/- per month is provided to Widows between 40 years and 79 years. For persons who are 80 years and above the pension is Rs.500/- per month.\n\n[3] (scheme: Indira Gandhi National Widow Pension Scheme; field: documents_text; source: unverified)\nDeath Certificate of husband – With the name of the surviving wife(widow). BPL Card. Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate.\n\n[4] (scheme: Indira Gandhi National Widow Pension Scheme; field: application_process; source: unverified)\nOne can download UMANG App or visit website https://web.umang.gov.in/web_new/home The citizen can login using mobile number and OTP. Once logged In, citizen can search for NSAP. Click on “Apply Online” Fill the basic details, choose the mode of payment of pension, upload photo and click on “Submit”.\n</evidence>\n<user_message>\nFor Indira Gandhi National Widow Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.\n</user_message>",
+                "model_cited_numbers": [],
+                "model_answerable": null,
+                "validation_error": "LLMInvalidOutput: model did not return valid JSON"
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "chunk_id": "5a8e866f-f85f-444c-9b4c-b974d0bcc9c6",
+            "score": 0.6385,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Indira Gandhi National Widow Pension Scheme (eligibility_text)",
+            "field": "eligibility_text",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 284,
+            "n": 1,
+            "snippet": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt."
+          },
+          {
+            "chunk_id": "catalogue:MYS-ignwps:benefits",
+            "score": 1.0,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Indira Gandhi National Widow Pension Scheme — Benefits (catalogue record)",
+            "field": "benefits",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 158,
+            "n": 2,
+            "snippet": "A pension of Rs.300/- per month is provided to Widows between 40 years and 79 years. For persons who are 80 years and above the pension is Rs.500/- per month."
+          },
+          {
+            "chunk_id": "catalogue:MYS-ignwps:documents_text",
+            "score": 1.0,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Indira Gandhi National Widow Pension Scheme — Documents (catalogue record)",
+            "field": "documents_text",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 350,
+            "n": 3,
+            "snippet": "Death Certificate of husband – With the name of the surviving wife(widow).…"
+          },
+          {
+            "chunk_id": "catalogue:MYS-ignwps:application_process",
+            "score": 1.0,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Indira Gandhi National Widow Pension Scheme — Application process (catalogue record)",
+            "field": "application_process",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 301,
+            "n": 4,
+            "snippet": "…Click on “Apply Online” Fill the basic details, choose the mode of payment of pension, upload photo and click on “Submit”."
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-ignwps",
+      "question": "I am not familiar with Indira Gandhi National Widow Pension Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-ignwps:details",
+                "score": 1.0,
+                "content": "Indira Gandhi National Widow Pension Scheme (IGNWPS) is implemented by Ministry of Rural Development, Government of India. It is a non-contributory pension scheme to provide social security to widows of poor family (BPL)  of the society.",
+                "scheme_code": "MYS-ignwps",
+                "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Indira Gandhi National Widow Pension Scheme — Scheme details (catalogue record)",
+                "field": "details",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 237
+              },
+              {
+                "chunk_id": "catalogue:MYS-ignwps:eligibility_text",
+                "score": 1.0,
+                "content": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt. of India",
+                "scheme_code": "MYS-ignwps",
+                "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Indira Gandhi National Widow Pension Scheme — Eligibility information (catalogue record)",
+                "field": "eligibility_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 284
+              },
+              {
+                "chunk_id": "catalogue:MYS-ignwps:benefits",
+                "score": 1.0,
+                "content": "A pension of Rs.300/- per month is provided to Widows between 40 years and 79 years. For persons who are 80 years and above the pension is Rs.500/- per month.",
+                "scheme_code": "MYS-ignwps",
+                "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Indira Gandhi National Widow Pension Scheme — Benefits (catalogue record)",
+                "field": "benefits",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 158
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-ignwps:details",
+                    "score": 1.0,
+                    "content": "Indira Gandhi National Widow Pension Scheme (IGNWPS) is implemented by Ministry of Rural Development, Government of India. It is a non-contributory pension scheme to provide social security to widows of poor family (BPL)  of the society.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme — Scheme details (catalogue record)",
+                    "field": "details",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 237
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-ignwps:eligibility_text",
+                    "score": 1.0,
+                    "content": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt. of India",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme — Eligibility information (catalogue record)",
+                    "field": "eligibility_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 284
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-ignwps:benefits",
+                    "score": 1.0,
+                    "content": "A pension of Rs.300/- per month is provided to Widows between 40 years and 79 years. For persons who are 80 years and above the pension is Rs.500/- per month.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme — Benefits (catalogue record)",
+                    "field": "benefits",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 158
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Indira Gandhi National Widow Pension Scheme; field: details; source: unverified)\nIndira Gandhi National Widow Pension Scheme (IGNWPS) is implemented by Ministry of Rural Development, Government of India. It is a non-contributory pension scheme to provide social security to widows of poor family (BPL) of the society.\n\n[2] (scheme: Indira Gandhi National Widow Pension Scheme; field: eligibility_text; source: unverified)\nThe eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:- The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt. of India\n\n[3] (scheme: Indira Gandhi National Widow Pension Scheme; field: benefits; source: unverified)\nA pension of Rs.300/- per month is provided to Widows between 40 years and 79 years. For persons who are 80 years and above the pension is Rs.500/- per month.\n</evidence>\n<user_message>\nI am not familiar with Indira Gandhi National Widow Pension Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?\n</user_message>",
+                "model_cited_numbers": [
+                  1,
+                  2,
+                  3
+                ],
+                "model_answerable": true,
+                "validation_error": null
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "chunk_id": "catalogue:MYS-ignwps:details",
+            "score": 1.0,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Indira Gandhi National Widow Pension Scheme — Scheme details (catalogue record)",
+            "field": "details",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 237,
+            "n": 1,
+            "snippet": "Indira Gandhi National Widow Pension Scheme (IGNWPS) is implemented by Ministry of Rural Development, Government of India. It is a non-contributory pension scheme to provide social security to widows of poor family (BPL)  of the society."
+          },
+          {
+            "chunk_id": "catalogue:MYS-ignwps:eligibility_text",
+            "score": 1.0,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Indira Gandhi National Widow Pension Scheme — Eligibility information (catalogue record)",
+            "field": "eligibility_text",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 284,
+            "n": 2,
+            "snippet": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt.…"
+          },
+          {
+            "chunk_id": "catalogue:MYS-ignwps:benefits",
+            "score": 1.0,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Indira Gandhi National Widow Pension Scheme — Benefits (catalogue record)",
+            "field": "benefits",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 158,
+            "n": 3,
+            "snippet": "A pension of Rs.300/- per month is provided to Widows between 40 years and 79 years. For persons who are 80 years and above the pension is Rs.500/- per month."
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-ignwps",
+      "question": "What documents and application steps are listed for Indira Gandhi National Widow Pension Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "catalogue:MYS-ignwps:documents_text",
+                "score": 1.0,
+                "content": "Death Certificate of husband – With the name of the surviving wife(widow). BPL Card. Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate.",
+                "scheme_code": "MYS-ignwps",
+                "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Indira Gandhi National Widow Pension Scheme — Documents (catalogue record)",
+                "field": "documents_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 350
+              },
+              {
+                "chunk_id": "catalogue:MYS-ignwps:application_process",
+                "score": 1.0,
+                "content": "One can download UMANG App or visit website https://web.umang.gov.in/web_new/home  The citizen can login using mobile number and OTP. Once logged In, citizen can search for NSAP. Click on “Apply Online” Fill the basic details, choose the mode of payment of pension, upload photo and click on “Submit”.",
+                "scheme_code": "MYS-ignwps",
+                "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Indira Gandhi National Widow Pension Scheme — Application process (catalogue record)",
+                "field": "application_process",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 301
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "catalogue:MYS-ignwps:documents_text",
+                    "score": 1.0,
+                    "content": "Death Certificate of husband – With the name of the surviving wife(widow). BPL Card. Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme — Documents (catalogue record)",
+                    "field": "documents_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 350
+                  },
+                  {
+                    "chunk_id": "catalogue:MYS-ignwps:application_process",
+                    "score": 1.0,
+                    "content": "One can download UMANG App or visit website https://web.umang.gov.in/web_new/home  The citizen can login using mobile number and OTP. Once logged In, citizen can search for NSAP. Click on “Apply Online” Fill the basic details, choose the mode of payment of pension, upload photo and click on “Submit”.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme — Application process (catalogue record)",
+                    "field": "application_process",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 301
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Indira Gandhi National Widow Pension Scheme; field: documents_text; source: unverified)\nDeath Certificate of husband – With the name of the surviving wife(widow). BPL Card. Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate.\n\n[2] (scheme: Indira Gandhi National Widow Pension Scheme; field: application_process; source: unverified)\nOne can download UMANG App or visit website https://web.umang.gov.in/web_new/home The citizen can login using mobile number and OTP. Once logged In, citizen can search for NSAP. Click on “Apply Online” Fill the basic details, choose the mode of payment of pension, upload photo and click on “Submit”.\n</evidence>\n<user_message>\nWhat documents and application steps are listed for Indira Gandhi National Widow Pension Scheme? Please show the supporting source and say when the catalogue does not contain a detail.\n</user_message>",
+                "model_cited_numbers": [],
+                "model_answerable": null,
+                "validation_error": "ValueError: answer expands acronyms not defined in cited evidence: ['NSAP (National Service Account Number)']"
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "n": 1,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "document_title": "Indira Gandhi National Widow Pension Scheme",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "verification_status": "candidate",
+            "field": "documents_text",
+            "snippet": "Death Certificate of husband – With the name of the surviving wife(widow). BPL Card. Age Proof - For age, the birth certificate or school certificate may be relied on. In their absence ration card and EPIC may be considered. If there is no valid document, any Medical Officer of any government hospital may be authorized to issue the age certificate.",
+            "page_start": null
+          },
+          {
+            "n": 2,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "document_title": "Indira Gandhi National Widow Pension Scheme",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "verification_status": "candidate",
+            "field": "application_process",
+            "snippet": "One can download UMANG App or visit website https://web.umang.gov.in/web_new/home  The citizen can login using mobile number and OTP. Once logged In, citizen can search for NSAP. Click on “Apply Online” Fill the basic details, choose the mode of payment of pension, upload photo and click on “Submit”.",
+            "page_start": null
+          }
+        ],
+        "capture_note": null
+      }
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-ignwps",
+      "question": "For Indira Gandhi National Widow Pension Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "status": "answered_unverified",
+      "answer_mode": "llm_grounded",
+      "evidence_audit": {
+        "answer_calls": [
+          {
+            "evidence_basis": "unverified",
+            "input_passages": [
+              {
+                "chunk_id": "5a8e866f-f85f-444c-9b4c-b974d0bcc9c6",
+                "score": 0.6847414043279721,
+                "content": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt.",
+                "scheme_code": "MYS-ignwps",
+                "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                "source_type": "myscheme_portal",
+                "verification_status": "candidate",
+                "collected_at": null,
+                "document_title": "Indira Gandhi National Widow Pension Scheme (eligibility_text)",
+                "field": "eligibility_text",
+                "page_start": null,
+                "page_end": null,
+                "char_start": 0,
+                "char_end": 284
+              }
+            ],
+            "validated_calls": [
+              {
+                "prompt_passages": [
+                  {
+                    "chunk_id": "5a8e866f-f85f-444c-9b4c-b974d0bcc9c6",
+                    "score": 0.6847414043279721,
+                    "content": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt.",
+                    "scheme_code": "MYS-ignwps",
+                    "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+                    "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+                    "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+                    "source_type": "myscheme_portal",
+                    "verification_status": "candidate",
+                    "collected_at": null,
+                    "document_title": "Indira Gandhi National Widow Pension Scheme (eligibility_text)",
+                    "field": "eligibility_text",
+                    "page_start": null,
+                    "page_end": null,
+                    "char_start": 0,
+                    "char_end": 284
+                  }
+                ],
+                "model_input_user_message": "<evidence>\n[1] (scheme: Indira Gandhi National Widow Pension Scheme; field: eligibility_text; source: unverified)\nThe eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:- The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt.\n</evidence>\n<user_message>\nFor Indira Gandhi National Widow Pension Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.\n</user_message>",
+                "model_cited_numbers": [
+                  1
+                ],
+                "model_answerable": true,
+                "validation_error": null
+              }
+            ],
+            "answer_error": null
+          }
+        ],
+        "final_reply_citations": [
+          {
+            "chunk_id": "5a8e866f-f85f-444c-9b4c-b974d0bcc9c6",
+            "score": 0.6847,
+            "scheme_code": "MYS-ignwps",
+            "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+            "source_id": "665d8117-cefc-4c11-9372-683d7cc981a3",
+            "source_url": "https://www.myscheme.gov.in/schemes/ignwps",
+            "source_type": "myscheme_portal",
+            "verification_status": "candidate",
+            "collected_at": null,
+            "document_title": "Indira Gandhi National Widow Pension Scheme (eligibility_text)",
+            "field": "eligibility_text",
+            "page_start": null,
+            "page_end": null,
+            "char_start": 0,
+            "char_end": 284,
+            "n": 1,
+            "snippet": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:-  The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt."
+          }
+        ],
+        "capture_note": null
+      }
+    }
+  ]
+}

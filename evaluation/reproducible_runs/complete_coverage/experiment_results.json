@@ -1,0 +1,1845 @@
+{
+  "experiment_version": "research-harness-v1",
+  "dataset_version": "synthetic-v1",
+  "seed": 42,
+  "rule_snapshot_sha256": "b66b248d8c2646e730cc436825fbba1247bd5ddc90ad1fd8209f8f2decca1438",
+  "config": {
+    "profiles": 3,
+    "schemes": 50,
+    "events_per_profile": 3,
+    "dependency_coverage": 1.0
+  },
+  "runs": 1,
+  "counts": {
+    "profiles": 3,
+    "events_per_profile": 3,
+    "events_processed": 9,
+    "schemes": 50,
+    "approved_rule_versions": [
+      1
+    ],
+    "dependency_records": 50,
+    "incomplete_dependency_events": 0
+  },
+  "metrics": {
+    "event_interpretation_accuracy": 1.0,
+    "affected_scheme_precision_recall_f1": {
+      "tp": 120,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "transition_precision_recall_f1": {
+      "tp": 81,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "evaluation_reduction_percent": 73.33333333333333,
+    "individual_rule_evaluation_reduction_percent": 73.33333333333333,
+    "full_scheme_evaluations": 900,
+    "proposed_scheme_evaluations": 240,
+    "static_snapshot_scheme_evaluations": 450,
+    "full_individual_rule_evaluations": 900,
+    "proposed_individual_rule_evaluations": 240,
+    "unnecessary_scheme_state_evaluations": 0,
+    "mean_full_reevaluation_ms": 0.06234122224668681,
+    "mean_proposed_reevaluation_ms": 0.01111055553337792,
+    "mean_static_snapshot_ms": 0.020538777814888616,
+    "explanation_correctness": 1.0
+  },
+  "metric_notes": {
+    "interpretation": "exact match of deterministic mock parser output to synthetic intended changes; not live LLM performance",
+    "affected_scheme_ground_truth": "schemes whose frozen rule conditions consume at least one changed attribute; computed independently of dependencies",
+    "transition_ground_truth": "definitive ELIGIBLE/NOT_ELIGIBLE status change under full-catalogue evaluation; UNKNOWN excluded",
+    "explanation_correctness": "checks generated structured explanation evidence refers to a present frozen rule version; does not assess natural-language quality",
+    "timing": "local wall-clock Python execution; machine-dependent, not a production latency claim",
+    "evaluation_reduction": "scheme evaluations across both T1 and T2 snapshots for each event. Rule-evaluation counts are reported separately",
+    "zero_denominator": "precision/recall/F1 are 0.0 when their denominator is zero"
+  },
+  "events": [
+    {
+      "run": 1,
+      "profile_id": "SYN-P0001",
+      "event_id": "P0001-E001",
+      "event_attributes": [
+        "land_acres"
+      ],
+      "changed_attributes": [
+        "land_acres"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-005",
+        "SYN-010",
+        "SYN-015",
+        "SYN-020",
+        "SYN-025",
+        "SYN-030",
+        "SYN-035",
+        "SYN-040",
+        "SYN-045",
+        "SYN-050"
+      ],
+      "selected_scheme_count": 10,
+      "reference_relevant_scheme_codes": [
+        "SYN-005",
+        "SYN-010",
+        "SYN-015",
+        "SYN-020",
+        "SYN-025",
+        "SYN-030",
+        "SYN-035",
+        "SYN-040",
+        "SYN-045",
+        "SYN-050"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-005",
+        "SYN-015",
+        "SYN-020",
+        "SYN-035"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-005",
+        "SYN-015",
+        "SYN-020",
+        "SYN-035"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.026496,
+      "full_reevaluation_ms": 0.059884,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.008854,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-005",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 0.5
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-015",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 1.0
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-020",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 0.5
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-035",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 0.5
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "profile_id": "SYN-P0001",
+      "event_id": "P0001-E002",
+      "event_attributes": [
+        "annual_income"
+      ],
+      "changed_attributes": [
+        "annual_income"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-001",
+        "SYN-006",
+        "SYN-011",
+        "SYN-016",
+        "SYN-021",
+        "SYN-026",
+        "SYN-031",
+        "SYN-036",
+        "SYN-041",
+        "SYN-046"
+      ],
+      "selected_scheme_count": 10,
+      "reference_relevant_scheme_codes": [
+        "SYN-001",
+        "SYN-006",
+        "SYN-011",
+        "SYN-016",
+        "SYN-021",
+        "SYN-026",
+        "SYN-031",
+        "SYN-036",
+        "SYN-041",
+        "SYN-046"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-006",
+        "SYN-016",
+        "SYN-036",
+        "SYN-041",
+        "SYN-046"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-006",
+        "SYN-016",
+        "SYN-036",
+        "SYN-041",
+        "SYN-046"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.019803,
+      "full_reevaluation_ms": 0.052167,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.007731,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-006",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 180000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-016",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 300000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-036",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 240000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-041",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 180000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-046",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 360000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "profile_id": "SYN-P0001",
+      "event_id": "P0001-E003",
+      "event_attributes": [
+        "annual_income",
+        "state"
+      ],
+      "changed_attributes": [
+        "annual_income",
+        "state"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-001",
+        "SYN-003",
+        "SYN-006",
+        "SYN-008",
+        "SYN-011",
+        "SYN-013",
+        "SYN-016",
+        "SYN-018",
+        "SYN-021",
+        "SYN-023",
+        "SYN-026",
+        "SYN-028",
+        "SYN-031",
+        "SYN-033",
+        "SYN-036",
+        "SYN-038",
+        "SYN-041",
+        "SYN-043",
+        "SYN-046",
+        "SYN-048"
+      ],
+      "selected_scheme_count": 20,
+      "reference_relevant_scheme_codes": [
+        "SYN-001",
+        "SYN-003",
+        "SYN-006",
+        "SYN-008",
+        "SYN-011",
+        "SYN-013",
+        "SYN-016",
+        "SYN-018",
+        "SYN-021",
+        "SYN-023",
+        "SYN-026",
+        "SYN-028",
+        "SYN-031",
+        "SYN-033",
+        "SYN-036",
+        "SYN-038",
+        "SYN-041",
+        "SYN-043",
+        "SYN-046",
+        "SYN-048"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-001",
+        "SYN-003",
+        "SYN-006",
+        "SYN-011",
+        "SYN-013",
+        "SYN-016",
+        "SYN-018",
+        "SYN-021",
+        "SYN-026",
+        "SYN-028",
+        "SYN-031",
+        "SYN-033",
+        "SYN-036",
+        "SYN-041",
+        "SYN-043",
+        "SYN-046"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-001",
+        "SYN-003",
+        "SYN-006",
+        "SYN-011",
+        "SYN-013",
+        "SYN-016",
+        "SYN-018",
+        "SYN-021",
+        "SYN-026",
+        "SYN-028",
+        "SYN-031",
+        "SYN-033",
+        "SYN-036",
+        "SYN-041",
+        "SYN-043",
+        "SYN-046"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.01945,
+      "full_reevaluation_ms": 0.055439,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.017034,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-001",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-003",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Gujarat"
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-006",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 180000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-011",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 450000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-013",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Gujarat"
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-016",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 300000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-018",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Karnataka"
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-021",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 450000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-026",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-028",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Karnataka"
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-031",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-033",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Karnataka"
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-036",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 240000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-041",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 180000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-043",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Karnataka"
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-046",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 360000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "profile_id": "SYN-P0002",
+      "event_id": "P0002-E001",
+      "event_attributes": [
+        "household_size"
+      ],
+      "changed_attributes": [
+        "household_size"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-004",
+        "SYN-009",
+        "SYN-014",
+        "SYN-019",
+        "SYN-024",
+        "SYN-029",
+        "SYN-034",
+        "SYN-039",
+        "SYN-044",
+        "SYN-049"
+      ],
+      "selected_scheme_count": 10,
+      "reference_relevant_scheme_codes": [
+        "SYN-004",
+        "SYN-009",
+        "SYN-014",
+        "SYN-019",
+        "SYN-024",
+        "SYN-029",
+        "SYN-034",
+        "SYN-039",
+        "SYN-044",
+        "SYN-049"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-009",
+        "SYN-019",
+        "SYN-024",
+        "SYN-039"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-009",
+        "SYN-019",
+        "SYN-024",
+        "SYN-039"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.018847,
+      "full_reevaluation_ms": 0.051819,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.007941,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-009",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "household_size",
+              "operator": ">=",
+              "value": 6
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-019",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "household_size",
+              "operator": ">=",
+              "value": 6
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-024",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "household_size",
+              "operator": ">=",
+              "value": 6
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-039",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "household_size",
+              "operator": ">=",
+              "value": 6
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "profile_id": "SYN-P0002",
+      "event_id": "P0002-E002",
+      "event_attributes": [
+        "land_acres"
+      ],
+      "changed_attributes": [
+        "land_acres"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-005",
+        "SYN-010",
+        "SYN-015",
+        "SYN-020",
+        "SYN-025",
+        "SYN-030",
+        "SYN-035",
+        "SYN-040",
+        "SYN-045",
+        "SYN-050"
+      ],
+      "selected_scheme_count": 10,
+      "reference_relevant_scheme_codes": [
+        "SYN-005",
+        "SYN-010",
+        "SYN-015",
+        "SYN-020",
+        "SYN-025",
+        "SYN-030",
+        "SYN-035",
+        "SYN-040",
+        "SYN-045",
+        "SYN-050"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-005",
+        "SYN-010",
+        "SYN-015",
+        "SYN-020",
+        "SYN-025",
+        "SYN-030",
+        "SYN-035",
+        "SYN-040",
+        "SYN-045",
+        "SYN-050"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-005",
+        "SYN-010",
+        "SYN-015",
+        "SYN-020",
+        "SYN-025",
+        "SYN-030",
+        "SYN-035",
+        "SYN-040",
+        "SYN-045",
+        "SYN-050"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.027103,
+      "full_reevaluation_ms": 0.131811,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.00872,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-005",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 0.5
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-010",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 3.0
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-015",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 1.0
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-020",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 0.5
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-025",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 2.0
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-030",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 3.0
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-035",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 0.5
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-040",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 2.0
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-045",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 2.0
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-050",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "land_acres",
+              "operator": "<=",
+              "value": 2.0
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "profile_id": "SYN-P0002",
+      "event_id": "P0002-E003",
+      "event_attributes": [
+        "annual_income",
+        "household_size"
+      ],
+      "changed_attributes": [
+        "annual_income",
+        "household_size"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-001",
+        "SYN-004",
+        "SYN-006",
+        "SYN-009",
+        "SYN-011",
+        "SYN-014",
+        "SYN-016",
+        "SYN-019",
+        "SYN-021",
+        "SYN-024",
+        "SYN-026",
+        "SYN-029",
+        "SYN-031",
+        "SYN-034",
+        "SYN-036",
+        "SYN-039",
+        "SYN-041",
+        "SYN-044",
+        "SYN-046",
+        "SYN-049"
+      ],
+      "selected_scheme_count": 20,
+      "reference_relevant_scheme_codes": [
+        "SYN-001",
+        "SYN-004",
+        "SYN-006",
+        "SYN-009",
+        "SYN-011",
+        "SYN-014",
+        "SYN-016",
+        "SYN-019",
+        "SYN-021",
+        "SYN-024",
+        "SYN-026",
+        "SYN-029",
+        "SYN-031",
+        "SYN-034",
+        "SYN-036",
+        "SYN-039",
+        "SYN-041",
+        "SYN-044",
+        "SYN-046",
+        "SYN-049"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-001",
+        "SYN-009",
+        "SYN-011",
+        "SYN-019",
+        "SYN-021",
+        "SYN-024",
+        "SYN-026",
+        "SYN-031",
+        "SYN-039"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-001",
+        "SYN-009",
+        "SYN-011",
+        "SYN-019",
+        "SYN-021",
+        "SYN-024",
+        "SYN-026",
+        "SYN-031",
+        "SYN-039"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.019395,
+      "full_reevaluation_ms": 0.05227,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.015468,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-001",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-009",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "household_size",
+              "operator": ">=",
+              "value": 6
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-011",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 450000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-019",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "household_size",
+              "operator": ">=",
+              "value": 6
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-021",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 450000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-024",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "household_size",
+              "operator": ">=",
+              "value": 6
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-026",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-031",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-039",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "household_size",
+              "operator": ">=",
+              "value": 6
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "profile_id": "SYN-P0003",
+      "event_id": "P0003-E001",
+      "event_attributes": [
+        "annual_income"
+      ],
+      "changed_attributes": [
+        "annual_income"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-001",
+        "SYN-006",
+        "SYN-011",
+        "SYN-016",
+        "SYN-021",
+        "SYN-026",
+        "SYN-031",
+        "SYN-036",
+        "SYN-041",
+        "SYN-046"
+      ],
+      "selected_scheme_count": 10,
+      "reference_relevant_scheme_codes": [
+        "SYN-001",
+        "SYN-006",
+        "SYN-011",
+        "SYN-016",
+        "SYN-021",
+        "SYN-026",
+        "SYN-031",
+        "SYN-036",
+        "SYN-041",
+        "SYN-046"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-001",
+        "SYN-006",
+        "SYN-011",
+        "SYN-016",
+        "SYN-021",
+        "SYN-026",
+        "SYN-031",
+        "SYN-036",
+        "SYN-041",
+        "SYN-046"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-001",
+        "SYN-006",
+        "SYN-011",
+        "SYN-016",
+        "SYN-021",
+        "SYN-026",
+        "SYN-031",
+        "SYN-036",
+        "SYN-041",
+        "SYN-046"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.01786,
+      "full_reevaluation_ms": 0.053639,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.007864,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-001",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-006",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 180000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-011",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 450000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-016",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 300000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-021",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 450000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-026",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-031",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-036",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 240000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-041",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 180000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-046",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 360000
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "profile_id": "SYN-P0003",
+      "event_id": "P0003-E002",
+      "event_attributes": [
+        "state"
+      ],
+      "changed_attributes": [
+        "state"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-003",
+        "SYN-008",
+        "SYN-013",
+        "SYN-018",
+        "SYN-023",
+        "SYN-028",
+        "SYN-033",
+        "SYN-038",
+        "SYN-043",
+        "SYN-048"
+      ],
+      "selected_scheme_count": 10,
+      "reference_relevant_scheme_codes": [
+        "SYN-003",
+        "SYN-008",
+        "SYN-013",
+        "SYN-018",
+        "SYN-023",
+        "SYN-028",
+        "SYN-033",
+        "SYN-038",
+        "SYN-043",
+        "SYN-048"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-008",
+        "SYN-038",
+        "SYN-048"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-008",
+        "SYN-038",
+        "SYN-048"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.017709,
+      "full_reevaluation_ms": 0.051962,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.009167,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-008",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Tamil Nadu"
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-038",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Rajasthan"
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-048",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "state",
+              "operator": "==",
+              "value": "Rajasthan"
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "profile_id": "SYN-P0003",
+      "event_id": "P0003-E003",
+      "event_attributes": [
+        "employment_status",
+        "annual_income"
+      ],
+      "changed_attributes": [
+        "annual_income",
+        "employment_status"
+      ],
+      "static_snapshot_scheme_count": 50,
+      "full_catalogue_scheme_count": 50,
+      "selected_scheme_codes": [
+        "SYN-001",
+        "SYN-002",
+        "SYN-006",
+        "SYN-007",
+        "SYN-011",
+        "SYN-012",
+        "SYN-016",
+        "SYN-017",
+        "SYN-021",
+        "SYN-022",
+        "SYN-026",
+        "SYN-027",
+        "SYN-031",
+        "SYN-032",
+        "SYN-036",
+        "SYN-037",
+        "SYN-041",
+        "SYN-042",
+        "SYN-046",
+        "SYN-047"
+      ],
+      "selected_scheme_count": 20,
+      "reference_relevant_scheme_codes": [
+        "SYN-001",
+        "SYN-002",
+        "SYN-006",
+        "SYN-007",
+        "SYN-011",
+        "SYN-012",
+        "SYN-016",
+        "SYN-017",
+        "SYN-021",
+        "SYN-022",
+        "SYN-026",
+        "SYN-027",
+        "SYN-031",
+        "SYN-032",
+        "SYN-036",
+        "SYN-037",
+        "SYN-041",
+        "SYN-042",
+        "SYN-046",
+        "SYN-047"
+      ],
+      "missing_dependency_scheme_codes": [],
+      "reference_transition_scheme_codes": [
+        "SYN-001",
+        "SYN-002",
+        "SYN-006",
+        "SYN-007",
+        "SYN-011",
+        "SYN-012",
+        "SYN-016",
+        "SYN-017",
+        "SYN-021",
+        "SYN-022",
+        "SYN-026",
+        "SYN-027",
+        "SYN-031",
+        "SYN-032",
+        "SYN-036",
+        "SYN-037",
+        "SYN-041",
+        "SYN-042",
+        "SYN-046",
+        "SYN-047"
+      ],
+      "proposed_transition_scheme_codes": [
+        "SYN-001",
+        "SYN-002",
+        "SYN-006",
+        "SYN-007",
+        "SYN-011",
+        "SYN-012",
+        "SYN-016",
+        "SYN-017",
+        "SYN-021",
+        "SYN-022",
+        "SYN-026",
+        "SYN-027",
+        "SYN-031",
+        "SYN-032",
+        "SYN-036",
+        "SYN-037",
+        "SYN-041",
+        "SYN-042",
+        "SYN-046",
+        "SYN-047"
+      ],
+      "coverage_complete_for_event": true,
+      "static_ms": 0.018186,
+      "full_reevaluation_ms": 0.05208,
+      "affected_precision": 1.0,
+      "affected_recall": 1.0,
+      "transition_f1": 1.0,
+      "proposed_reevaluation_ms": 0.017216,
+      "explanation_evidence": [
+        {
+          "scheme_code": "SYN-001",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-002",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-006",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 180000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-007",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-011",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 450000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-012",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-016",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 300000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-017",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-021",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 450000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-022",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-026",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-027",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-031",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 600000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-032",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-036",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 240000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-037",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-041",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 180000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-042",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-046",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "annual_income",
+              "operator": "<=",
+              "value": 360000
+            }
+          ],
+          "t1": "NOT_ELIGIBLE",
+          "t2": "ELIGIBLE"
+        },
+        {
+          "scheme_code": "SYN-047",
+          "rule_version": 1,
+          "conditions": [
+            {
+              "attribute": "employment_status",
+              "operator": "in",
+              "value": [
+                "unemployed",
+                "self_employed"
+              ]
+            }
+          ],
+          "t1": "ELIGIBLE",
+          "t2": "NOT_ELIGIBLE"
+        }
+      ]
+    }
+  ]
+}

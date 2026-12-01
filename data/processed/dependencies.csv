@@ -1,0 +1,9 @@
+scheme_code,dependency_type,attribute,depends_on_scheme_code,status,note
+MYS-pmjjby,rule_input,age,,candidate,Derived from candidate structured rule; approve only after second-person rule review.
+MYS-pmjjby,rule_input,has_participating_bank_or_post_office_account,,candidate,Derived from candidate structured rule; approve only after second-person rule review.
+MYS-pmsby,rule_input,age,,candidate,Derived from candidate structured rule; approve only after second-person rule review.
+MYS-pmsby,rule_input,has_participating_bank_or_post_office_account,,candidate,Derived from candidate structured rule; approve only after second-person rule review.
+MYS-apy,rule_input,age,,candidate,Derived from candidate structured rule; approve only after second-person rule review.
+MYS-apy,rule_input,has_savings_bank_or_post_office_savings_account,,candidate,Derived from candidate structured rule; approve only after second-person rule review.
+MYS-apy,rule_input,is_indian_citizen,,candidate,Derived from candidate structured rule; approve only after second-person rule review.
+MYS-apy,rule_input,is_or_has_been_income_tax_payer,,candidate,Derived from candidate structured rule; approve only after second-person rule review.

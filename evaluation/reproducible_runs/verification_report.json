@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "scope": "offline synthetic research harness only; not full API/database/frontend acceptance",
+  "checks": {
+    "standalone_tests": "passed",
+    "income_threshold_acceptance": "passed",
+    "full_coverage_experiment": "passed",
+    "incomplete_coverage_experiment": "passed"
+  },
+  "complete_coverage": {
+    "counts": {
+      "profiles": 3,
+      "events_per_profile": 3,
+      "events_processed": 9,
+      "schemes": 50,
+      "approved_rule_versions": [
+        1
+      ],
+      "dependency_records": 50,
+      "incomplete_dependency_events": 0
+    },
+    "metrics": {
+      "event_interpretation_accuracy": 1.0,
+      "affected_scheme_precision_recall_f1": {
+        "tp": 120,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "transition_precision_recall_f1": {
+        "tp": 81,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "evaluation_reduction_percent": 73.33333333333333,
+      "individual_rule_evaluation_reduction_percent": 73.33333333333333,
+      "full_scheme_evaluations": 900,
+      "proposed_scheme_evaluations": 240,
+      "static_snapshot_scheme_evaluations": 450,
+      "full_individual_rule_evaluations": 900,
+      "proposed_individual_rule_evaluations": 240,
+      "unnecessary_scheme_state_evaluations": 0,
+      "mean_full_reevaluation_ms": 0.06234122224668681,
+      "mean_proposed_reevaluation_ms": 0.01111055553337792,
+      "mean_static_snapshot_ms": 0.020538777814888616,
+      "explanation_correctness": 1.0
+    },
+    "rule_snapshot_sha256": "b66b248d8c2646e730cc436825fbba1247bd5ddc90ad1fd8209f8f2decca1438"
+  },
+  "incomplete_coverage": {
+    "counts": {
+      "profiles": 3,
+      "events_per_profile": 3,
+      "events_processed": 9,
+      "schemes": 50,
+      "approved_rule_versions": [
+        1
+      ],
+      "dependency_records": 27,
+      "incomplete_dependency_events": 9
+    },
+    "metrics": {
+      "event_interpretation_accuracy": 1.0,
+      "affected_scheme_precision_recall_f1": {
+        "tp": 73,
+        "fp": 0,
+        "fn": 47,
+        "precision": 1.0,
+        "recall": 0.6083333333333333,
+        "f1": 0.7564766839378237
+      },
+      "transition_precision_recall_f1": {
+        "tp": 51,
+        "fp": 0,
+        "fn": 30,
+        "precision": 1.0,
+        "recall": 0.6296296296296297,
+        "f1": 0.7727272727272727
+      },
+      "evaluation_reduction_percent": 83.77777777777777,
+      "individual_rule_evaluation_reduction_percent": 83.77777777777777,
+      "full_scheme_evaluations": 900,
+      "proposed_scheme_evaluations": 146,
+      "static_snapshot_scheme_evaluations": 450,
+      "full_individual_rule_evaluations": 900,
+      "proposed_individual_rule_evaluations": 146,
+      "unnecessary_scheme_state_evaluations": 0,
+      "mean_full_reevaluation_ms": 0.05553300002247852,
+      "mean_proposed_reevaluation_ms": 0.007383888841003581,
+      "mean_static_snapshot_ms": 0.03100777780673525,
+      "explanation_correctness": 1.0
+    },
+    "rule_snapshot_sha256": "458c4aaa73c5156dc2c806044a61e0610fa74491bd60742bffb556f0e1626004"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "selected_rows": 50,
+  "unique_scheme_ids": 50,
+  "unique_slugs": 50,
+  "matched_raw_catalogue_rows": 50,
+  "distinct_attribute_labels": 77,
+  "attribute_labels_exactly_in_backend_vocabulary": 6,
+  "attribute_labels_requiring_mapping": 71,
+  "level_counts": {
+    "Central": 20,
+    "State": 30
+  },
+  "state_or_ut_count_including_india_label": 19,
+  "state_or_ut_count_excluding_india_label": 18,
+  "candidate_build_ok": true,
+  "candidate_build_errors": 0,
+  "verified_rules_created": 0,
+  "approved_rules_created": 0
+}

@@ -1,0 +1,22 @@
+{
+  "dataset_version": "synthetic-v1",
+  "seed": 42,
+  "config": {
+    "profiles": 3,
+    "schemes": 50,
+    "events_per_profile": 3,
+    "dependency_coverage": 1.0
+  },
+  "counts": {
+    "profiles": 3,
+    "events_per_profile": 3,
+    "events_processed": 9,
+    "schemes": 50,
+    "approved_rule_versions": [
+      1
+    ],
+    "dependency_records": 50,
+    "incomplete_dependency_events": 0
+  },
+  "rule_snapshot_sha256": "b66b248d8c2646e730cc436825fbba1247bd5ddc90ad1fd8209f8f2decca1438"
+}

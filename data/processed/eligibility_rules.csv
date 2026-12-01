@@ -1,0 +1,12 @@
+scheme_code,rule_version,group_id,ordinal,attribute,operator,value_type,value_json,unit,valid_from,valid_to,condition_status,condition_description,source_url
+MYS-pmjjby,1,S16-V1-ROOT,0,age,between,number_range,"[18, 50]",years,,,candidate,Applicant is in the stated 18–50 age group for joining.,https://financialservices.gov.in/pmjjby
+MYS-pmjjby,1,S16-V1-ROOT,1,has_participating_bank_or_post_office_account,eq,boolean,true,,,,candidate,Applicant holds an individual account at a participating bank or post office.,https://financialservices.gov.in/pmjjby
+MYS-pmsby,1,S17-V1-ROOT,0,age,between,number_range,"[18, 70]",years,,,candidate,Applicant is in the stated 18–70 age group for joining.,https://financialservices.gov.in/pmsby
+MYS-pmsby,1,S17-V1-ROOT,1,has_participating_bank_or_post_office_account,eq,boolean,true,,,,candidate,Applicant holds an individual account at a participating bank or post office.,https://financialservices.gov.in/pmsby
+MYS-apy,1,S18-V1-ROOT,0,age,between,number_range,"[18, 40]",years,,,candidate,Applicant is in the stated 18–40 age group for joining.,https://www.pfrda.org.in/w/faqs/atal-pension-yojana
+MYS-apy,1,S18-V1-ROOT,1,is_indian_citizen,eq,boolean,true,,,,candidate,APY is open to Indian citizens.,https://www.pfrda.org.in/w/faqs/atal-pension-yojana
+MYS-apy,1,S18-V1-ROOT,2,has_savings_bank_or_post_office_savings_account,eq,boolean,true,,,,candidate,Applicant holds a savings bank or post-office savings bank account.,https://www.pfrda.org.in/w/faqs/atal-pension-yojana
+MYS-apy,2,S18-V2-ROOT,0,age,between,number_range,"[18, 40]",years,,,candidate,Applicant is in the stated 18–40 age group for joining.,https://www.pfrda.org.in/w/faqs/atal-pension-yojana
+MYS-apy,2,S18-V2-ROOT,1,is_indian_citizen,eq,boolean,true,,,,candidate,APY is open to Indian citizens.,https://www.pfrda.org.in/w/faqs/atal-pension-yojana
+MYS-apy,2,S18-V2-ROOT,2,has_savings_bank_or_post_office_savings_account,eq,boolean,true,,,,candidate,Applicant holds a savings bank or post-office savings bank account.,https://www.pfrda.org.in/w/faqs/atal-pension-yojana
+MYS-apy,2,S18-V2-ROOT,3,is_or_has_been_income_tax_payer,eq,boolean,false,,,,candidate,"For new applications from 1 October 2022, an applicant who is or has been an income-tax payer is excluded.",https://www.pfrda.org.in/w/faqs/atal-pension-yojana

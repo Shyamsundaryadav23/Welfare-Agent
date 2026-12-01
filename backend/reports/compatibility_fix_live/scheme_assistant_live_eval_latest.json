@@ -1,0 +1,2357 @@
+{
+  "generated_at": "2026-11-05T11:20:36.139422+00:00",
+  "database_writes": false,
+  "conversation_messages_persisted": false,
+  "profile_or_rule_changes": false,
+  "embedding_model": "hashing-v2-384",
+  "llm": {
+    "requested": true,
+    "enabled": true,
+    "reachable": true,
+    "model_present": true,
+    "usable": true,
+    "provider": "ollama",
+    "model": "qwen3:1.7b",
+    "detail": "ready"
+  },
+  "selection": {
+    "total_prompt_bank": 200,
+    "selected_prompts": 50,
+    "one_per_scheme": true,
+    "limit": 0,
+    "scheme_codes": []
+  },
+  "counts": {
+    "prompts": 50,
+    "runtime_or_resolution_failures": 0,
+    "intents": {
+      "scheme_info": 50
+    },
+    "answer_modes": {
+      "catalogue_synthesis": 44,
+      "llm_grounded": 1,
+      "catalogue_extract": 5
+    },
+    "statuses": {
+      "answered_unverified": 50
+    },
+    "answers_with_citations": 50,
+    "unreviewed_or_candidate_answers": 50
+  },
+  "methodology": {
+    "purpose": "Live read-only check of selected-scheme resolution, scheme-scoped retrieval, catalogue fallback and answer modes.",
+    "ground_truth": "No automatic factual-accuracy labels are assigned; review displayed answers and cited sources manually.",
+    "limitations": [
+      "This executes the scheme-information flow, not profile-specific eligibility or state-changing temporal flows.",
+      "A successful response or citation count does not prove factual correctness.",
+      "Candidate catalogue text remains unverified research material and cannot support an authoritative eligibility verdict.",
+      "The prompt bank contains four prompts per selected scheme, not an exhaustive set of citizen phrasings."
+    ]
+  },
+  "results": [
+    {
+      "case_id": null,
+      "scheme_code": "MYS-nsap-ignoaps",
+      "question": "For NSAP - Indira Gandhi National Old Age Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-nsap-ignoaps",
+      "resolved_scheme_codes": [
+        "MYS-nsap-ignoaps"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The NSAP scheme requires citizenship, living below poverty line, and age of at least 60 years. Benefits include ₹200 up to ₹500 monthly. Required documents include self-attested application form, domicile certificate, age proof, Aadhar number, bank passbook, ration card, and affidavit. Application process involves using the UMANG app or website to download and submit the application. Sources are unverified, and some fields are missing or unreviewed.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-nsap-ignoaps"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/nsap-ignoaps"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 29438,
+        "prompt_tokens": 683,
+        "completion_tokens": 125
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-ignwps",
+      "question": "For Indira Gandhi National Widow Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-ignwps",
+      "resolved_scheme_codes": [
+        "MYS-ignwps"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "llm_grounded",
+      "answer": "The Indira Gandhi National Widow Pension Scheme (IGNWPS) is available for widows aged 40-79 living in poverty. Eligibility requires household income below the poverty line. Required documents include proof of widowhood and household income. Application process involves submitting documents to the local gram panchayat. Information is unverified and incomplete.",
+      "citation_count": 1,
+      "citation_scheme_codes": [
+        "MYS-ignwps"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/ignwps"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 2,
+        "latency_ms": 16435,
+        "prompt_tokens": 711,
+        "completion_tokens": 129
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-igndps",
+      "question": "For Indira Gandhi National Disability Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-igndps",
+      "resolved_scheme_codes": [
+        "MYS-igndps"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Indira Gandhi National Disability Pension Scheme (NGNDPS) is available to physically or mentally disabled individuals aged 18 and above, residents of India, and those belonging to the Below Poverty Line (BPL). Eligibility requires a disability of 80% or more, and dwarfs are also eligible. Benefits include Rs.300/month for those aged 18-79 and Rs.500/month for those 80 and above. Required documents include BPL Card, Aadhaar, age proof (birth certificate, school certificate, ration card, or EPIC), and a disability certificate from a government hospital. The application process involves downloading the UMANG app, logging in with mobile number and OTP, searching for NSAP, and submitting an online application. Sources are unverified, and some details are missing.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-igndps"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/igndps"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 2,
+        "latency_ms": 26706,
+        "prompt_tokens": 1013,
+        "completion_tokens": 238
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmmvy",
+      "question": "For Pradhan Mantri Matru Vandana Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmmvy",
+      "resolved_scheme_codes": [
+        "MYS-pmmvy"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Pradhan Mantri Matru Vandana Yojana (PMMVY) is eligible for pregnant women aged at least 19 years, employed, and experiencing wage loss due to pregnancy. Benefits include two instalments of ₹3,000 for the first child, with the first instalment available upon registration and antenatal checkup. Required documents include Aadhaar card, bank account details, and eligibility proof. The application process involves visiting the official website, creating an account, and submitting details. However, the eligibility criteria and benefit amounts are unverified and may not reflect current policy.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmmvy"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmmvy"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 21233,
+        "prompt_tokens": 856,
+        "completion_tokens": 150
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmuy2",
+      "question": "For Pradhan Mantri Ujjwala Yojana 2.0, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmuy2",
+      "resolved_scheme_codes": [
+        "MYS-pmuy2"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "For Pradhan Mantri Ujjwala Yojana 2.0, eligibility requires adult women from SC, ST, or Other Backward Classes households with no other LPG connections. Benefits include cash assistance for LPG cylinders (Rs. 1600 for 14.2kg, Rs. 1150 for 5kg), security deposit, pressure regulator, hose, card, and charges. Required documents include KYC form, ration card, Aadhaar, and proof of address. Application process involves downloading forms, filling details, and submitting documents. Unverified sources exist for eligibility criteria and document requirements.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmuy2"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmuy2"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 23843,
+        "prompt_tokens": 941,
+        "completion_tokens": 158
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmay-u",
+      "question": "For Pradhan Mantri Awas Yojana - Urban, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmay-u",
+      "resolved_scheme_codes": [
+        "MYS-pmay-u"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Pradhan Mantri Awas Yojana - Urban offers eligibility based on income and housing size. EWS: income ≤ ₹3,00,000; MIG-1: income ≤ ₹12,00,000; MIG-2: income ≤ ₹18,00,000. Benefits include slum rehabilitation and affordable housing through CLSS. Required documents include Aadhaar certificate, income proof, property valuation, and bank statements. Application process involves visiting the official website, selecting eligibility, and submitting documents. Unreviewed sources include the evidence, which lacks specific amounts and conditions.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmay-u"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmay-u"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 26260,
+        "prompt_tokens": 984,
+        "completion_tokens": 159
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmsfss",
+      "question": "For Post-Matric Scholarship for SC students, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmsfss",
+      "resolved_scheme_codes": [
+        "MYS-pmsfss"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Post-Matric Scholarship for SC students is available to Indian nationals with specific eligibility criteria. Eligibility includes Scheduled Castes and those who have passed Matriculation, Higher Secondary, or higher education. Benefits vary by course category: Group-1 offers ₹13,000/year, Group-2 ₹9,500/year, and Group-3 ₹6,000/year. Required documents include a photograph, academic certificate, caste certificate, income proof, domicile certificate, and bank account details. The application process involves registration on the NSP website, providing documents, and submitting an OTP. Unverified sources exist, and the eligibility criteria are not fully clear.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmsfss"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmsfss"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 25908,
+        "prompt_tokens": 796,
+        "completion_tokens": 166
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-postsm",
+      "question": "For Post Matric Scholarship For Minorities, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-postsm",
+      "resolved_scheme_codes": [
+        "MYS-postsm"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Post Matric Scholarship For Minorities is available for students from Minority Communities. Eligibility includes being in Class 11th or 12th, having an annual income of parents/guardians ≤ ₹2,00,000, and not being the third sibling to receive the scholarship. Benefits include admission and tuition fees (Rs. 7,000 for regular courses, Rs. 10,000 for technical/vocational courses, Rs. 3,000 for UG/PG), maintenance allowances, and a fee receipt. Required documents include student’s photo, institution verification, income certificate, self-declaration, mark sheet, and bank details. Sources are unverified, and missing fields include specific application steps and exact benefit amounts.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-postsm"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/postsm"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 26573,
+        "prompt_tokens": 884,
+        "completion_tokens": 188
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-mcm-min",
+      "question": "For Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-mcm-min",
+      "resolved_scheme_codes": [
+        "MYS-mcm-min"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Merit Cum Means Based Scholarship for Minority Community students has the following eligibility, benefits, documents, and application process: Eligibility requires being a student in a technical or professional course with 50% marks, parental income ≤ ₹2.5 Lakhs, and belonging to a Minority Community. Benefits include ₹20,000 per annum course fee reimbursement and monthly maintenance allowances. Required documents are student photo, verification form, income certificate, community certificate, mark sheet, and fee receipt. Application process involves registration on the National Scholarships Portal, submission of documents, and e-KYC. Unreviewed sources include the eligibility text and documents sections.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-mcm-min"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/mcm-min"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 24812,
+        "prompt_tokens": 854,
+        "completion_tokens": 160
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-post-dis",
+      "question": "For Post Matric Scholarship Students With Disabilities, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-post-dis",
+      "resolved_scheme_codes": [
+        "MYS-post-dis"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "answer": "The catalogue currently contains the following information for Post Matric Scholarship Students With Disabilities. These are published catalogue excerpts, not an approved eligibility decision:\n\n### Post Matric Scholarship Students With Disabilities\n**Eligibility information**\nThe applicant must be a student. The applicant must be pursuing a post-matric qualification, i.e. Class 11th, Class 12th, including Polytechnics, Post-Matriculation Diploma/Certificates and Bachelor’s Degree/Diploma in India and Master’s Degree/Diploma. The applicant must be disabled, with disability percentage of 40% or above. The Total Annual income of parents/guardians of the applicant (from all sources) must not exceed ₹ 2.50 Lakh per Annum. The applicant must not be availing any other scholarship by the govt. The applicant must not be the third sibling of the family who has been given this scholarship.\n\n**Benefits**\nMaintenance Allowance (₹ per Month):  Group 1: All Bachelor’s/Post-Graduate Degree Courses in Medicine, Engineering/Technology, Planning/Architecture, Fashion Technology, Management, Business/Finance Administration, Computer Science/Applications, Agriculture, Veterinary and Allied Sciences; Hostellers – 1600; Day Scholars – 750 Group 2: Professional Courses leading to Degree / Diploma, Certificate in areas like Pharmacy (B.Pharma), LLB, BFS, other para-medical branches like Rehabilitation, Diagnostics etc., Mass Communication, Hotel Management & Catering, Travel/Tourism/Hospitality, Interior Decoration, Nutrition & Dietetics, Commercial Art, Financial Services (e.g. Banking Insurance, Taxation etc.); Hostellers – 1100; Day Scholars – 700 Group 3: All other courses leading to a Graduate Degree not covered under Group 1 and 2, e.g.…\n\n**Documents**\nPhotograph. Proof of Age. Certificate of Disability (Rights of Persons with Disabilities Act 2016). Income Certificate. Tuition Fee Receipt. Last academic qualification certificate. Bank Details of the applicant or of the Parent/Guardian.\n\n**Application process**\nStep 1: Keep ready the soft copies of the required documents. Go to http://www.scholarships.gov.in/. and click “New Registration”. Guidelines for Registration will appear. Scroll to the bottom. Read carefully the undertaking. Accept the Terms. Click “Continue”.  Step 2: A Registration Form will appear. (The fields marked as * are compulsory) Fill the details and click “Register”. Your Application ID and password will be displayed. The same will also be sent as an SMS on your registered mobile number.  Step 3: Go to https://scholarships.gov.in/fresh/newstdRegfrmInstruction Click on “Login to Apply”. Enter your Application ID and password. Type the Captcha and click “Login”. On the next screen, provide the OTP received on your registered mobile number. You will be directed to the Password Reset screen. Create a new password and confirm.…",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-post-dis"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/post-dis"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "Retrieved documents do not change any approved rule or eligibility result."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 23988,
+        "prompt_tokens": 807,
+        "completion_tokens": 153
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-csss-cus",
+      "question": "For Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-csss-cus",
+      "resolved_scheme_codes": [
+        "MYS-csss-cus"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The PM-USP scholarship offers eligibility based on academic performance and educational qualifications. Eligible candidates must be above the 80th percentile in their Class 12th exam or equivalent, pursuing regular degree courses at recognized institutions. Benefits include ₹12,000 per annum for the first three years, ₹20,000 for post-graduation, and ₹20,000 for the 4th and 5th years of professional courses. Required documents include a Bank Passbook, Aadhaar Number, Parental Income Certificate, E-mail ID, and a Disability Certificate where applicable. The application process involves registration on the National Scholarships Portal, filling out a form, and submitting required documents. Sources are unverified, and some details are missing.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-csss-cus"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/csss-cus"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 27189,
+        "prompt_tokens": 869,
+        "completion_tokens": 186
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmis",
+      "question": "For Prime Minister’s Internship Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmis",
+      "resolved_scheme_codes": [
+        "MYS-pmis"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Prime Minister’s Internship Scheme requires candidates to be Indian nationals aged 21-24, not full-time employed or studying, and enrolled in online/distance learning. Eligibility includes completion of high school and possession of a certificate. Benefits include ₹4500/month from the government and ₹500/month from industry, along with a one-time ₹6000 grant and insurance. Documents required: Aadhaar Card, Educational Certificates, Proof of age, and Bank account details. Application process involves visiting the official website, registering with Aadhaar, and completing e-KYC. Sources are unverified, and some details are missing.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmis"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmis"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 21961,
+        "prompt_tokens": 769,
+        "completion_tokens": 160
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmv",
+      "question": "For PM Vishwakarma, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmv",
+      "resolved_scheme_codes": [
+        "MYS-pmv"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "PM Vishwakarma eligibility requires being an artisan or craftsperson in an unorganized sector, engaged in one of 18 traditional trades, and at least 18 years old. Benefits include a daily stipend, a toolkit grant, and enterprise loans. Required documents: Aadhaar, mobile number, bank details, and ration card (for family members if needed). Application process involves registration through CSCs or VLEs. Sources are unverified, and details are incomplete.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmv"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmv"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 20743,
+        "prompt_tokens": 844,
+        "completion_tokens": 125
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-nps-tsep",
+      "question": "For National Pension Scheme For Traders And Self Employed Persons, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-nps-tsep",
+      "resolved_scheme_codes": [
+        "MYS-nps-tsep"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "answer": "The catalogue currently contains the following information for National Pension Scheme For Traders And Self Employed Persons. These are published catalogue excerpts, not an approved eligibility decision:\n\n### National Pension Scheme For Traders And Self Employed Persons\n**Eligibility information**\nThe applicant can be a self-employed shop owner or a retail owner or a vyapari. The age of the applicant should be between 18 to 40 years The annual turnover of the business should not exceed ₹ 1,50,00,000.\n\n**Benefits**\nBenefits to the family on the death of an eligible beneficiary: During the receipt of a pension, if an eligible beneficiary dies, his spouse shall be only entitled to receive fifty percent of the pension received by such eligible beneficiary, as a family pension, and such family pension shall be applicable only to the spouse.  Benefits on disablement: If an eligible beneficiary has given regular contributions and become permanently disabled due to any cause before attaining his age of 60 years, and is unable to continue to contribute under this Scheme, his spouse shall be entitled to continue with the Scheme subsequently by payment of regular contribution as applicable or exit the Scheme by receiving the share of contribution deposited by the such beneficiary, with interest as actually earned thereon by the Pension Fund or the interest…\n\n**Documents**\nAadhaar Card Savings/Jan Dhan Bank Account details along with IFSC Code ( Bank Passbook or Cheque Leave/book or copy of bank statement as evidence of bank account )\n\n**Application process**\nStep 1: The interested eligible person shall visit the nearest CSC center. Step 2: Following are the prerequisites for the enrollment process: Aadhaar Card; Savings/Jan Dhan Bank Account details along with IFSC Code ( Bank Passbook or Cheque Leave/book or copy of bank statement as evidence of bank account ) Step 3: An initial contribution amount in cash will be made to the Village Level Entrepreneur (VLE). Step 4: The VLE will key in the Aadhaar number, Name of the beneficiary, and Date of birth as printed on the Aadhaar card for authentication. Step 5: The VLE will complete the online registration by filling up the details like Bank Account details, Mobile Number, Email Address, GSTIN, Annual Turnover Income, Spouse (if any), and Nominee details. Step 6: Self-certification for eligibility conditions will be done. Step 7: The system will…",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-nps-tsep"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/nps-tsep"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "Retrieved documents do not change any approved rule or eligibility result."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 2,
+        "latency_ms": 24618,
+        "prompt_tokens": 1028,
+        "completion_tokens": 181
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-aaby",
+      "question": "For Aam Aadmi Bima Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-aaby",
+      "resolved_scheme_codes": [
+        "MYS-aaby"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Aam Aadmi Bima Yojana eligibility requires the applicant to be aged 18–59, the head of a rural landless household, or an earning member of a BPL family, and belong to an identified occupational group. Benefits include life insurance coverage, disability benefits, and scholarships. Required documents include a ration card, school certificate, voter list, Aadhar card, and death/accident claims documents. Sources are unverified, and some fields are missing or unreviewed.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-aaby"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/aaby"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 20312,
+        "prompt_tokens": 824,
+        "completion_tokens": 130
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmjjby",
+      "question": "For Pradhan Mantri Jeevan Jyoti Bima Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmjjby",
+      "resolved_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) is eligible for individuals aged 18-50 years with an individual bank/post office account. Benefits include a one-year term life cover of ₹ 2.00 Lakh, covering death due to any reason, with a premium of ₹ 436 per annum. Required documents include self-attested copies of identity, address, and income proof. The application process involves downloading and signing the consent-form, submitting the application, and receiving an acknowledgment slip. Sources are unverified, and some details are missing.",
+      "citation_count": 3,
+      "citation_scheme_codes": [
+        "MYS-pmjjby"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmjjby"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "The catalogue record does not contain these requested details for Pradhan Mantri Jeevan Jyoti Bima Yojana: Documents."
+      ],
+      "missing_facets_by_scheme": {
+        "Pradhan Mantri Jeevan Jyoti Bima Yojana": [
+          "Documents"
+        ]
+      },
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 18255,
+        "prompt_tokens": 677,
+        "completion_tokens": 152
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmsby",
+      "question": "For Pradhan Mantri Suraksha Bima Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmsby",
+      "resolved_scheme_codes": [
+        "MYS-pmsby"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Pradhan Mantri Suraksha Bima Yojana (PMSBY) is eligible for individuals aged 18–70 who have a bank account and consent to auto-debit. Benefits include Rs. 2 Lakhs upon death for certain disabilities, and Rs. 1 Lakh for other disabilities. Required documents include a valid ID and bank account details. The application process involves filling out a form and submitting it to a bank or via the official site. Sources are unverified, and some details are missing.",
+      "citation_count": 3,
+      "citation_scheme_codes": [
+        "MYS-pmsby"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmsby"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "The catalogue record does not contain these requested details for Pradhan Mantri Suraksha Bima Yojana: Documents."
+      ],
+      "missing_facets_by_scheme": {
+        "Pradhan Mantri Suraksha Bima Yojana": [
+          "Documents"
+        ]
+      },
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 17576,
+        "prompt_tokens": 686,
+        "completion_tokens": 133
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-apy",
+      "question": "For Atal Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-apy",
+      "resolved_scheme_codes": [
+        "MYS-apy"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "Atal Pension Yojana (APY) is eligible for individuals aged 18–40 years. Benefits include a guaranteed minimum pension of Rs. 1000–5000 per month upon attaining 60 years of age. Required documents include KYC details from an active savings account. Application process involves online registration or visiting the NSDL website. Sources are unverified, and missing fields include specific contribution amounts and eligibility criteria.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-apy"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/apy"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 21629,
+        "prompt_tokens": 779,
+        "completion_tokens": 121
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-nssw",
+      "question": "For New Swarnima Scheme For Women, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-nssw",
+      "resolved_scheme_codes": [
+        "MYS-nssw"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The New Swarnima Scheme For Women requires females aged 18-55, with an annual family income <₹3 lakh, and must be an entrepreneur. Benefits include a ₹2,00,000 subsidy @5% per annum for self-employment, with the remaining amount self-owned. Required documents: Aadhaar card, Ration card, Domicile certificate, Caste certificate (for reserved category), and passport size photo. Application process: Apply at nearest SCA office, submit form with details and documents. Sources are unverified.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-nssw"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/nssw"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 20448,
+        "prompt_tokens": 701,
+        "completion_tokens": 142
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pm-kisan",
+      "question": "For Pradhan Mantri Kisan Samman Nidhi, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pm-kisan",
+      "resolved_scheme_codes": [
+        "MYS-pm-kisan"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "Pradhan Mantri Kisan Samman Nidhi (PMKSN) is eligible for landholding farmers with cultivable land. Benefits include Rs. 6000 per annum in three installments of Rs. 2000 each. Required documents: Aadhaar Card, Landholding papers, and Savings Bank Account. Application process involves enrollment with Aadhaar, land registration details, and bank account information. Sources are unverified, and missing fields include specific eligibility criteria and application steps.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pm-kisan"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pm-kisan"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 2,
+        "latency_ms": 23580,
+        "prompt_tokens": 927,
+        "completion_tokens": 184
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-lbsspy",
+      "question": "For Lakshmi Bai Samajik Suraksha Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-lbsspy",
+      "resolved_scheme_codes": [
+        "MYS-lbsspy"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Lakshmi Bai Samajik Suraksha Pension Yojana is eligible for widows in Bihar with income ≤ Rs. 60,000/- per year and below the poverty line. Benefits include Rs. 300/- monthly. Required documents: Female Aadhaar card, address proof, BPL ration card, age certificate, income certificate, husband's death certificate, identity card, bank statement, mobile number, email, and passport-size photo. Application process involves visiting the official website, filling details, and submitting via self-declaration. Sources are unverified, and missing fields include specific income verification and age confirmation.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-lbsspy"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/lbsspy"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 2,
+        "latency_ms": 27045,
+        "prompt_tokens": 956,
+        "completion_tokens": 220
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-mmssy",
+      "question": "For Mukhyamantri Shramshakti Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-mmssy",
+      "resolved_scheme_codes": [
+        "MYS-mmssy"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Mukhyamantri Shramshakti Yojana offers eligibility for permanent residents of Bihar from minority communities aged 18-45 with annual family income <₹4,50,000/-. Benefits include self-employment training and easy loans through the 'Mukhyamantri Alpsankhyak Rozgar Rinn Yojana'. Required documents include Aadhaar card, passport photo, proof of age, educational qualification, income certificate, and residence proof. Application process involves online registration on the Bihar State Minorities Financial Corporation Limited's website. Sources are unverified, and some fields are missing or unclear.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-mmssy"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/mmssy"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 24881,
+        "prompt_tokens": 830,
+        "completion_tokens": 156
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmssb",
+      "question": "For Post-Matric Scholarship Scheme-Bihar, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmssb",
+      "resolved_scheme_codes": [
+        "MYS-pmssb"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "answer": "The catalogue currently contains the following information for Post-Matric Scholarship Scheme-Bihar. These are published catalogue excerpts, not an approved eligibility decision:\n\n### Post-Matric Scholarship Scheme-Bihar\n**Eligibility information**\nThe applicant should be a permanent resident of Bihar state. The caste of the applicant should be included in the list of Backward Class and Extremely Backward Class issued by the state government. The applicant should be studying in higher classes after passing the Matriculation/Entry Examination. The family’s annual income must not exceed the below-mentioned limit: Extremely Backward Classes (EBC): ₹2,50,000/-. Other Backward Classes (OBC): ₹3,00,000/-. The scholarship will be awarded to only two (2) sons of the applicant's parents. This rule will not apply to daughters.\n\n**Benefits**\nScholarship and maintenance allowance will be payable on the basis of the criteria prescribed in the resolution issued by the Government of India from time to time.\n\n**Documents**\nProof of identity (Aadhaar Card). Caste certificate. Domicile certificate. Income certificate of the family. Bank account details. Admission letter and fee receipt from the educational institution. Bonafide certificate. Last Exam Passing Marksheet. Passport-size photographs. Any other documents (if required). Note: File size of each document should be less than 400kb and scanned in Black and White.\n\n**Application process**\nRegistration: Step 1: Visit the official Post-Matric Scholarship Portal . Step 2: Click on “New Students Registration”. Step 3: Verify your Aadhaar details and mobile number. Login: Step 1: Visit the official Post-Matric Scholarship Portal . Step 2 : Click on “Login For Already Registered Students”. Log in using the required credentials. Step 3: After getting the applied scholarship details, enter personal details, mobile verification and bank account details. Also, it will be mandatory to enter the details of the institute, course and certificates correctly. Step 4: Verify all details and submit the application. Step 5: Download and print the submitted application for future reference. Helpdesk: Mobile: +91-9534547098 +91-8986294256 Mail: postmatricbiharhelp2223@gmail.com",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmssb"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmssb"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "Retrieved documents do not change any approved rule or eligibility result."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 22216,
+        "prompt_tokens": 760,
+        "completion_tokens": 138
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-mmlby",
+      "question": "For Mukhyamantri - Majhi Ladki Bahin Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-mmlby",
+      "resolved_scheme_codes": [
+        "MYS-mmlby"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Mukhyamantri - Majhi Ladki Bahin Yojana offers financial assistance of ₹1,500/- per month. Eligibility requires being a female resident of Maharashtra, aged 21-65, with a bank account linked to Aadhaar, family income ≤ ₹2,50,000/-. Documents include a photograph, Aadhaar card, domicile certificate, or alternative proof. Application process involves visiting the official website, creating an account, and submitting details. Missing fields include exact income limits and document requirements, and sources are unverified.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-mmlby"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/mmlby"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 22704,
+        "prompt_tokens": 801,
+        "completion_tokens": 145
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-lbs-wb",
+      "question": "For Lakshmir Bhandar Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-lbs-wb",
+      "resolved_scheme_codes": [
+        "MYS-lbs-wb"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Lakshmir Bhandar Scheme is available for women in West Bengal who are Scheduled Caste or Scheduled Tribes, aged 25-60, and whose households are enrolled under Swasthyasathi. Benefits are ₹1,200/month for SC/ST households and ₹1,000/month for others. Required documents include Swasthyasathi Card, Aadhaar Card, SC/ST certificate, bank account details, and a colored passport-size photo. Application process involves submitting the form at Duare Sarkar Camps with self-attested documents. Sources are unverified, and missing fields include exact age limits and specific household enrollment details.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-lbs-wb"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/lbs-wb"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 24863,
+        "prompt_tokens": 780,
+        "completion_tokens": 165
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-wpwb",
+      "question": "For Widow Pension-West Bengal, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-wpwb",
+      "resolved_scheme_codes": [
+        "MYS-wpwb"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "For Widow Pension-West Bengal, eligibility requires the beneficiary to be a widow woman aged 60 or older, a resident of West Bengal, with income ≤ ₹1,000/month and no relative maintenance. Benefits include ₹1,000/month via DBT. Required documents: Aadhaar, Ration Card, Voter ID, Disability Certificate, Income Certificate, Husband’s Death Certificate, Bank Pass Book, and Nomination Form. Application process involves obtaining the form from Block Development Officer or Sub-Divisional Officer. Sources are unverified, and missing fields include specific income limits and exact application procedures.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-wpwb"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/wpwb"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 20986,
+        "prompt_tokens": 697,
+        "completion_tokens": 151
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-oapwb",
+      "question": "For Old Age Pension, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-oapwb",
+      "resolved_scheme_codes": [
+        "MYS-oapwb"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "Old Age Pension eligibility requires being a resident of West Bengal, aged 60 or older, with no dependents. Income must not exceed ₹1,000/month. Required documents include Aadhaar, Ration Card, Voter ID, Disability Certificate, and Income Certificate. Application can be done at Block Development Offices or Sub-Divisional Offices. Unverified sources mention missing fields like specific income limits and document requirements. Please consult official sources for complete details.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-oapwb"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/oapwb"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 16850,
+        "prompt_tokens": 686,
+        "completion_tokens": 121
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-hdps",
+      "question": "For Haryana Divyang Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-hdps",
+      "resolved_scheme_codes": [
+        "MYS-hdps"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Haryana Divyang Pension Scheme requires applicants to be a domicile of Haryana, at least 18 years old, have a disability of 60% or more, and self-income not exceeding the minimum wage. Eligibility is based on disability and income. Benefits include ₹3,000/month pension. Required documents include Aadhaar Card, Domicile Certificate, Disability Certificate, and Proof of Age. Application process involves registration on Antyodaya-SARAL Portal. Missing fields include specific income proof and disability percentage verification. Unreviewed sources include the eligibility text and documents section.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-hdps"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/hdps"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 21187,
+        "prompt_tokens": 737,
+        "completion_tokens": 149
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-mkyh",
+      "question": "For Mahila Kisan Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-mkyh",
+      "resolved_scheme_codes": [
+        "MYS-mkyh"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "Mahila Kisan Yojana eligibility requires being a female permanent resident of Haryana, from a 'Scheduled Caste', with annual family income not exceeding BPL, name in BPL survey list, and income ceiling at 50% of ₹1,50,000/- beneficiaries. Benefits include loans for economic development schemes with 10% margin money and 50% subsidy (max ₹10,000/-. Documents needed: Aadhaar Card, Ration Card, Caste Certificate. Application process involves registering on Antyodaya SARAL Portal, filling form, creating strong password with specific criteria. Sources are unverified.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-mkyh"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/mkyh"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 21792,
+        "prompt_tokens": 735,
+        "completion_tokens": 163
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-dls",
+      "question": "For Delhi Ladli Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-dls",
+      "resolved_scheme_codes": [
+        "MYS-dls"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Delhi Ladli Scheme is eligible for girls born in Delhi with specific conditions. Eligibility includes residence, income, and school recognition. Benefits include term deposits for institutional delivery, home delivery, and school admission. Required documents include birth certificate, income proof, residence proof, and caste certificate if applicable. The application process involves submitting the form to a District Women and Child Development Officer or a recognized school. Sources are unverified, and some details are missing or unclear.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-dls"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/dls"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 24491,
+        "prompt_tokens": 866,
+        "completion_tokens": 120
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-klp",
+      "question": "For Kalyana Lakshmi Pathakam, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-klp",
+      "resolved_scheme_codes": [
+        "MYS-klp"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Kalyana Lakshmi Pathakam scheme offers financial assistance to SC/ST/BC/EBC girls in Telangana. Eligibility includes being unmarried, aged 18 or older, and married on or after October 2, 2014. Benefits include ₹1,00,116 at marriage, with parents of disabled girls receiving ₹1,25,145. Required documents include marriage confirmation, caste certificate, income certificate, and Aadhaar copies. Application process involves online registration on Telangana ePass. Unverified sources exist for eligibility and document details.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-klp"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/klp"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 28912,
+        "prompt_tokens": 948,
+        "completion_tokens": 152
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-ssws",
+      "question": "For Shramashakthi Special Women's Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-ssws",
+      "resolved_scheme_codes": [
+        "MYS-ssws"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Shramashakthi Special Women's Scheme is eligible for women in Karnataka who are widowed, divorced, or unmarried, belong to a religious minority, and have an annual income below ₹350,000. Benefits include ₹50,000 as a loan and subsidy. Required documents include a caste/majority certificate, income certificate, Aadhaar copy, bank passbook, and self-declarations. The application process involves visiting the Karnataka Minorities Development Corporation website, applying online, and verifying details via Aadhaar. Sources are unverified, and missing fields include specific income limits and document details.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-ssws"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/ssws"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 32645,
+        "prompt_tokens": 768,
+        "completion_tokens": 155
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-airavata",
+      "question": "For Airavata Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-airavata",
+      "resolved_scheme_codes": [
+        "MYS-airavata"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Airavata Scheme's eligibility requires being a Scheduled Caste/ST resident of Karnataka, above 21 years, with a valid driving license and cab badge, and an annual income not exceeding Rs. 500,000. Benefits include up to Rs. 5 lakh subsidy for unemployed youth and SC/ST taxi drivers. Required documents: Aadhar card, bonafide certificate, PAN card, photograph, driving license, category certificate, age proof, and valid mobile number. Sources are unverified, and details may not be current or complete.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-airavata"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/airavata"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 27976,
+        "prompt_tokens": 748,
+        "completion_tokens": 143
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmstn",
+      "question": "For Postmatric Scholarship, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmstn",
+      "resolved_scheme_codes": [
+        "MYS-pmstn"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Postmatric Scholarship is available for students in Tamil Nadu belonging to BC, MBC, or DNC communities. Eligibility includes residency, no graduate in the family, and studying in 11th or 12th standard. Benefits include ₹500/- tuition fee assistance and full examination fee coverage. Required documents include Aadhar card, caste certificate, income proof, admission letter, and no-graduate certificate. Application process involves collecting the form, filling mandatory fields, attaching documents, and submitting to the institution. Unverified sources mention missing fields and incomplete information.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmstn"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmstn"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 31236,
+        "prompt_tokens": 743,
+        "completion_tokens": 143
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-fesfpc",
+      "question": "For Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law), explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-fesfpc",
+      "resolved_scheme_codes": [
+        "MYS-fesfpc"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Free Education Scholarship for Professional Courses (Engineering, Medical, Agric, Vet, and Law) is available for students from Tamil Nadu belonging to BC, MBC, or DNC, with annual family income ≤ ₹1,00,000. Benefits include full tuition fees and examination fees. Required documents: Aadhar card, caste certificate, admission letter, bank account details, income certificate, and no graduate certificate. Application process: collect form, fill details, submit documents, and request receipt. Sources are unverified, and missing fields include specific academic records and exact application deadlines.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-fesfpc"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/fesfpc"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 40837,
+        "prompt_tokens": 794,
+        "completion_tokens": 146
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-oapsp",
+      "question": "For Old Age Pension Scheme - Punjab, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-oapsp",
+      "resolved_scheme_codes": [
+        "MYS-oapsp"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Old Age Pension Scheme - Punjab is eligible for residents of Punjab with annual income ≤ Rs. 60,000, aged ≥ 65 (men) or ≥ 58 (women), and owning land as specified. Benefits are ₹ 1,500/month. Required documents include proof of identity, address, passbook, date of birth, and land verification. Application process involves visiting the official website, logging in, filling out the form, and attaching documents. Sources are unverified, and some details are missing.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-oapsp"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/oapsp"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 29527,
+        "prompt_tokens": 684,
+        "completion_tokens": 138
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-wdwps",
+      "question": "For Widow / Destitute Women Pension Scheme - Punjab, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-wdwps",
+      "resolved_scheme_codes": [
+        "MYS-wdwps"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Widow/Destitute Women Pension Scheme - Punjab offers a monthly pension of ₹1,500 per month for eligible women. Eligibility includes Permanent Residents with annual income ≤ ₹60,000, and specific categories like widows, destitute women, and unmarried women. Required documents include court judgment/panchayat certificate, birth proof, voter card, disability certificate, and death certificate of the husband. The application process involves visiting the official website, logging in, filling out the form, and submitting documents. However, the eligibility criteria and document requirements are unverified, and the source is considered incomplete or unreviewed.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-wdwps"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/wdwps"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 36228,
+        "prompt_tokens": 725,
+        "completion_tokens": 159
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-dcps",
+      "question": "For Dependent Children Pension Scheme - Punjab, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-dcps",
+      "resolved_scheme_codes": [
+        "MYS-dcps"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Dependent Children Pension Scheme - Punjab offers monthly benefits of ₹1,500 per month. Eligibility requires the applicant to be a Permanent Resident of Punjab, with parents/ guardians' annual income not exceeding ₹60,000, and the child under 21 years old. The child must be the child of a deceased parent or have parents absent or incapacitated. Required documents include a photo ID and residence proof, disability proof, and birth certificate. The application process involves visiting the official website, logging in, filling out the form, and submitting documents. Sources are unverified, and some fields are missing.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-dcps"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/dcps"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 35755,
+        "prompt_tokens": 699,
+        "completion_tokens": 155
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-dpyup",
+      "question": "For Divyang Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-dpyup",
+      "resolved_scheme_codes": [
+        "MYS-dpyup"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "Divyang Pension Yojana eligibility requires applicants aged 18 or older, permanent residents of Uttar Pradesh, with at least 40% disability. Beneficiaries of old age, widow, or socialist pensions, and those receiving government maintenance are not eligible. Benefits include Rs. 1,000/month per beneficiary. Required documents: passport photo, age certificate, disability certificate. Application process: visit the official portal, fill personal, bank, income, and disability details, and upload documents. Sources are unverified.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-dpyup"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/dpyup"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 40263,
+        "prompt_tokens": 640,
+        "completion_tokens": 134
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-pmcup",
+      "question": "For SC/ST Pre Matric Scholarship - Uttar Pradesh, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-pmcup",
+      "resolved_scheme_codes": [
+        "MYS-pmcup"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The SC/ST Pre Matric Scholarship in Uttar Pradesh is available to residents of Uttar Pradesh who belong to Scheduled Caste (SC) or Scheduled Tribe (ST) categories. Eligibility includes dependents of people in traditionally untouchable occupations. Benefits include ₹3,500/- per annum for day students and ₹7,000/- for residential students. Required documents include mark sheets, caste certificates, income certificates, bank passbooks, fee receipts, enrollment numbers, and Aadhar cards. Application process involves visiting the official website, registering, selecting the appropriate category, and submitting required documents. Unverified sources exist for eligibility and documents text.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-pmcup"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/pmcup"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 30414,
+        "prompt_tokens": 779,
+        "completion_tokens": 159
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-mrnmspy",
+      "question": "For Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-mrnmspy",
+      "resolved_scheme_codes": [
+        "MYS-mrnmspy"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana offers ₹ 1,000/- per month to eligible women. Eligibility includes being a permanent resident of Jharkhand, aged 18 or older, and belonging to specific categories like widow, abandoned woman, or single woman aged 45 or older. Required documents include self-attested death certificate, proof of Voter ID and Aadhar, and bank passbook. Application process involves submitting the form with required documents to the BDO/SDO. Sources are unverified, and missing fields include specific age requirements and additional documents for single women.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-mrnmspy"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/mrnmspy"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 35497,
+        "prompt_tokens": 813,
+        "completion_tokens": 160
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-jmsy",
+      "question": "For Jharkhand Mukhyamantri Shramik Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-jmsy",
+      "resolved_scheme_codes": [
+        "MYS-jmsy"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Jharkhand Mukhyamantri Shramik Yojana is eligible for unskilled urban residents aged 18 or older, including disabled persons, women in special circumstances, and senior citizens above 65 years. Benefits include guaranteed wage employment for up to 100 days per year, urban development job opportunities, and social security. Required documents include Aadhaar, voter ID, driving license, electricity bill, bank passbook, and residential certificate. Application process involves visiting the official website, filling out a form with personal details, and submitting a job card. Sources are unverified, and some details are missing or unclear.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-jmsy"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/jmsy"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 32137,
+        "prompt_tokens": 778,
+        "completion_tokens": 158
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-dpmss",
+      "question": "For Devnarayan Post Matric Scholarship Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-dpmss",
+      "resolved_scheme_codes": [
+        "MYS-dpmss"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Devnarayan Post Matric Scholarship Scheme requires applicants to be natives of Rajasthan and belong to specified OBC groups. Eligibility is based on parental income and caste certificates. Benefits include reimbursement of maintenance and fees. Required documents include domicile certificate, fee receipt, caste certificate, income certificate, education marksheet, and Aadhar card. Application process involves visiting the official website, logging in with Jan-Aadhaar, and submitting the form with required documents. Sources are unverified, and missing fields include specific income limits and exact reimbursement amounts.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-dpmss"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/dpmss"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 35213,
+        "prompt_tokens": 692,
+        "completion_tokens": 135
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-sdas",
+      "question": "For Scholarship For Differently Abled Students, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-sdas",
+      "resolved_scheme_codes": [
+        "MYS-sdas"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The eligibility requires a 40% or higher disability, permanent residence in Kerala, and enrollment in schools, colleges, or technical training. Benefits include monthly scholarships: ₹300–₹750/month depending on class and course. Required documents: Aadhaar Card, Disability Certificate, educational certificates, bank details, and parent's ID. Application process involves registering on SUNEETHI portal. Unverified sources exist for eligibility and benefits, and missing fields include specific course details and exact scholarship amounts.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-sdas"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/sdas"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 33785,
+        "prompt_tokens": 836,
+        "completion_tokens": 129
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-as-fadw",
+      "question": "For Abhayakiranam Scheme-Financial Assistance To Destitute Widows, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-as-fadw",
+      "resolved_scheme_codes": [
+        "MYS-as-fadw"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Abhayakiranam Scheme provides ₹1000/- monthly financial assistance to destitute widows. Eligibility requires being a Kerala resident, aged over 50, with annual income below ₹1,00,000/-. Applicants must not receive pensions or be beneficiaries of other schemes. Required documents include a passport photo, SSLC certificate, Aadhaar card, village officer's certificate, and income proof. Application process involves visiting a District Social Justice Office or downloading the form from the official website. Sources are unverified, and details may not reflect current policy.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-as-fadw"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/as-fadw"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 44263,
+        "prompt_tokens": 763,
+        "completion_tokens": 147
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-ssspy",
+      "question": "For Samagr Samajik Suraksha Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-ssspy",
+      "resolved_scheme_codes": [
+        "MYS-ssspy"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "answer": "The catalogue currently contains the following information for Samagr Samajik Suraksha Pension Yojana. These are published catalogue excerpts, not an approved eligibility decision:\n\n### Samagr Samajik Suraksha Pension Yojana\n**Eligibility information**\nDestitute-aged people above 60 years. (or) Widow (Kalyani) should be above 18 years of age and should not be an income taxpayer. (or) Unmarried women who are above 50 years of age and not an income taxpayer. (or) Abandoned women, who are 18 years to 59 years of age and living below the poverty line. (or) Diable persons who are above 6 to 18 years of age whose disability is 40% or more and not income taxpayers. (or) All inmates living in old age homes whose age is more than 60 years.\n\n**Benefits**\nPension amount: Rs. 600/- per momth.\n\n**Documents**\nTwo photos. BPL Card or destitute/poor certificate. Age proof certificate. Disability certificate. Welfare / Abandonment Certificate.\n\n**Application process**\nApplicants have to visit the Gram Panchayat / Janpad Panchayat in rural areas and Municipal Corporation / Municipality / City Council in urban areas. Get the application form and fill it with the required information. Attach the necessary document. Get the acknowledgement from the concerned office.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-ssspy"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/ssspy"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "Retrieved documents do not change any approved rule or eligibility result."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 41728,
+        "prompt_tokens": 701,
+        "completion_tokens": 216
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-mbpy",
+      "question": "For Madhu Babu Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-mbpy",
+      "resolved_scheme_codes": [
+        "MYS-mbpy"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Madhu Babu Pension Yojana requires applicants to be a permanent resident of Odisha, be 60 years or older, a widow, a leprosy patient with visible signs of deformity, or a person under 5 years old unable to work. Benefits include ₹500/month for 60-79 years and ₹700/month for 80+ years, paid monthly on the 15th. Required documents include Aadhar scan, passport photos, income certificate, and medical certification. Sources are unverified, and eligibility criteria are not fully reviewed.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-mbpy"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/mbpy"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 30348,
+        "prompt_tokens": 788,
+        "completion_tokens": 149
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-mmvenay",
+      "question": "For Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-mmvenay",
+      "resolved_scheme_codes": [
+        "MYS-mmvenay"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana is available for eligible single women in Himachal Pradesh. Eligibility includes being a permanent resident, age ≥40, no private residence, annual income ≤ ₹3,00,000, and land ownership. Benefits include ₹1,50,000 for house construction. Required documents: Widow/Single Women Certificate, Annual Income Certificate, Ownership Rights Certificate, and No Objection Certificate. Application process involves downloading the form, submitting mandatory documents, and submitting the application to the Chief Minister's office. Sources are unverified, and missing fields include specific income limits and land area requirements.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-mmvenay"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/mmvenay"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 36691,
+        "prompt_tokens": 807,
+        "completion_tokens": 168
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-assp",
+      "question": "For Asangathita Shramik Sahayika Prakalpa, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-assp",
+      "resolved_scheme_codes": [
+        "MYS-assp"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_synthesis",
+      "answer": "The Asangathita Shramik Sahayika Prakalpa scheme is eligible for wage-employed and self-employed workers in Tripura aged 21-60 with an average family income of ≤ Rs. 10,000/month. Benefits include financial security and a 50-Rs monthly contribution matched by the state, doubling the benefit. Required documents include three recent photographs and a certificate from a local authority. The application process involves obtaining Form I from a Block Development Officer and completing it with personal details. Sources are unverified, and eligibility criteria may be revised by the state government.",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-assp"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/assp"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This comes from catalogue text that has not been verified against an official source. Do not rely on it to decide eligibility.",
+        "Retrieved documents do not change any approved rule or eligibility result.",
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": true,
+        "model": "qwen3:1.7b",
+        "calls": 1,
+        "latency_ms": 36605,
+        "prompt_tokens": 861,
+        "completion_tokens": 151
+      },
+      "error": null,
+      "degraded": null
+    },
+    {
+      "case_id": null,
+      "scheme_code": "MYS-issspwd",
+      "question": "For Integrated Social Security Scheme: Pension for Women in Distress, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_scheme_code": "MYS-issspwd",
+      "resolved_scheme_codes": [
+        "MYS-issspwd"
+      ],
+      "planned_intent": "scheme_info",
+      "planned_topics": [
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "status": "answered_unverified",
+      "answer_mode": "catalogue_extract",
+      "answer": "The catalogue currently contains the following information for Integrated Social Security Scheme: Pension for Women in Distress. These are published catalogue excerpts, not an approved eligibility decision:\n\n### Integrated Social Security Scheme: Pension for Women in Distress\n**Eligibility information**\nThe applicant should be a permanent resident of the Union Territory of Ladakh. The applicant should be a distressed woman, such as a destitute, separated, divorced, or widow. The applicant should belong to the Below Poverty Line (BPL) category. The applicant's age should be between 40 and 79 years. The applicant should have no source of income.\n\n**Benefits**\nAmount of financial assistance/pension: ₹1,000/- per month per beneficiary\n\n**Documents**\n1.\tPassport-size Photograph 2.\tIdentity proof i.e. Aadhaar card 3.\tProof of Age 4.\tProof of Income 5.\tProof of Status: Below Poverty Line (BPL) category 6.\tAddress Proof 7.\tBank account details/Bank Passbook 8.\tAny other documents as required\n\n**Application process**\nRegistration Process: Step 1: Visit the ‘ Ladakh E-Seva Platform ’ and navigate to the “Go Live Services” tab on the right side of the screen. Select the ISSS scheme under the 'Social Welfare' section. Step 2: Click on the ' Registration ' tab in the right corner of the screen. Step 3: Read the instructions carefully and fill in all the required information accurately. Upload the passport-size scan photo (jpg image) in a clear background of size less than 50 kB. Step 4: Note the User ID and Password after successful registration for future reference. Login to apply for scheme benefits: Step 1: To apply under the scheme, visit the ‘ Ladakh E-Seva Platform ’ again and navigate to the “Go Live Services” tab on the right side of the screen. Select the ISSS scheme under the 'Social Welfare' section. Step 2: Enter your login credentials (Login…",
+      "citation_count": 4,
+      "citation_scheme_codes": [
+        "MYS-issspwd"
+      ],
+      "citation_statuses": [
+        "candidate"
+      ],
+      "citation_urls": [
+        "https://www.myscheme.gov.in/schemes/issspwd"
+      ],
+      "verification": "unverified",
+      "caveats": [
+        "This catalogue record has not been independently reviewed against the current official scheme source. Treat it as a research lead and verify the details with the issuing authority.",
+        "Retrieved documents do not change any approved rule or eligibility result."
+      ],
+      "missing_facets_by_scheme": {},
+      "llm": {
+        "used": false,
+        "model": null,
+        "calls": 0,
+        "latency_ms": null,
+        "prompt_tokens": null,
+        "completion_tokens": null
+      },
+      "error": null,
+      "degraded": null
+    }
+  ]
+}

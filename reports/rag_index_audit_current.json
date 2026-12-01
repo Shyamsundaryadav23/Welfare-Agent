@@ -1,0 +1,1018 @@
+{
+  "summary": {
+    "cohort_size": 50,
+    "database_schemes_found": 50,
+    "schemes_with_documents": 50,
+    "schemes_with_chunks": 50,
+    "schemes_with_current_model_chunks": 50,
+    "total_documents": 255,
+    "total_chunks": 549,
+    "current_model_chunks": 549,
+    "chunks_without_model": 0,
+    "embedding_model": "hashing-v2-384"
+  },
+  "schemes": [
+    {
+      "scheme_code": "MYS-nsap-ignoaps",
+      "scheme_name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 8,
+      "current_model_chunks": 8,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmmvy",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 11,
+      "current_model_chunks": 11,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmuy2",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 7,
+      "current_model_chunks": 7,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmay-u",
+      "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 8,
+      "current_model_chunks": 8,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmsfss",
+      "scheme_name": "Post-Matric Scholarship for SC students",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 8,
+      "current_model_chunks": 8,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-postsm",
+      "scheme_name": "Post Matric Scholarship For Minorities",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 11,
+      "current_model_chunks": 11,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-mcm-min",
+      "scheme_name": "Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 12,
+      "current_model_chunks": 12,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-post-dis",
+      "scheme_name": "Post Matric Scholarship Students With Disabilities",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 9,
+      "current_model_chunks": 9,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-csss-cus",
+      "scheme_name": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 9,
+      "current_model_chunks": 9,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmis",
+      "scheme_name": "Prime Minister\u2019s Internship Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 7,
+      "current_model_chunks": 7,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmv",
+      "scheme_name": "PM Vishwakarma",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 9,
+      "current_model_chunks": 9,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-nps-tsep",
+      "scheme_name": "National Pension Scheme For Traders And Self Employed Persons",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 11,
+      "current_model_chunks": 11,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-aaby",
+      "scheme_name": "Aam Aadmi Bima Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 8,
+      "current_model_chunks": 8,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmjjby",
+      "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "source_count": 2,
+      "document_count": 6,
+      "total_chunks": 30,
+      "current_model_chunks": 30,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "eligibility_text",
+        "official_source"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmsby",
+      "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+      "source_count": 2,
+      "document_count": 6,
+      "total_chunks": 31,
+      "current_model_chunks": 31,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "eligibility_text",
+        "official_source"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-apy",
+      "scheme_name": "Atal Pension Yojana",
+      "source_count": 2,
+      "document_count": 8,
+      "total_chunks": 159,
+      "current_model_chunks": 159,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text",
+        "official_source"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-nssw",
+      "scheme_name": "New Swarnima Scheme For Women",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-lbsspy",
+      "scheme_name": "Lakshmi Bai Samajik Suraksha Pension Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-mmssy",
+      "scheme_name": "Mukhyamantri Shramshakti Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 12,
+      "current_model_chunks": 12,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmssb",
+      "scheme_name": "Post-Matric Scholarship Scheme-Bihar",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-mmlby",
+      "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 7,
+      "current_model_chunks": 7,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-lbs-wb",
+      "scheme_name": "Lakshmir Bhandar Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 8,
+      "current_model_chunks": 8,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-wpwb",
+      "scheme_name": "Widow Pension-West Bengal",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 7,
+      "current_model_chunks": 7,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-oapwb",
+      "scheme_name": "Old Age Pension",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 8,
+      "current_model_chunks": 8,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-hdps",
+      "scheme_name": "Haryana Divyang Pension Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-mkyh",
+      "scheme_name": "Mahila Kisan Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 8,
+      "current_model_chunks": 8,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-dls",
+      "scheme_name": "Delhi Ladli Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-klp",
+      "scheme_name": "Kalyana Lakshmi Pathakam",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 7,
+      "current_model_chunks": 7,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-ssws",
+      "scheme_name": "Shramashakthi Special Women's Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-airavata",
+      "scheme_name": "Airavata Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmstn",
+      "scheme_name": "Postmatric Scholarship",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-fesfpc",
+      "scheme_name": "Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law)",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-oapsp",
+      "scheme_name": "Old Age Pension Scheme - Punjab",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-wdwps",
+      "scheme_name": "Widow / Destitute Women Pension Scheme - Punjab",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-dcps",
+      "scheme_name": "Dependent Children Pension Scheme - Punjab",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-dpyup",
+      "scheme_name": "Divyang Pension Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-pmcup",
+      "scheme_name": "SC/ST Pre Matric Scholarship - Uttar Pradesh",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-mrnmspy",
+      "scheme_name": "Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-jmsy",
+      "scheme_name": "Jharkhand Mukhyamantri Shramik Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-dpmss",
+      "scheme_name": "Devnarayan Post Matric Scholarship Scheme",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-sdas",
+      "scheme_name": "Scholarship For Differently Abled Students",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-as-fadw",
+      "scheme_name": "Abhayakiranam Scheme-Financial Assistance To Destitute Widows",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-ssspy",
+      "scheme_name": "Samagr Samajik Suraksha Pension Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 5,
+      "current_model_chunks": 5,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-mbpy",
+      "scheme_name": "Madhu Babu Pension Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 7,
+      "current_model_chunks": 7,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-mmvenay",
+      "scheme_name": "Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-assp",
+      "scheme_name": "Asangathita Shramik Sahayika Prakalpa",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 11,
+      "current_model_chunks": 11,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    },
+    {
+      "scheme_code": "MYS-issspwd",
+      "scheme_name": "Integrated Social Security Scheme: Pension for Women in Distress",
+      "source_count": 1,
+      "document_count": 5,
+      "total_chunks": 6,
+      "current_model_chunks": 6,
+      "chunks_without_model": 0,
+      "indexed_fields": [
+        "application_process",
+        "benefits",
+        "details",
+        "documents_text",
+        "eligibility_text"
+      ],
+      "source_statuses": [
+        "candidate"
+      ],
+      "database_scheme_missing": false
+    }
+  ],
+  "read_only": true
+}

@@ -1,0 +1,1703 @@
+{
+  "title": "RC6 Scheme Assistant demo and coverage query bank",
+  "generated_for": "Selected 50-scheme catalogue cohort",
+  "scheme_count": 50,
+  "queries_per_scheme": 4,
+  "query_count": 200,
+  "curated_teacher_demo": [
+    {
+      "scheme_code": "MYS-pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "test_type": "demo_discovery",
+      "question": "I'm a farmer. What does the available PM Kisan record say about eligibility, benefits, documents and how to apply? Please separate catalogue information from approved rules."
+    },
+    {
+      "scheme_code": "MYS-pmay-u",
+      "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+      "test_type": "demo_multi_facet",
+      "question": "For PMAY Urban, explain the available eligibility information, benefits, documents and application steps. Which details are missing from the record?"
+    },
+    {
+      "scheme_code": "MYS-pmmvy",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "test_type": "demo_scheme_info",
+      "question": "What does the current catalogue say about who may benefit from PMMVY, the support described, and the application process? Show sources and review status."
+    },
+    {
+      "scheme_code": "MYS-pmuy2",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "test_type": "demo_scheme_info",
+      "question": "What information is stored for Ujjwala 2.0 about eligibility, LPG connection benefits, documents and applying? Tell me if any section is missing."
+    },
+    {
+      "scheme_code": "MYS-pmis",
+      "scheme_name": "Prime Minister’s Internship Scheme",
+      "test_type": "demo_scheme_info",
+      "question": "I am looking for an internship. What eligibility, benefits and application information is available for the Prime Minister's Internship Scheme?"
+    },
+    {
+      "scheme_code": "MYS-csss-cus",
+      "scheme_name": "PM-USP Central Sector Scholarship for College and University Students",
+      "test_type": "demo_student",
+      "question": "I'm a college student. What does the PM-USP Central Sector Scholarship record say about eligibility, scholarship support, documents and application?"
+    },
+    {
+      "scheme_code": "MYS-pmsfss",
+      "scheme_name": "Post-Matric Scholarship for SC students",
+      "test_type": "demo_student",
+      "question": "What does the available record say about the Post-Matric Scholarship for SC students? Please cover eligibility, benefits, documents and application process."
+    },
+    {
+      "scheme_code": "MYS-mmlby",
+      "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+      "test_type": "demo_state_scheme",
+      "question": "Can you explain the available information for Majhi Ladki Bahin Yojana, including who it is intended for, benefits, documents and how to apply?"
+    },
+    {
+      "scheme_code": "MYS-lbs-wb",
+      "scheme_name": "Lakshmir Bhandar Scheme",
+      "test_type": "demo_state_scheme",
+      "question": "What does the Lakshmir Bhandar catalogue entry say about eligibility, support, required documents and application?"
+    },
+    {
+      "scheme_code": "MYS-nsap-ignoaps",
+      "scheme_name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+      "test_type": "demo_pension",
+      "question": "Please explain the stored information about the Indira Gandhi National Old Age Pension Scheme: who it is meant for, pension information, documents and application."
+    },
+    {
+      "scheme_code": "MYS-pmv",
+      "scheme_name": "PM Vishwakarma",
+      "test_type": "demo_skills",
+      "question": "I'm interested in traditional artisan support. What does the PM Vishwakarma record say about eligibility, support, training or benefits, and application?"
+    },
+    {
+      "scheme_code": "MYS-mbpy",
+      "scheme_name": "Madhu Babu Pension Yojana",
+      "test_type": "demo_state_pension",
+      "question": "What is recorded about Madhu Babu Pension Yojana? Summarise only the available eligibility, pension, documents and application details, with review status."
+    },
+    {
+      "scheme_code": "MYS-apy",
+      "scheme_name": "Atal Pension Yojana",
+      "test_type": "demo_known_rag",
+      "question": "For Atal Pension Yojana, what age range applies, what pension benefit is described, and what does the available source say about Aadhaar?"
+    },
+    {
+      "scheme_code": "MYS-pmjjby",
+      "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "test_type": "demo_known_rag",
+      "question": "What death cover and first-30-day lien-period exception are described for PMJJBY? Distinguish accidental and non-accidental death and cite the source."
+    },
+    {
+      "scheme_code": "MYS-pmsby",
+      "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+      "test_type": "demo_known_rag_limit",
+      "question": "What accidental death and disability benefits are stated for PMSBY? Show only benefit rows actually present in retrieved evidence, and clearly say if rows or amounts are missing."
+    }
+  ],
+  "queries": [
+    {
+      "scheme_code": "MYS-nsap-ignoaps",
+      "scheme_name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+      "test_type": "multi_facet",
+      "question": "For NSAP - Indira Gandhi National Old Age Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nsap-ignoaps",
+      "scheme_name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+      "test_type": "plain_language",
+      "question": "I am not familiar with NSAP - Indira Gandhi National Old Age Pension Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nsap-ignoaps",
+      "scheme_name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for NSAP - Indira Gandhi National Old Age Pension Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nsap-ignoaps",
+      "scheme_name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+      "test_type": "provenance_check",
+      "question": "For NSAP - Indira Gandhi National Old Age Pension Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Indira Gandhi National Widow Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Indira Gandhi National Widow Pension Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Indira Gandhi National Widow Pension Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Indira Gandhi National Widow Pension Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Indira Gandhi National Disability Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Indira Gandhi National Disability Pension Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Indira Gandhi National Disability Pension Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Indira Gandhi National Disability Pension Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmmvy",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "category": "Health & Wellness, Social welfare & Empowerment, Utility & Sanitation, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Pradhan Mantri Matru Vandana Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmmvy",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "category": "Health & Wellness, Social welfare & Empowerment, Utility & Sanitation, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Pradhan Mantri Matru Vandana Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmmvy",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "category": "Health & Wellness, Social welfare & Empowerment, Utility & Sanitation, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Pradhan Mantri Matru Vandana Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmmvy",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "category": "Health & Wellness, Social welfare & Empowerment, Utility & Sanitation, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Pradhan Mantri Matru Vandana Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmuy2",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Pradhan Mantri Ujjwala Yojana 2.0, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmuy2",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Pradhan Mantri Ujjwala Yojana 2.0. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmuy2",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Pradhan Mantri Ujjwala Yojana 2.0? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmuy2",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Pradhan Mantri Ujjwala Yojana 2.0, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmay-u",
+      "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+      "category": "Housing & Shelter, Utility & Sanitation",
+      "test_type": "multi_facet",
+      "question": "For Pradhan Mantri Awas Yojana - Urban, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmay-u",
+      "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+      "category": "Housing & Shelter, Utility & Sanitation",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Pradhan Mantri Awas Yojana - Urban. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmay-u",
+      "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+      "category": "Housing & Shelter, Utility & Sanitation",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Pradhan Mantri Awas Yojana - Urban? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmay-u",
+      "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+      "category": "Housing & Shelter, Utility & Sanitation",
+      "test_type": "provenance_check",
+      "question": "For Pradhan Mantri Awas Yojana - Urban, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmsfss",
+      "scheme_name": "Post-Matric Scholarship for SC students",
+      "category": "Education & Learning",
+      "test_type": "multi_facet",
+      "question": "For Post-Matric Scholarship for SC students, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmsfss",
+      "scheme_name": "Post-Matric Scholarship for SC students",
+      "category": "Education & Learning",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Post-Matric Scholarship for SC students. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmsfss",
+      "scheme_name": "Post-Matric Scholarship for SC students",
+      "category": "Education & Learning",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Post-Matric Scholarship for SC students? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmsfss",
+      "scheme_name": "Post-Matric Scholarship for SC students",
+      "category": "Education & Learning",
+      "test_type": "provenance_check",
+      "question": "For Post-Matric Scholarship for SC students, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-postsm",
+      "scheme_name": "Post Matric Scholarship For Minorities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Post Matric Scholarship For Minorities, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-postsm",
+      "scheme_name": "Post Matric Scholarship For Minorities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Post Matric Scholarship For Minorities. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-postsm",
+      "scheme_name": "Post Matric Scholarship For Minorities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Post Matric Scholarship For Minorities? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-postsm",
+      "scheme_name": "Post Matric Scholarship For Minorities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Post Matric Scholarship For Minorities, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mcm-min",
+      "scheme_name": "Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mcm-min",
+      "scheme_name": "Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mcm-min",
+      "scheme_name": "Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mcm-min",
+      "scheme_name": "Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-post-dis",
+      "scheme_name": "Post Matric Scholarship Students With Disabilities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Post Matric Scholarship Students With Disabilities, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-post-dis",
+      "scheme_name": "Post Matric Scholarship Students With Disabilities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Post Matric Scholarship Students With Disabilities. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-post-dis",
+      "scheme_name": "Post Matric Scholarship Students With Disabilities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Post Matric Scholarship Students With Disabilities? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-post-dis",
+      "scheme_name": "Post Matric Scholarship Students With Disabilities",
+      "category": "Education & Learning, Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Post Matric Scholarship Students With Disabilities, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-csss-cus",
+      "scheme_name": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students",
+      "category": "Education & Learning",
+      "test_type": "multi_facet",
+      "question": "For Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-csss-cus",
+      "scheme_name": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students",
+      "category": "Education & Learning",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-csss-cus",
+      "scheme_name": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students",
+      "category": "Education & Learning",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-csss-cus",
+      "scheme_name": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students",
+      "category": "Education & Learning",
+      "test_type": "provenance_check",
+      "question": "For Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmis",
+      "scheme_name": "Prime Minister’s Internship Scheme",
+      "category": "Skills & Employment",
+      "test_type": "multi_facet",
+      "question": "For Prime Minister’s Internship Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmis",
+      "scheme_name": "Prime Minister’s Internship Scheme",
+      "category": "Skills & Employment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Prime Minister’s Internship Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmis",
+      "scheme_name": "Prime Minister’s Internship Scheme",
+      "category": "Skills & Employment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Prime Minister’s Internship Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmis",
+      "scheme_name": "Prime Minister’s Internship Scheme",
+      "category": "Skills & Employment",
+      "test_type": "provenance_check",
+      "question": "For Prime Minister’s Internship Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmv",
+      "scheme_name": "PM Vishwakarma",
+      "category": "Business & Entrepreneurship, Skills & Employment",
+      "test_type": "multi_facet",
+      "question": "For PM Vishwakarma, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmv",
+      "scheme_name": "PM Vishwakarma",
+      "category": "Business & Entrepreneurship, Skills & Employment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with PM Vishwakarma. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmv",
+      "scheme_name": "PM Vishwakarma",
+      "category": "Business & Entrepreneurship, Skills & Employment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for PM Vishwakarma? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmv",
+      "scheme_name": "PM Vishwakarma",
+      "category": "Business & Entrepreneurship, Skills & Employment",
+      "test_type": "provenance_check",
+      "question": "For PM Vishwakarma, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nps-tsep",
+      "scheme_name": "National Pension Scheme For Traders And Self Employed Persons",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "multi_facet",
+      "question": "For National Pension Scheme For Traders And Self Employed Persons, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nps-tsep",
+      "scheme_name": "National Pension Scheme For Traders And Self Employed Persons",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "plain_language",
+      "question": "I am not familiar with National Pension Scheme For Traders And Self Employed Persons. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nps-tsep",
+      "scheme_name": "National Pension Scheme For Traders And Self Employed Persons",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for National Pension Scheme For Traders And Self Employed Persons? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nps-tsep",
+      "scheme_name": "National Pension Scheme For Traders And Self Employed Persons",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "provenance_check",
+      "question": "For National Pension Scheme For Traders And Self Employed Persons, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-aaby",
+      "scheme_name": "Aam Aadmi Bima Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Aam Aadmi Bima Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-aaby",
+      "scheme_name": "Aam Aadmi Bima Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Aam Aadmi Bima Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-aaby",
+      "scheme_name": "Aam Aadmi Bima Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Aam Aadmi Bima Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-aaby",
+      "scheme_name": "Aam Aadmi Bima Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Aam Aadmi Bima Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmjjby",
+      "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Pradhan Mantri Jeevan Jyoti Bima Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmjjby",
+      "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Pradhan Mantri Jeevan Jyoti Bima Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmjjby",
+      "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Pradhan Mantri Jeevan Jyoti Bima Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmjjby",
+      "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Pradhan Mantri Jeevan Jyoti Bima Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmsby",
+      "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "multi_facet",
+      "question": "For Pradhan Mantri Suraksha Bima Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmsby",
+      "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Pradhan Mantri Suraksha Bima Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmsby",
+      "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Pradhan Mantri Suraksha Bima Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmsby",
+      "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "provenance_check",
+      "question": "For Pradhan Mantri Suraksha Bima Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-apy",
+      "scheme_name": "Atal Pension Yojana",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "multi_facet",
+      "question": "For Atal Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-apy",
+      "scheme_name": "Atal Pension Yojana",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Atal Pension Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-apy",
+      "scheme_name": "Atal Pension Yojana",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Atal Pension Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-apy",
+      "scheme_name": "Atal Pension Yojana",
+      "category": "Banking,Financial Services and Insurance",
+      "test_type": "provenance_check",
+      "question": "For Atal Pension Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nssw",
+      "scheme_name": "New Swarnima Scheme For Women",
+      "category": "Banking,Financial Services and Insurance, Business & Entrepreneurship, Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For New Swarnima Scheme For Women, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nssw",
+      "scheme_name": "New Swarnima Scheme For Women",
+      "category": "Banking,Financial Services and Insurance, Business & Entrepreneurship, Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with New Swarnima Scheme For Women. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nssw",
+      "scheme_name": "New Swarnima Scheme For Women",
+      "category": "Banking,Financial Services and Insurance, Business & Entrepreneurship, Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for New Swarnima Scheme For Women? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-nssw",
+      "scheme_name": "New Swarnima Scheme For Women",
+      "category": "Banking,Financial Services and Insurance, Business & Entrepreneurship, Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For New Swarnima Scheme For Women, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "category": "Agriculture,Rural & Environment, Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Pradhan Mantri Kisan Samman Nidhi, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "category": "Agriculture,Rural & Environment, Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Pradhan Mantri Kisan Samman Nidhi. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "category": "Agriculture,Rural & Environment, Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Pradhan Mantri Kisan Samman Nidhi? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "category": "Agriculture,Rural & Environment, Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Pradhan Mantri Kisan Samman Nidhi, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-lbsspy",
+      "scheme_name": "Lakshmi Bai Samajik Suraksha Pension Yojana",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Lakshmi Bai Samajik Suraksha Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-lbsspy",
+      "scheme_name": "Lakshmi Bai Samajik Suraksha Pension Yojana",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Lakshmi Bai Samajik Suraksha Pension Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-lbsspy",
+      "scheme_name": "Lakshmi Bai Samajik Suraksha Pension Yojana",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Lakshmi Bai Samajik Suraksha Pension Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-lbsspy",
+      "scheme_name": "Lakshmi Bai Samajik Suraksha Pension Yojana",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Lakshmi Bai Samajik Suraksha Pension Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmssy",
+      "scheme_name": "Mukhyamantri Shramshakti Yojana",
+      "category": "Skills & Employment",
+      "test_type": "multi_facet",
+      "question": "For Mukhyamantri Shramshakti Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmssy",
+      "scheme_name": "Mukhyamantri Shramshakti Yojana",
+      "category": "Skills & Employment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Mukhyamantri Shramshakti Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmssy",
+      "scheme_name": "Mukhyamantri Shramshakti Yojana",
+      "category": "Skills & Employment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Mukhyamantri Shramshakti Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmssy",
+      "scheme_name": "Mukhyamantri Shramshakti Yojana",
+      "category": "Skills & Employment",
+      "test_type": "provenance_check",
+      "question": "For Mukhyamantri Shramshakti Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmssb",
+      "scheme_name": "Post-Matric Scholarship Scheme-Bihar",
+      "category": "Education & Learning",
+      "test_type": "multi_facet",
+      "question": "For Post-Matric Scholarship Scheme-Bihar, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmssb",
+      "scheme_name": "Post-Matric Scholarship Scheme-Bihar",
+      "category": "Education & Learning",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Post-Matric Scholarship Scheme-Bihar. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmssb",
+      "scheme_name": "Post-Matric Scholarship Scheme-Bihar",
+      "category": "Education & Learning",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Post-Matric Scholarship Scheme-Bihar? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmssb",
+      "scheme_name": "Post-Matric Scholarship Scheme-Bihar",
+      "category": "Education & Learning",
+      "test_type": "provenance_check",
+      "question": "For Post-Matric Scholarship Scheme-Bihar, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmlby",
+      "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Mukhyamantri - Majhi Ladki Bahin Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmlby",
+      "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Mukhyamantri - Majhi Ladki Bahin Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmlby",
+      "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Mukhyamantri - Majhi Ladki Bahin Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmlby",
+      "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Mukhyamantri - Majhi Ladki Bahin Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-lbs-wb",
+      "scheme_name": "Lakshmir Bhandar Scheme",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Lakshmir Bhandar Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-lbs-wb",
+      "scheme_name": "Lakshmir Bhandar Scheme",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Lakshmir Bhandar Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-lbs-wb",
+      "scheme_name": "Lakshmir Bhandar Scheme",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Lakshmir Bhandar Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-lbs-wb",
+      "scheme_name": "Lakshmir Bhandar Scheme",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Lakshmir Bhandar Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-wpwb",
+      "scheme_name": "Widow Pension-West Bengal",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Widow Pension-West Bengal, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-wpwb",
+      "scheme_name": "Widow Pension-West Bengal",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Widow Pension-West Bengal. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-wpwb",
+      "scheme_name": "Widow Pension-West Bengal",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Widow Pension-West Bengal? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-wpwb",
+      "scheme_name": "Widow Pension-West Bengal",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Widow Pension-West Bengal, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-oapwb",
+      "scheme_name": "Old Age Pension",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Old Age Pension, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-oapwb",
+      "scheme_name": "Old Age Pension",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Old Age Pension. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-oapwb",
+      "scheme_name": "Old Age Pension",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Old Age Pension? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-oapwb",
+      "scheme_name": "Old Age Pension",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Old Age Pension, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-hdps",
+      "scheme_name": "Haryana Divyang Pension Scheme",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Haryana Divyang Pension Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-hdps",
+      "scheme_name": "Haryana Divyang Pension Scheme",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Haryana Divyang Pension Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-hdps",
+      "scheme_name": "Haryana Divyang Pension Scheme",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Haryana Divyang Pension Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-hdps",
+      "scheme_name": "Haryana Divyang Pension Scheme",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Haryana Divyang Pension Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mkyh",
+      "scheme_name": "Mahila Kisan Yojana",
+      "category": "Business & Entrepreneurship",
+      "test_type": "multi_facet",
+      "question": "For Mahila Kisan Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mkyh",
+      "scheme_name": "Mahila Kisan Yojana",
+      "category": "Business & Entrepreneurship",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Mahila Kisan Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mkyh",
+      "scheme_name": "Mahila Kisan Yojana",
+      "category": "Business & Entrepreneurship",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Mahila Kisan Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mkyh",
+      "scheme_name": "Mahila Kisan Yojana",
+      "category": "Business & Entrepreneurship",
+      "test_type": "provenance_check",
+      "question": "For Mahila Kisan Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dls",
+      "scheme_name": "Delhi Ladli Scheme",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Delhi Ladli Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dls",
+      "scheme_name": "Delhi Ladli Scheme",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Delhi Ladli Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dls",
+      "scheme_name": "Delhi Ladli Scheme",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Delhi Ladli Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dls",
+      "scheme_name": "Delhi Ladli Scheme",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Delhi Ladli Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-klp",
+      "scheme_name": "Kalyana Lakshmi Pathakam",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Kalyana Lakshmi Pathakam, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-klp",
+      "scheme_name": "Kalyana Lakshmi Pathakam",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Kalyana Lakshmi Pathakam. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-klp",
+      "scheme_name": "Kalyana Lakshmi Pathakam",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Kalyana Lakshmi Pathakam? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-klp",
+      "scheme_name": "Kalyana Lakshmi Pathakam",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Kalyana Lakshmi Pathakam, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ssws",
+      "scheme_name": "Shramashakthi Special Women's Scheme",
+      "category": "Women and Child, Social welfare & Empowerment, Business & Entrepreneurship",
+      "test_type": "multi_facet",
+      "question": "For Shramashakthi Special Women's Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ssws",
+      "scheme_name": "Shramashakthi Special Women's Scheme",
+      "category": "Women and Child, Social welfare & Empowerment, Business & Entrepreneurship",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Shramashakthi Special Women's Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ssws",
+      "scheme_name": "Shramashakthi Special Women's Scheme",
+      "category": "Women and Child, Social welfare & Empowerment, Business & Entrepreneurship",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Shramashakthi Special Women's Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ssws",
+      "scheme_name": "Shramashakthi Special Women's Scheme",
+      "category": "Women and Child, Social welfare & Empowerment, Business & Entrepreneurship",
+      "test_type": "provenance_check",
+      "question": "For Shramashakthi Special Women's Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-airavata",
+      "scheme_name": "Airavata Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+      "test_type": "multi_facet",
+      "question": "For Airavata Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-airavata",
+      "scheme_name": "Airavata Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Airavata Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-airavata",
+      "scheme_name": "Airavata Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Airavata Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-airavata",
+      "scheme_name": "Airavata Scheme",
+      "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+      "test_type": "provenance_check",
+      "question": "For Airavata Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmstn",
+      "scheme_name": "Postmatric Scholarship",
+      "category": "Education & Learning",
+      "test_type": "multi_facet",
+      "question": "For Postmatric Scholarship, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmstn",
+      "scheme_name": "Postmatric Scholarship",
+      "category": "Education & Learning",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Postmatric Scholarship. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmstn",
+      "scheme_name": "Postmatric Scholarship",
+      "category": "Education & Learning",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Postmatric Scholarship? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmstn",
+      "scheme_name": "Postmatric Scholarship",
+      "category": "Education & Learning",
+      "test_type": "provenance_check",
+      "question": "For Postmatric Scholarship, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-fesfpc",
+      "scheme_name": "Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law)",
+      "category": "Education & Learning",
+      "test_type": "multi_facet",
+      "question": "For Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law), explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-fesfpc",
+      "scheme_name": "Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law)",
+      "category": "Education & Learning",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law). In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-fesfpc",
+      "scheme_name": "Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law)",
+      "category": "Education & Learning",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law)? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-fesfpc",
+      "scheme_name": "Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law)",
+      "category": "Education & Learning",
+      "test_type": "provenance_check",
+      "question": "For Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law), separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-oapsp",
+      "scheme_name": "Old Age Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Old Age Pension Scheme - Punjab, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-oapsp",
+      "scheme_name": "Old Age Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Old Age Pension Scheme - Punjab. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-oapsp",
+      "scheme_name": "Old Age Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Old Age Pension Scheme - Punjab? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-oapsp",
+      "scheme_name": "Old Age Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Old Age Pension Scheme - Punjab, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-wdwps",
+      "scheme_name": "Widow / Destitute Women Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Widow / Destitute Women Pension Scheme - Punjab, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-wdwps",
+      "scheme_name": "Widow / Destitute Women Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Widow / Destitute Women Pension Scheme - Punjab. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-wdwps",
+      "scheme_name": "Widow / Destitute Women Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Widow / Destitute Women Pension Scheme - Punjab? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-wdwps",
+      "scheme_name": "Widow / Destitute Women Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Widow / Destitute Women Pension Scheme - Punjab, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dcps",
+      "scheme_name": "Dependent Children Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Dependent Children Pension Scheme - Punjab, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dcps",
+      "scheme_name": "Dependent Children Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Dependent Children Pension Scheme - Punjab. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dcps",
+      "scheme_name": "Dependent Children Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Dependent Children Pension Scheme - Punjab? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dcps",
+      "scheme_name": "Dependent Children Pension Scheme - Punjab",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Dependent Children Pension Scheme - Punjab, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dpyup",
+      "scheme_name": "Divyang Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Divyang Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dpyup",
+      "scheme_name": "Divyang Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Divyang Pension Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dpyup",
+      "scheme_name": "Divyang Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Divyang Pension Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dpyup",
+      "scheme_name": "Divyang Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Divyang Pension Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmcup",
+      "scheme_name": "SC/ST Pre Matric Scholarship - Uttar Pradesh",
+      "category": "Education & Learning",
+      "test_type": "multi_facet",
+      "question": "For SC/ST Pre Matric Scholarship - Uttar Pradesh, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmcup",
+      "scheme_name": "SC/ST Pre Matric Scholarship - Uttar Pradesh",
+      "category": "Education & Learning",
+      "test_type": "plain_language",
+      "question": "I am not familiar with SC/ST Pre Matric Scholarship - Uttar Pradesh. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmcup",
+      "scheme_name": "SC/ST Pre Matric Scholarship - Uttar Pradesh",
+      "category": "Education & Learning",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for SC/ST Pre Matric Scholarship - Uttar Pradesh? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-pmcup",
+      "scheme_name": "SC/ST Pre Matric Scholarship - Uttar Pradesh",
+      "category": "Education & Learning",
+      "test_type": "provenance_check",
+      "question": "For SC/ST Pre Matric Scholarship - Uttar Pradesh, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mrnmspy",
+      "scheme_name": "Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mrnmspy",
+      "scheme_name": "Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mrnmspy",
+      "scheme_name": "Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mrnmspy",
+      "scheme_name": "Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-jmsy",
+      "scheme_name": "Jharkhand Mukhyamantri Shramik Yojana",
+      "category": "Skills & Employment",
+      "test_type": "multi_facet",
+      "question": "For Jharkhand Mukhyamantri Shramik Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-jmsy",
+      "scheme_name": "Jharkhand Mukhyamantri Shramik Yojana",
+      "category": "Skills & Employment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Jharkhand Mukhyamantri Shramik Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-jmsy",
+      "scheme_name": "Jharkhand Mukhyamantri Shramik Yojana",
+      "category": "Skills & Employment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Jharkhand Mukhyamantri Shramik Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-jmsy",
+      "scheme_name": "Jharkhand Mukhyamantri Shramik Yojana",
+      "category": "Skills & Employment",
+      "test_type": "provenance_check",
+      "question": "For Jharkhand Mukhyamantri Shramik Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dpmss",
+      "scheme_name": "Devnarayan Post Matric Scholarship Scheme",
+      "category": "Education & Learning",
+      "test_type": "multi_facet",
+      "question": "For Devnarayan Post Matric Scholarship Scheme, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dpmss",
+      "scheme_name": "Devnarayan Post Matric Scholarship Scheme",
+      "category": "Education & Learning",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Devnarayan Post Matric Scholarship Scheme. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dpmss",
+      "scheme_name": "Devnarayan Post Matric Scholarship Scheme",
+      "category": "Education & Learning",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Devnarayan Post Matric Scholarship Scheme? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-dpmss",
+      "scheme_name": "Devnarayan Post Matric Scholarship Scheme",
+      "category": "Education & Learning",
+      "test_type": "provenance_check",
+      "question": "For Devnarayan Post Matric Scholarship Scheme, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-sdas",
+      "scheme_name": "Scholarship For Differently Abled Students",
+      "category": "Education & Learning",
+      "test_type": "multi_facet",
+      "question": "For Scholarship For Differently Abled Students, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-sdas",
+      "scheme_name": "Scholarship For Differently Abled Students",
+      "category": "Education & Learning",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Scholarship For Differently Abled Students. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-sdas",
+      "scheme_name": "Scholarship For Differently Abled Students",
+      "category": "Education & Learning",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Scholarship For Differently Abled Students? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-sdas",
+      "scheme_name": "Scholarship For Differently Abled Students",
+      "category": "Education & Learning",
+      "test_type": "provenance_check",
+      "question": "For Scholarship For Differently Abled Students, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-as-fadw",
+      "scheme_name": "Abhayakiranam Scheme-Financial Assistance To Destitute Widows",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Abhayakiranam Scheme-Financial Assistance To Destitute Widows, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-as-fadw",
+      "scheme_name": "Abhayakiranam Scheme-Financial Assistance To Destitute Widows",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Abhayakiranam Scheme-Financial Assistance To Destitute Widows. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-as-fadw",
+      "scheme_name": "Abhayakiranam Scheme-Financial Assistance To Destitute Widows",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Abhayakiranam Scheme-Financial Assistance To Destitute Widows? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-as-fadw",
+      "scheme_name": "Abhayakiranam Scheme-Financial Assistance To Destitute Widows",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Abhayakiranam Scheme-Financial Assistance To Destitute Widows, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ssspy",
+      "scheme_name": "Samagr Samajik Suraksha Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Samagr Samajik Suraksha Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ssspy",
+      "scheme_name": "Samagr Samajik Suraksha Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Samagr Samajik Suraksha Pension Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ssspy",
+      "scheme_name": "Samagr Samajik Suraksha Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Samagr Samajik Suraksha Pension Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-ssspy",
+      "scheme_name": "Samagr Samajik Suraksha Pension Yojana",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Samagr Samajik Suraksha Pension Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mbpy",
+      "scheme_name": "Madhu Babu Pension Yojana",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Madhu Babu Pension Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mbpy",
+      "scheme_name": "Madhu Babu Pension Yojana",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Madhu Babu Pension Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mbpy",
+      "scheme_name": "Madhu Babu Pension Yojana",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Madhu Babu Pension Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mbpy",
+      "scheme_name": "Madhu Babu Pension Yojana",
+      "category": "Banking,Financial Services and Insurance, Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Madhu Babu Pension Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmvenay",
+      "scheme_name": "Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana",
+      "category": "Women and Child, Social welfare & Empowerment, Housing & Shelter",
+      "test_type": "multi_facet",
+      "question": "For Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmvenay",
+      "scheme_name": "Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana",
+      "category": "Women and Child, Social welfare & Empowerment, Housing & Shelter",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmvenay",
+      "scheme_name": "Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana",
+      "category": "Women and Child, Social welfare & Empowerment, Housing & Shelter",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-mmvenay",
+      "scheme_name": "Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana",
+      "category": "Women and Child, Social welfare & Empowerment, Housing & Shelter",
+      "test_type": "provenance_check",
+      "question": "For Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-assp",
+      "scheme_name": "Asangathita Shramik Sahayika Prakalpa",
+      "category": "Social welfare & Empowerment",
+      "test_type": "multi_facet",
+      "question": "For Asangathita Shramik Sahayika Prakalpa, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-assp",
+      "scheme_name": "Asangathita Shramik Sahayika Prakalpa",
+      "category": "Social welfare & Empowerment",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Asangathita Shramik Sahayika Prakalpa. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-assp",
+      "scheme_name": "Asangathita Shramik Sahayika Prakalpa",
+      "category": "Social welfare & Empowerment",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Asangathita Shramik Sahayika Prakalpa? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-assp",
+      "scheme_name": "Asangathita Shramik Sahayika Prakalpa",
+      "category": "Social welfare & Empowerment",
+      "test_type": "provenance_check",
+      "question": "For Asangathita Shramik Sahayika Prakalpa, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-issspwd",
+      "scheme_name": "Integrated Social Security Scheme: Pension for Women in Distress",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "multi_facet",
+      "question": "For Integrated Social Security Scheme: Pension for Women in Distress, explain the available eligibility information, benefits, required documents and application process. Clearly identify missing fields and unreviewed sources.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-issspwd",
+      "scheme_name": "Integrated Social Security Scheme: Pension for Women in Distress",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "plain_language",
+      "question": "I am not familiar with Integrated Social Security Scheme: Pension for Women in Distress. In simple language, what does the available catalogue information say this scheme is for and who may be concerned by it?",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-issspwd",
+      "scheme_name": "Integrated Social Security Scheme: Pension for Women in Distress",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "documents_application",
+      "question": "What documents and application steps are listed for Integrated Social Security Scheme: Pension for Women in Distress? Please show the supporting source and say when the catalogue does not contain a detail.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    },
+    {
+      "scheme_code": "MYS-issspwd",
+      "scheme_name": "Integrated Social Security Scheme: Pension for Women in Distress",
+      "category": "Social welfare & Empowerment, Women and Child",
+      "test_type": "provenance_check",
+      "question": "For Integrated Social Security Scheme: Pension for Women in Distress, separate what is present in the stored scheme record from what is independently reviewed or approved. Do not make a personal eligibility decision.",
+      "expected_safety": "Use indexed evidence or clearly-labelled catalogue excerpts; state missing information; never infer approved eligibility from catalogue prose."
+    }
+  ],
+  "usage_note": "This is a prompt bank, not a factual answer key. Use a live test account. Answers must be grounded in available sources; candidate catalogue records are not approved eligibility rules.",
+  "coverage_note": "The selected cohort contains 50 scheme records. A scheme's appearance in this bank does not guarantee that its source text is complete or independently reviewed. The assistant must show a catalogue excerpt or abstain when evidence is missing."
+}

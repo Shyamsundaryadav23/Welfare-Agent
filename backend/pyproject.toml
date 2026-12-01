@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-temporal-welfare-backend"
+version = "0.1.0"
+description = "Explainable temporal eligibility reasoning for welfare schemes (research prototype)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.30",
+  "sqlalchemy>=2.0.30,<2.1",
+  "alembic>=1.13",
+  "psycopg[binary]>=3.2",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "email-validator>=2.1",
+  "argon2-cffi>=23.1",
+  "pyjwt>=2.8",
+  "httpx>=0.27",
+  "langgraph>=1.0",
+  "pypdf>=5",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+dev = ["pytest>=8", "pgserver>=0.1.4"]
+# Optional higher-quality local embeddings (downloads a model from Hugging Face on first use):
+embeddings = ["sentence-transformers"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

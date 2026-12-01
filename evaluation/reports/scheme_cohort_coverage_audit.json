@@ -1,0 +1,837 @@
+{
+  "generated_at": "2026-11-05T05:21:32.529925+00:00",
+  "database_accessed": false,
+  "source_review_changed": false,
+  "eligibility_rules_changed": false,
+  "selected_scheme_count": 50,
+  "processed_catalogue_match_count": 50,
+  "alias_count": 50,
+  "demo_prompt_count": 200,
+  "demo_prompts_per_scheme": 4,
+  "curated_teacher_demo_prompts": 15,
+  "catalogue_field_coverage": {
+    "details": {
+      "available": 50,
+      "total": 50
+    },
+    "eligibility": {
+      "available": 50,
+      "total": 50
+    },
+    "benefits": {
+      "available": 50,
+      "total": 50
+    },
+    "documents": {
+      "available": 48,
+      "total": 50
+    },
+    "application": {
+      "available": 50,
+      "total": 50
+    }
+  },
+  "schemes": [
+    {
+      "scheme_code": "MYS-nsap-ignoaps",
+      "slug": "nsap-ignoaps",
+      "scheme_name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-ignwps",
+      "slug": "ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-igndps",
+      "slug": "igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmmvy",
+      "slug": "pmmvy",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmuy2",
+      "slug": "pmuy2",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmay-u",
+      "slug": "pmay-u",
+      "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmsfss",
+      "slug": "pmsfss",
+      "scheme_name": "Post-Matric Scholarship for SC students",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-postsm",
+      "slug": "postsm",
+      "scheme_name": "Post Matric Scholarship For Minorities",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-mcm-min",
+      "slug": "mcm-min",
+      "scheme_name": "Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-post-dis",
+      "slug": "post-dis",
+      "scheme_name": "Post Matric Scholarship Students With Disabilities",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-csss-cus",
+      "slug": "csss-cus",
+      "scheme_name": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmis",
+      "slug": "pmis",
+      "scheme_name": "Prime Minister’s Internship Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmv",
+      "slug": "pmv",
+      "scheme_name": "PM Vishwakarma",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-nps-tsep",
+      "slug": "nps-tsep",
+      "scheme_name": "National Pension Scheme For Traders And Self Employed Persons",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-aaby",
+      "slug": "aaby",
+      "scheme_name": "Aam Aadmi Bima Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmjjby",
+      "slug": "pmjjby",
+      "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "application"
+      ],
+      "missing_catalogue_fields": [
+        "documents"
+      ],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmsby",
+      "slug": "pmsby",
+      "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "application"
+      ],
+      "missing_catalogue_fields": [
+        "documents"
+      ],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-apy",
+      "slug": "apy",
+      "scheme_name": "Atal Pension Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-nssw",
+      "slug": "nssw",
+      "scheme_name": "New Swarnima Scheme For Women",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pm-kisan",
+      "slug": "pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-lbsspy",
+      "slug": "lbsspy",
+      "scheme_name": "Lakshmi Bai Samajik Suraksha Pension Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-mmssy",
+      "slug": "mmssy",
+      "scheme_name": "Mukhyamantri Shramshakti Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmssb",
+      "slug": "pmssb",
+      "scheme_name": "Post-Matric Scholarship Scheme-Bihar",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-mmlby",
+      "slug": "mmlby",
+      "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-lbs-wb",
+      "slug": "lbs-wb",
+      "scheme_name": "Lakshmir Bhandar Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-wpwb",
+      "slug": "wpwb",
+      "scheme_name": "Widow Pension-West Bengal",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-oapwb",
+      "slug": "oapwb",
+      "scheme_name": "Old Age Pension",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-hdps",
+      "slug": "hdps",
+      "scheme_name": "Haryana Divyang Pension Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-mkyh",
+      "slug": "mkyh",
+      "scheme_name": "Mahila Kisan Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-dls",
+      "slug": "dls",
+      "scheme_name": "Delhi Ladli Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-klp",
+      "slug": "klp",
+      "scheme_name": "Kalyana Lakshmi Pathakam",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-ssws",
+      "slug": "ssws",
+      "scheme_name": "Shramashakthi Special Women's Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-airavata",
+      "slug": "airavata",
+      "scheme_name": "Airavata Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmstn",
+      "slug": "pmstn",
+      "scheme_name": "Postmatric Scholarship",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-fesfpc",
+      "slug": "fesfpc",
+      "scheme_name": "Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law)",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-oapsp",
+      "slug": "oapsp",
+      "scheme_name": "Old Age Pension Scheme - Punjab",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-wdwps",
+      "slug": "wdwps",
+      "scheme_name": "Widow / Destitute Women Pension Scheme - Punjab",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-dcps",
+      "slug": "dcps",
+      "scheme_name": "Dependent Children Pension Scheme - Punjab",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-dpyup",
+      "slug": "dpyup",
+      "scheme_name": "Divyang Pension Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-pmcup",
+      "slug": "pmcup",
+      "scheme_name": "SC/ST Pre Matric Scholarship - Uttar Pradesh",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-mrnmspy",
+      "slug": "mrnmspy",
+      "scheme_name": "Mukhyamantri Rajya Nirashrit Mahila Samman Pension Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-jmsy",
+      "slug": "jmsy",
+      "scheme_name": "Jharkhand Mukhyamantri Shramik Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-dpmss",
+      "slug": "dpmss",
+      "scheme_name": "Devnarayan Post Matric Scholarship Scheme",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-sdas",
+      "slug": "sdas",
+      "scheme_name": "Scholarship For Differently Abled Students",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-as-fadw",
+      "slug": "as-fadw",
+      "scheme_name": "Abhayakiranam Scheme-Financial Assistance To Destitute Widows",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-ssspy",
+      "slug": "ssspy",
+      "scheme_name": "Samagr Samajik Suraksha Pension Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-mbpy",
+      "slug": "mbpy",
+      "scheme_name": "Madhu Babu Pension Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-mmvenay",
+      "slug": "mmvenay",
+      "scheme_name": "Mukhyamantri Vidwa Evam Ekal Naari Awas Yojana",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-assp",
+      "slug": "assp",
+      "scheme_name": "Asangathita Shramik Sahayika Prakalpa",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    },
+    {
+      "scheme_code": "MYS-issspwd",
+      "slug": "issspwd",
+      "scheme_name": "Integrated Social Security Scheme: Pension for Women in Distress",
+      "available_catalogue_fields": [
+        "details",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "missing_catalogue_fields": [],
+      "review_status": "candidate"
+    }
+  ],
+  "curated_teacher_demo": [
+    {
+      "scheme_code": "MYS-pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "test_type": "demo_discovery",
+      "question": "I'm a farmer. What does the available PM Kisan record say about eligibility, benefits, documents and how to apply? Please separate catalogue information from approved rules."
+    },
+    {
+      "scheme_code": "MYS-pmay-u",
+      "scheme_name": "Pradhan Mantri Awas Yojana - Urban",
+      "test_type": "demo_multi_facet",
+      "question": "For PMAY Urban, explain the available eligibility information, benefits, documents and application steps. Which details are missing from the record?"
+    },
+    {
+      "scheme_code": "MYS-pmmvy",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "test_type": "demo_scheme_info",
+      "question": "What does the current catalogue say about who may benefit from PMMVY, the support described, and the application process? Show sources and review status."
+    },
+    {
+      "scheme_code": "MYS-pmuy2",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "test_type": "demo_scheme_info",
+      "question": "What information is stored for Ujjwala 2.0 about eligibility, LPG connection benefits, documents and applying? Tell me if any section is missing."
+    },
+    {
+      "scheme_code": "MYS-pmis",
+      "scheme_name": "Prime Minister’s Internship Scheme",
+      "test_type": "demo_scheme_info",
+      "question": "I am looking for an internship. What eligibility, benefits and application information is available for the Prime Minister's Internship Scheme?"
+    },
+    {
+      "scheme_code": "MYS-csss-cus",
+      "scheme_name": "PM-USP Central Sector Scholarship for College and University Students",
+      "test_type": "demo_student",
+      "question": "I'm a college student. What does the PM-USP Central Sector Scholarship record say about eligibility, scholarship support, documents and application?"
+    },
+    {
+      "scheme_code": "MYS-pmsfss",
+      "scheme_name": "Post-Matric Scholarship for SC students",
+      "test_type": "demo_student",
+      "question": "What does the available record say about the Post-Matric Scholarship for SC students? Please cover eligibility, benefits, documents and application process."
+    },
+    {
+      "scheme_code": "MYS-mmlby",
+      "scheme_name": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+      "test_type": "demo_state_scheme",
+      "question": "Can you explain the available information for Majhi Ladki Bahin Yojana, including who it is intended for, benefits, documents and how to apply?"
+    },
+    {
+      "scheme_code": "MYS-lbs-wb",
+      "scheme_name": "Lakshmir Bhandar Scheme",
+      "test_type": "demo_state_scheme",
+      "question": "What does the Lakshmir Bhandar catalogue entry say about eligibility, support, required documents and application?"
+    },
+    {
+      "scheme_code": "MYS-nsap-ignoaps",
+      "scheme_name": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+      "test_type": "demo_pension",
+      "question": "Please explain the stored information about the Indira Gandhi National Old Age Pension Scheme: who it is meant for, pension information, documents and application."
+    },
+    {
+      "scheme_code": "MYS-pmv",
+      "scheme_name": "PM Vishwakarma",
+      "test_type": "demo_skills",
+      "question": "I'm interested in traditional artisan support. What does the PM Vishwakarma record say about eligibility, support, training or benefits, and application?"
+    },
+    {
+      "scheme_code": "MYS-mbpy",
+      "scheme_name": "Madhu Babu Pension Yojana",
+      "test_type": "demo_state_pension",
+      "question": "What is recorded about Madhu Babu Pension Yojana? Summarise only the available eligibility, pension, documents and application details, with review status."
+    },
+    {
+      "scheme_code": "MYS-apy",
+      "scheme_name": "Atal Pension Yojana",
+      "test_type": "demo_known_rag",
+      "question": "For Atal Pension Yojana, what age range applies, what pension benefit is described, and what does the available source say about Aadhaar?"
+    },
+    {
+      "scheme_code": "MYS-pmjjby",
+      "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "test_type": "demo_known_rag",
+      "question": "What death cover and first-30-day lien-period exception are described for PMJJBY? Distinguish accidental and non-accidental death and cite the source."
+    },
+    {
+      "scheme_code": "MYS-pmsby",
+      "scheme_name": "Pradhan Mantri Suraksha Bima Yojana",
+      "test_type": "demo_known_rag_limit",
+      "question": "What accidental death and disability benefits are stated for PMSBY? Show only benefit rows actually present in retrieved evidence, and clearly say if rows or amounts are missing."
+    }
+  ],
+  "errors": [],
+  "status": "PASS",
+  "limitations": [
+    "Catalogue fields are research/candidate data and are not approved eligibility rules.",
+    "This file audit does not prove that rows are present in the live PostgreSQL database or retrieved by RAG.",
+    "Source review and government verification are separate human review steps."
+  ]
+}

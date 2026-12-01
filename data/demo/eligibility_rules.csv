@@ -1,0 +1,18 @@
+scheme_code,rule_version,group_id,ordinal,attribute,operator,value_type,value_json,unit,valid_from,valid_to,condition_status,condition_description,source_url
+SYN-SENIOR-ALLOWANCE,1,g0,0,age,gte,number,60,years,,,approved,Age is at least 60 (fictional),synthetic://fixture/syn-senior-allowance
+SYN-SENIOR-ALLOWANCE,1,g0,1,annual_household_income,lte,number,200000,INR/year,,,approved,"Income at most ₹2,00,000 (fictional)",synthetic://fixture/syn-senior-allowance
+SYN-STUDENT-STIPEND,1,g0,0,is_student,eq,boolean,true,,,,approved,Currently a student (fictional),synthetic://fixture/syn-student-stipend
+SYN-STUDENT-STIPEND,1,g0,1,age,between,number_range,"[17, 25]",years,,,approved,Age between 17 and 25 (fictional),synthetic://fixture/syn-student-stipend
+SYN-STUDENT-STIPEND,1,g0,2,annual_household_income,lte,number,300000,INR/year,,,approved,"Income at most ₹3,00,000 (fictional)",synthetic://fixture/syn-student-stipend
+SYN-ADVANCED-STUDY,1,g0,0,education_level,in,string_list,"[""graduate"", ""postgraduate""]",,,,approved,Graduate or above (fictional),synthetic://fixture/syn-advanced-study
+SYN-ADVANCED-STUDY,1,g0,1,is_student,eq,boolean,true,,,,approved,Currently a student (fictional),synthetic://fixture/syn-advanced-study
+SYN-RURAL-HOUSING,1,g0,0,residence_type,eq,string,"""rural""",,,,approved,Rural resident (fictional),synthetic://fixture/syn-rural-housing
+SYN-RURAL-HOUSING,1,g0,1,has_bpl_card,eq,boolean,true,,,,approved,Holds a BPL card (fictional),synthetic://fixture/syn-rural-housing
+SYN-RURAL-HOUSING,1,g1,0,receiving_schemes,contains,string,"""SYN-RURAL-HOUSING""",,,,approved,Already receiving this grant (fictional),synthetic://fixture/syn-rural-housing
+SYN-INCOME-SUPPORT,1,g0,0,annual_household_income,lte,number,300000,INR/year,,,approved,"Income at most ₹3,00,000 (fictional)",synthetic://fixture/syn-income-support
+SYN-INCOME-SUPPORT,1,g0,1,age,gte,number,18,years,,,approved,Adult (fictional),synthetic://fixture/syn-income-support
+SYN-LIVELIHOOD-GRANT,1,g0,0,age,between,number_range,"[18, 40]",years,,,approved,Age 18-40 (fictional),synthetic://fixture/syn-livelihood-grant
+SYN-LIVELIHOOD-GRANT,1,g1,0,employment_status,eq,string,"""unemployed""",,,,approved,Unemployed (fictional),synthetic://fixture/syn-livelihood-grant
+SYN-LIVELIHOOD-GRANT,1,g1,1,is_student,eq,boolean,true,,,,approved,Student (fictional),synthetic://fixture/syn-livelihood-grant
+SYN-LIVELIHOOD-GRANT,1,g2,0,owns_agricultural_land,eq,boolean,true,,,,approved,Owns agricultural land (fictional),synthetic://fixture/syn-livelihood-grant
+SYN-UNVERIFIED-SCHEME,1,g0,0,annual_household_income,lte,number,250000,INR/year,,,candidate,"Income at most ₹2,50,000 (fictional, UNVERIFIED)",synthetic://fixture/syn-unverified-scheme

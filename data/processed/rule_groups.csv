@@ -1,0 +1,5 @@
+scheme_code,rule_version,group_id,parent_group_id,operator,ordinal,label
+MYS-pmjjby,1,S16-V1-ROOT,,AND,0,S16 version 1 candidate joining conditions
+MYS-pmsby,1,S17-V1-ROOT,,AND,0,S17 version 1 candidate joining conditions
+MYS-apy,1,S18-V1-ROOT,,AND,0,S18 version 1 candidate joining conditions
+MYS-apy,2,S18-V2-ROOT,,AND,0,S18 version 2 candidate joining conditions

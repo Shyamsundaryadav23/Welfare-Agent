@@ -1,0 +1,19 @@
+scheme_code,dependency_type,attribute,depends_on_scheme_code,status,note
+SYN-SENIOR-ALLOWANCE,rule_input,age,,approved,Fictional rule input
+SYN-SENIOR-ALLOWANCE,rule_input,annual_household_income,,approved,Fictional rule input
+SYN-STUDENT-STIPEND,rule_input,age,,approved,Fictional rule input
+SYN-STUDENT-STIPEND,rule_input,annual_household_income,,approved,Fictional rule input
+SYN-STUDENT-STIPEND,rule_input,is_student,,approved,Fictional rule input
+SYN-ADVANCED-STUDY,rule_input,education_level,,approved,Fictional rule input
+SYN-ADVANCED-STUDY,rule_input,is_student,,approved,Fictional rule input
+SYN-RURAL-HOUSING,rule_input,has_bpl_card,,approved,Fictional rule input
+SYN-RURAL-HOUSING,rule_input,receiving_schemes,,approved,Fictional rule input
+SYN-RURAL-HOUSING,rule_input,residence_type,,approved,Fictional rule input
+SYN-INCOME-SUPPORT,rule_input,age,,approved,Fictional rule input
+SYN-INCOME-SUPPORT,rule_input,annual_household_income,,approved,Fictional rule input
+SYN-LIVELIHOOD-GRANT,rule_input,age,,approved,Fictional rule input
+SYN-LIVELIHOOD-GRANT,rule_input,employment_status,,approved,Fictional rule input
+SYN-LIVELIHOOD-GRANT,rule_input,is_student,,approved,Fictional rule input
+SYN-LIVELIHOOD-GRANT,rule_input,owns_agricultural_land,,approved,Fictional rule input
+SYN-UNVERIFIED-SCHEME,rule_input,annual_household_income,,approved,Fictional rule input
+SYN-ADVANCED-STUDY,prerequisite,,SYN-STUDENT-STIPEND,approved,Fictional: requires stipend first

@@ -1,0 +1,46 @@
+RC4 OFFLINE VERIFICATION LOG
+============================
+Run: python scripts/run_sprint_checks.py
+
+[1/4] Rebuild and validate selected 50 cohort + candidate pilots
+- selected rows: 50
+- unique scheme IDs: 50
+- unique slugs: 50
+- matched raw catalogue rows: 50
+- distinct attribute labels: 77
+- exact backend-vocabulary matches: 6
+- labels requiring semantic mapping/review: 71
+- central schemes: 20
+- state schemes: 30
+- candidate pilot rule versions: 4
+- candidate conditions: 11
+- candidate dependencies: 8
+- verified rules created: 0
+- approved rules created: 0
+- candidate build errors: 0
+
+[2/4] Processed dataset validation
+- schemes: 3,397
+- sources: 3,400
+- rule conditions: 11
+- rule versions: 4
+- dependencies: 8
+- review status: 3,397 candidate
+- errors: 0
+- warnings: 0
+
+[3/4] Python compilation
+- backend app, migrations and scripts: PASS
+
+[4/4] Fast deterministic unit suite (pytest --noconftest)
+- 197 passed
+- 1 intentionally deselected
+- duration: 2.89 seconds
+
+LIMITATIONS
+-----------
+- Full DB-backed pytest suite not run here: the author's environment lacks the pgserver test helper.
+- Frontend npm ci, Vitest, typecheck and production build were not run in this authoring environment.
+- Live PostgreSQL API integration and real Ollama inference must be checked on the team's Windows machine.
+- 0 verified/approved real-scheme rules were created; the 4 pilot rule versions remain candidate-only pending human source review.
+- Selected-cohort RAG endpoint indexes existing catalogue fields only, not official PDFs or downloaded websites.

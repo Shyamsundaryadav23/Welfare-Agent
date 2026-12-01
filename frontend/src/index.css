@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f7f5ef;
+  --color-foreground: #202b33;
+  --color-card: #fffefa;
+  --color-muted: #eeeee7;
+  --color-muted-foreground: #59656a;
+  --color-border: #d9dcd5;
+  --color-primary: #176b61;
+  --color-primary-foreground: #ffffff;
+  --color-destructive: #b91c1c;
+  --color-ring: #176b61;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body { @apply bg-background text-foreground antialiased; }
+:focus-visible { outline: 2px solid var(--color-ring); outline-offset: 2px; }
+
+/* Civic-tech surface: calm neutrals, legible focus, and restrained motion. */
+html { color-scheme: light; }
+body { min-width: 320px; }
+::selection { background: #cfe6df; color: #173a36; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }

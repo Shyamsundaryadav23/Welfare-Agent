@@ -1,0 +1,1118 @@
+{
+  "dataset_version": "synthetic-v1",
+  "seed": 42,
+  "config": {
+    "profiles": 3,
+    "schemes": 50,
+    "events_per_profile": 3,
+    "dependency_coverage": 0.5
+  },
+  "rules": [
+    {
+      "scheme_code": "SYN-001",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 600000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-002",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-003",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Gujarat"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-004",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-005",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-006",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 180000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-007",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-008",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Tamil Nadu"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-009",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-010",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-011",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 450000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-012",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-013",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Gujarat"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-014",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-015",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-016",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 300000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-017",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-018",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Karnataka"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-019",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-020",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-021",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 450000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-022",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-023",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Maharashtra"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-024",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-025",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-026",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 600000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-027",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-028",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Karnataka"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-029",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-030",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-031",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 600000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-032",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-033",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Karnataka"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-034",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-035",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-036",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 240000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-037",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-038",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Rajasthan"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-039",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-040",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-041",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 180000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-042",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-043",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Karnataka"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-044",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-045",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-046",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "annual_income",
+          "operator": "<=",
+          "value": 360000
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-047",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "employment_status",
+          "operator": "in",
+          "value": [
+            "unemployed",
+            "self_employed"
+          ]
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-048",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "state",
+          "operator": "==",
+          "value": "Rajasthan"
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-049",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "household_size",
+          "operator": ">=",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "scheme_code": "SYN-050",
+      "rule_version": 1,
+      "status": "APPROVED",
+      "ambiguous": false,
+      "logic": "AND",
+      "conditions": [
+        {
+          "attribute": "land_acres",
+          "operator": "<=",
+          "value": 2.0
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "scheme_code": "SYN-001",
+      "attribute": "annual_income",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-003",
+      "attribute": "state",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-006",
+      "attribute": "annual_income",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-007",
+      "attribute": "employment_status",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-009",
+      "attribute": "household_size",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-010",
+      "attribute": "land_acres",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-011",
+      "attribute": "annual_income",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-014",
+      "attribute": "household_size",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-016",
+      "attribute": "annual_income",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-017",
+      "attribute": "employment_status",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-019",
+      "attribute": "household_size",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-021",
+      "attribute": "annual_income",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-026",
+      "attribute": "annual_income",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-030",
+      "attribute": "land_acres",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-032",
+      "attribute": "employment_status",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-033",
+      "attribute": "state",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-037",
+      "attribute": "employment_status",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-038",
+      "attribute": "state",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-039",
+      "attribute": "household_size",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-041",
+      "attribute": "annual_income",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-042",
+      "attribute": "employment_status",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-043",
+      "attribute": "state",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-044",
+      "attribute": "household_size",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-045",
+      "attribute": "land_acres",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-046",
+      "attribute": "annual_income",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-048",
+      "attribute": "state",
+      "status": "APPROVED"
+    },
+    {
+      "scheme_code": "SYN-049",
+      "attribute": "household_size",
+      "status": "APPROVED"
+    }
+  ],
+  "profiles": [
+    {
+      "profile_id": "SYN-P0001",
+      "initial_state": {
+        "annual_income": 420000,
+        "employment_status": "student",
+        "state": "Karnataka",
+        "household_size": 4,
+        "land_acres": 0.5
+      },
+      "events": [
+        {
+          "event_id": "P0001-E001",
+          "attributes": [
+            "land_acres"
+          ],
+          "changes": {
+            "land_acres": {
+              "old": 0.5,
+              "new": 1.5
+            }
+          },
+          "event_text": "My land acres changed from 0.5 to 1.5.",
+          "interpreted_changes": {
+            "land_acres": 1.5
+          },
+          "expected_changes": {
+            "land_acres": 1.5
+          },
+          "confirmation_required": true
+        },
+        {
+          "event_id": "P0001-E002",
+          "attributes": [
+            "annual_income"
+          ],
+          "changes": {
+            "annual_income": {
+              "old": 420000,
+              "new": 120000
+            }
+          },
+          "event_text": "My annual income changed from 420000 to 120000.",
+          "interpreted_changes": {
+            "annual_income": 120000
+          },
+          "expected_changes": {
+            "annual_income": 120000
+          },
+          "confirmation_required": true
+        },
+        {
+          "event_id": "P0001-E003",
+          "attributes": [
+            "annual_income",
+            "state"
+          ],
+          "changes": {
+            "annual_income": {
+              "old": 120000,
+              "new": 700000
+            },
+            "state": {
+              "old": "Karnataka",
+              "new": "Gujarat"
+            }
+          },
+          "event_text": "My annual income changed from 120000 to 700000; state changed from Karnataka to Gujarat.",
+          "interpreted_changes": {
+            "annual_income": 700000,
+            "state": "Gujarat"
+          },
+          "expected_changes": {
+            "annual_income": 700000,
+            "state": "Gujarat"
+          },
+          "confirmation_required": true
+        }
+      ]
+    },
+    {
+      "profile_id": "SYN-P0002",
+      "initial_state": {
+        "annual_income": 420000,
+        "employment_status": "employed",
+        "state": "Rajasthan",
+        "household_size": 7,
+        "land_acres": 5.0
+      },
+      "events": [
+        {
+          "event_id": "P0002-E001",
+          "attributes": [
+            "household_size"
+          ],
+          "changes": {
+            "household_size": {
+              "old": 7,
+              "new": 5
+            }
+          },
+          "event_text": "My household size changed from 7 to 5.",
+          "interpreted_changes": {
+            "household_size": 5
+          },
+          "expected_changes": {
+            "household_size": 5
+          },
+          "confirmation_required": true
+        },
+        {
+          "event_id": "P0002-E002",
+          "attributes": [
+            "land_acres"
+          ],
+          "changes": {
+            "land_acres": {
+              "old": 5.0,
+              "new": 0.0
+            }
+          },
+          "event_text": "My land acres changed from 5.0 to 0.0.",
+          "interpreted_changes": {
+            "land_acres": 0.0
+          },
+          "expected_changes": {
+            "land_acres": 0.0
+          },
+          "confirmation_required": true
+        },
+        {
+          "event_id": "P0002-E003",
+          "attributes": [
+            "annual_income",
+            "household_size"
+          ],
+          "changes": {
+            "annual_income": {
+              "old": 420000,
+              "new": 700000
+            },
+            "household_size": {
+              "old": 5,
+              "new": 6
+            }
+          },
+          "event_text": "My annual income changed from 420000 to 700000; household size changed from 5 to 6.",
+          "interpreted_changes": {
+            "annual_income": 700000,
+            "household_size": 6
+          },
+          "expected_changes": {
+            "annual_income": 700000,
+            "household_size": 6
+          },
+          "confirmation_required": true
+        }
+      ]
+    },
+    {
+      "profile_id": "SYN-P0003",
+      "initial_state": {
+        "annual_income": 160000,
+        "employment_status": "self_employed",
+        "state": "Rajasthan",
+        "household_size": 3,
+        "land_acres": 2.5
+      },
+      "events": [
+        {
+          "event_id": "P0003-E001",
+          "attributes": [
+            "annual_income"
+          ],
+          "changes": {
+            "annual_income": {
+              "old": 160000,
+              "new": 700000
+            }
+          },
+          "event_text": "My annual income changed from 160000 to 700000.",
+          "interpreted_changes": {
+            "annual_income": 700000
+          },
+          "expected_changes": {
+            "annual_income": 700000
+          },
+          "confirmation_required": true
+        },
+        {
+          "event_id": "P0003-E002",
+          "attributes": [
+            "state"
+          ],
+          "changes": {
+            "state": {
+              "old": "Rajasthan",
+              "new": "Tamil Nadu"
+            }
+          },
+          "event_text": "My state changed from Rajasthan to Tamil Nadu.",
+          "interpreted_changes": {
+            "state": "Tamil Nadu"
+          },
+          "expected_changes": {
+            "state": "Tamil Nadu"
+          },
+          "confirmation_required": true
+        },
+        {
+          "event_id": "P0003-E003",
+          "attributes": [
+            "employment_status",
+            "annual_income"
+          ],
+          "changes": {
+            "employment_status": {
+              "old": "self_employed",
+              "new": "student"
+            },
+            "annual_income": {
+              "old": 700000,
+              "new": 120000
+            }
+          },
+          "event_text": "My employment status changed from self_employed to student; annual income changed from 700000 to 120000.",
+          "interpreted_changes": {
+            "employment_status": "student",
+            "annual_income": 120000
+          },
+          "expected_changes": {
+            "employment_status": "student",
+            "annual_income": 120000
+          },
+          "confirmation_required": true
+        }
+      ]
+    }
+  ]
+}

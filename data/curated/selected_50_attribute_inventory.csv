@@ -1,0 +1,78 @@
+attribute_label_from_selected_csv,scheme_count,selected_scheme_ids,exact_backend_attribute_match,review_hint,status
+age,33,"S01,S02,S03,S04,S05,S12,S13,S14,S15,S16,S17,S18,S19,S21,S22,S24,S25,S26,S27,S28,S32,S33,S37,S39,S40,S41,S42,S45,S46,S47,S48,S49,S50",true,Exact key exists; still verify semantics and units,EXACT_KEY_REVIEW_REQUIRED
+residency,28,"S03,S21,S22,S23,S24,S25,S26,S27,S28,S29,S30,S31,S32,S33,S34,S35,S36,S37,S38,S39,S40,S41,S42,S44,S45,S48,S49,S50",false,state_of_residence (confirm state vs duration),MAPPING_REQUIRED
+family_income,16,"S11,S12,S19,S21,S22,S23,S24,S29,S30,S32,S33,S35,S39,S44,S45,S48",false,income field (period and family unit must be verified),MAPPING_REQUIRED
+gender,11,"S02,S04,S05,S19,S24,S25,S29,S31,S32,S46,S50",true,Exact key exists; still verify semantics and units,EXACT_KEY_REVIEW_REQUIRED
+marital_status,9,"S02,S24,S31,S32,S37,S41,S46,S48,S50",true,Exact key exists; still verify semantics and units,EXACT_KEY_REVIEW_REQUIRED
+bpl_status,8,"S01,S02,S03,S15,S21,S29,S46,S50",false,has_bpl_card,MAPPING_REQUIRED
+parental_income,8,"S07,S08,S09,S10,S34,S38,S40,S43",false,parental income (annual/monthly unit required),MAPPING_REQUIRED
+disability_pct,6,"S03,S10,S28,S39,S44,S46",false,disability_percentage,MAPPING_REQUIRED
+education_level,5,"S07,S08,S10,S23,S43",true,Exact key exists; still verify semantics and units,EXACT_KEY_REVIEW_REQUIRED
+marital_status_widow,4,"S21,S26,S45,S47",false,marital_status == widowed,MAPPING_REQUIRED
+minority_community,4,"S08,S09,S22,S32",false,Needs explicit semantic mapping,MAPPING_REQUIRED
+other_pension,4,"S27,S39,S41,S45",false,receives_other_pension (new controlled attribute required),MAPPING_REQUIRED
+bank_account,3,"S16,S17,S18",false,has_bank_account (new controlled attribute required),MAPPING_REQUIRED
+category_SC,3,"S07,S29,S33",false,social_category == SC,MAPPING_REQUIRED
+course_type,3,"S09,S11,S35",false,Needs explicit semantic mapping,MAPPING_REQUIRED
+other_scholarship,3,"S08,S10,S40",false,receives_other_scholarship (new controlled attribute required),MAPPING_REQUIRED
+residency_years,3,"S26,S27,S28",true,Exact key exists; still verify semantics and units,EXACT_KEY_REVIEW_REQUIRED
+annual_income,2,"S36,S37",false,income field (confirm whose annual income),MAPPING_REQUIRED
+category_BC_MBC_DNC,2,"S34,S35",false,"social_category in {BC, MBC, DNC}",MAPPING_REQUIRED
+disability,2,"S27,S47",false,disability_percentage (confirm meaning/unit),MAPPING_REQUIRED
+education_status,2,"S12,S44",false,Needs explicit semantic mapping,MAPPING_REQUIRED
+employment_status,2,"S04,S12",true,Exact key exists; still verify semantics and units,EXACT_KEY_REVIEW_REQUIRED
+govt_employee,2,"S25,S41",false,Needs explicit semantic mapping,MAPPING_REQUIRED
+graduate_in_family,2,"S34,S35",false,Needs explicit semantic mapping,MAPPING_REQUIRED
+income,2,"S31,S50",false,income field (period and income subject required),MAPPING_REQUIRED
+land_holding,2,"S20,S36",false,land_holding_acres (source unit may differ),MAPPING_REQUIRED
+monthly_family_income,2,"S26,S49",false,monthly household income (distinct unit),MAPPING_REQUIRED
+previous_marks,2,"S09,S44",false,Needs explicit semantic mapping,MAPPING_REQUIRED
+self_employed,2,"S13,S14",false,Needs explicit semantic mapping,MAPPING_REQUIRED
+age_at_marriage,1,S31,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+age_by_gender,1,S36,false,rule expression over age + gender,MAPPING_REQUIRED
+birth_in_delhi,1,S30,false,birth_state == Delhi / derived birthplace predicate,MAPPING_REQUIRED
+birth_order,1,S04,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+business_turnover,1,S14,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+cab_badge,1,S33,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+category,1,S31,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+category_BC_EBC,1,S23,false,"social_category in {BC, EBC}",MAPPING_REQUIRED
+category_OBC_subgroup,1,S43,false,social_category (subgroup taxonomy required),MAPPING_REQUIRED
+category_SC_ST,1,S40,false,"social_category in {SC, ST}",MAPPING_REQUIRED
+child_age,1,S38,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+citizenship,1,S01,false,citizenship (new controlled attribute required),MAPPING_REQUIRED
+class12_percentile,1,S11,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+class_level,1,S34,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+criminal_record,1,S47,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+domicile_years,1,S47,false,residency_years (confirm domicile definition),MAPPING_REQUIRED
+driving_licence,1,S33,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+earning_member,1,S15,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+entrepreneur_status,1,S19,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+existing_lpg_connection,1,S05,false,has_lpg_connection (new controlled attribute required),MAPPING_REQUIRED
+family_composition,1,S06,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+girl_child_count,1,S30,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+govt_employee_in_family,1,S32,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+household_category,1,S05,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+household_income,1,S06,false,income field (period and household definition required),MAPPING_REQUIRED
+income_tax_payer,1,S46,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+land_biswa,1,S48,false,land_holding in biswa (regional unit conversion required),MAPPING_REQUIRED
+landless,1,S15,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+monthly_income,1,S27,false,monthly income (confirm whose income),MAPPING_REQUIRED
+native_of_state,1,S43,false,native_of_state (definition requires source review),MAPPING_REQUIRED
+occupation_farmer,1,S20,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+occupation_group,1,S15,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+occupation_trade,1,S13,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+occupation_unorganised,1,S49,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+occupation_unskilled,1,S42,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+other_housing_aid,1,S48,false,receives_other_housing_aid (new controlled attribute required),MAPPING_REQUIRED
+owns_house,1,S48,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+owns_pucca_house,1,S06,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+parent_status,1,S38,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+personal_income,1,S28,false,personal income (annual/monthly unit required),MAPPING_REQUIRED
+pregnancy_status,1,S04,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+prior_loan_5yrs,1,S13,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+prior_subsidy,1,S33,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+school_type,1,S30,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+sibling_count,1,S23,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+swasthyasathi_enrolled,1,S25,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+urban_residence,1,S06,false,Needs explicit semantic mapping,MAPPING_REQUIRED
+urban_residence_since,1,S42,false,urban_residency_since (date/derived duration),MAPPING_REQUIRED
